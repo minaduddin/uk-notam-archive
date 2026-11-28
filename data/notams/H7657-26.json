@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.8833,
+  0.5167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-28T20:51Z",
+ "from": "2026-12-05T16:30Z",
+ "id": "H7657/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "XXLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "1630-2330",
+ "summary": "Searchlight display within 1 nautical mile of Snettisham, Norfolk, daily from 16:30 to 23:30, with no upper limit.",
+ "summary_of": "930deba42dab",
+ "text": "SEARCHLIGHT DISPLAY WI 1NM RADIUS OF 525246N 0003039E\n(SNETTISHAM, NORFOLK).  FOR INFO 07388 014003. AR-2026-10996/01.",
+ "to": "2027-01-05T23:30Z",
+ "type": "N",
+ "upper": "UNL"
+}

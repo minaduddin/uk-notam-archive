@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.7,
+  -3.05
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-28T20:51Z",
+ "from": "2026-12-05T16:00Z",
+ "id": "H6276/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WOLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Laser display within 1 nautical mile of Pontypool, from ground level with no upper limit.",
+ "summary_of": "1a052428e1d1",
+ "text": "LASER DISPLAY WI 1NM RADIUS OF 514213N 0030231W (PONTYPOOL). FOR\nINFO 07517 443514. AR-2026-7838/01.",
+ "to": "2026-12-05T22:00Z",
+ "type": "N",
+ "upper": "UNL"
+}

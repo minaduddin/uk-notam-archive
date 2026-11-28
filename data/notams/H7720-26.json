@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.85,
+  -0.5
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-28T20:51Z",
+ "from": "2026-12-05T15:00Z",
+ "id": "H7720/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WOLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Laser display within 1 nautical mile of Poling, from ground level with no upper limit.",
+ "summary_of": "0d640e2dee49",
+ "text": "LASER DISPLAY WI 1NM RADIUS OF 505034N 0002948W (POLING).  FOR\nINFO 07796 968655. AR-2026-11081/01.",
+ "to": "2026-12-05T23:59Z",
+ "type": "N",
+ "upper": "UNL"
+}

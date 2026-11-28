@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.55,
+  1.25
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-28T20:51Z",
+ "from": "2026-12-05T18:00Z",
+ "id": "H7464/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "XXLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "1800-1900",
+ "summary": "Searchlight display within 1 nautical mile of Newton Flotman, daily from 18:00 to 19:00, with no upper limit.",
+ "summary_of": "db416d7d357c",
+ "text": "SEARCHLIGHT DISPLAY WI 1NM RADIUS OF 523230N 0011521E (NEWTON\nFLOTMAN).  FOR INFO 07494 268102. AR-2026-10656/01.",
+ "to": "2027-01-01T19:00Z",
+ "type": "N",
+ "upper": "UNL"
+}

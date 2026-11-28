@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.9333,
+  -1.1333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-28T20:51Z",
+ "from": "2026-12-05T15:00Z",
+ "id": "H7684/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "1500-2200",
+ "summary": "Swarm of 750 drones within 0.1 nautical miles of Gamston, up to 400 feet above ground, from 15:00 to 22:00.",
+ "summary_of": "ef8fa2d2948b",
+ "text": "UAS SWARM OPR WI 0.1NM RADIUS OF 525614N 0010757W (GAMSTON).\nSWARM MADE UP OF 750 UAS. MAX HGT 400FT AGL. FOR INFO 07915 311799. \nAR-2026-11031/01.",
+ "to": "2026-12-06T22:00Z",
+ "type": "N",
+ "upper": "500FT AMSL"
+}

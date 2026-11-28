@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.3,
+  -2.95
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-28T20:51Z",
+ "from": "2026-11-29T13:30Z",
+ "id": "D4674/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "RDCA",
+ "radius": 19,
+ "removed": null,
+ "sched": "",
+ "summary": "Danger area EGD013 Lyme Bay activated, from ground level up to 5,000 feet above mean sea level.",
+ "summary_of": "6dedd7fbc99c",
+ "text": "DANGER AREA EGD013 LYME BAY IS ACTIVATED",
+ "to": "2026-11-29T17:00Z",
+ "type": "N",
+ "upper": "5000FT AMSL"
+}

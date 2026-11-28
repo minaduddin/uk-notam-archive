@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.1667,
+  0.15
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-28T20:51Z",
+ "from": "2026-12-05T18:30Z",
+ "id": "A4760/26",
+ "loc": [
+  "EGSC"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "1830-2359",
+ "summary": "Crane up to 264 feet above ground near Addenbrookes, Cambridge, operating daily from 18:30 to 23:59.",
+ "summary_of": "140f86fa0bb4",
+ "text": "CRANE OPR PSN 521027N 0000831E (ADDENBROOKES, CAMBRIDGE), MAX JIB \nHGT 264FT AGL, 303FT AMSL",
+ "to": "2027-01-30T23:59Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5,
+  -0.3
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-28T20:51Z",
+ "from": "2026-12-05T14:00Z",
+ "id": "A4550/26",
+ "loc": [
+  "EGLL"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone operations within 0.2 nautical miles of Kew Bridge, London, up to 500 feet above ground level.",
+ "summary_of": "5e97d4845ad5",
+ "text": "UAS OPR WI 0.2NM RADIUS OF 512932N 0001744W (KEW BRIDGE, LONDON).\nMAX HGT 500FT AGL. FOR INFO 01992 924779. AR-2026-10717/01.",
+ "to": "2026-12-05T23:30Z",
+ "type": "N",
+ "upper": "600FT AMSL"
+}
