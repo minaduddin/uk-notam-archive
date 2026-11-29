@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4667,
+  -0.4667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-29T01:57Z",
+ "from": "2026-11-30T22:30Z",
+ "id": "A4771/26",
+ "loc": [
+  "EGLL"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "2230-0430",
+ "summary": "Lit crane up to 229 ft high at Heathrow, working nightly from 22:30 to 04:30, with no approaches to or departures from runways 09R/27L while it operates.",
+ "summary_of": "c49b0c8c908a",
+ "text": "LIT CRANE OPR PSN 512739N 0002745W (HEATHROW). MAX HGT 229FT AGL,\n307FT AMSL. NO CRANE OPR IN LVP. NO APCH TO OR DEP FROM RWY 09R/27L\nWHEN CRANE OPR. CRANE REF 2026091784",
+ "to": "2026-12-13T04:30Z",
+ "type": "N",
+ "upper": ""
+}
