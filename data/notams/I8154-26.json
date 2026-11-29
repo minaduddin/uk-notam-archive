@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.5167,
+  -4.6
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-11-29T18:50Z",
+ "from": "2026-11-29T12:40Z",
+ "id": "I8154/26",
+ "loc": [
+  "EGPK"
+ ],
+ "lower": "",
+ "q": "IDAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Distance measuring equipment linked to the instrument landing system for runway 12/30 at EGPK is not working.",
+ "summary_of": "3112bb6db893",
+ "text": "DME ASSOCIATED WITH ILS RWY 12/30 U/S",
+ "to": "2026-12-01T17:00Z",
+ "type": "N",
+ "upper": ""
+}

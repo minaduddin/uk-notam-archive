@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.5833,
+  -0.3667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-29T18:50Z",
+ "from": "2026-12-01T00:01Z",
+ "id": "C7820/26",
+ "loc": [
+  "EGNJ"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Lit crane up to 115 feet above ground, 1,701 metres from Humberside Airport.",
+ "summary_of": "9076e1f0dc61",
+ "text": "LIT CRANE OPR AT PSN 533517N 0002132W (342 DEG MAG, 1701M FM \nHUMBERSIDE ARP) MAX HGT 194FT AMSL, 115FT AGL",
+ "to": "2026-12-03T23:59Z",
+ "type": "N",
+ "upper": ""
+}

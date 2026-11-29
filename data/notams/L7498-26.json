@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.9,
+  -2.1667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-29T18:50Z",
+ "from": "2026-11-29T18:00Z",
+ "id": "L7498/26",
+ "loc": [
+  "EGBJ"
+ ],
+ "lower": "",
+ "q": "AZCA",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Gloucestershire aerodrome traffic zone active and aerodrome hours extended.",
+ "summary_of": "9a8c77866ac4",
+ "text": "GLOUCESTERSHIRE ATZ ACTIVE. AD/ATS HR EXTD.",
+ "to": "2026-11-29T18:30Z",
+ "type": "N",
+ "upper": ""
+}

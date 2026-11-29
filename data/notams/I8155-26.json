@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.5167,
+  -4.6
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-11-29T18:50Z",
+ "from": "2026-11-29T12:40Z",
+ "id": "I8155/26",
+ "loc": [
+  "EGPK"
+ ],
+ "lower": "",
+ "q": "ICAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Instrument landing system for runway 30 at EGPK is not working.",
+ "summary_of": "8a6ac5af1821",
+ "text": "ILS RWY 30 U/S",
+ "to": "2026-12-01T17:00Z",
+ "type": "N",
+ "upper": ""
+}

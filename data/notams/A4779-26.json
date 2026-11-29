@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.15,
+  -0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-29T18:50Z",
+ "from": "2026-12-01T00:00Z",
+ "id": "A4779/26",
+ "loc": [
+  "EGKK"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiways Juliet and Papa partly closed at EGKK due to ongoing work.",
+ "summary_of": "d35377a5e0a2",
+ "text": "TWY JULIET CLSD BTN TWY CHARLIE AND TWY NOVEMBER. TWY PAPA CLSD\nBTN TWY KILO AND TWY ALPHA NOVEMBER DUE WIP.",
+ "to": "2026-12-01T05:00Z",
+ "type": "N",
+ "upper": ""
+}

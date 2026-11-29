@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.4,
+  -7.65
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-11-29T18:50Z",
+ "from": "2026-12-06T13:00Z",
+ "id": "I8050/26",
+ "loc": [
+  "EGAB"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGAB closed for an emergency services training exercise; helicopter emergency flights exempt.",
+ "summary_of": "88eae4ead3b2",
+ "text": "AD CLSD DUE EMERG SER TRAINING EXER. ROTARY EMERG SER EXEMPT.",
+ "to": "2026-12-06T16:00Z",
+ "type": "N",
+ "upper": ""
+}

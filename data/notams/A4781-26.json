@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.15,
+  -0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-29T18:50Z",
+ "from": "2026-12-01T09:00Z",
+ "id": "A4781/26",
+ "loc": [
+  "EGKK"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "0900-1800",
+ "summary": "Taxiway Yankee closed at EGKK due to ongoing work, daily 0900 to 1800.",
+ "summary_of": "fd998a449b5a",
+ "text": "TWY YANKEE CLSD DUE WIP.",
+ "to": "2026-12-06T18:00Z",
+ "type": "N",
+ "upper": ""
+}

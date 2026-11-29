@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.15,
+  -0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-29T18:50Z",
+ "from": "2026-11-30T23:00Z",
+ "id": "A4777/26",
+ "loc": [
+  "EGKK"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "2300-0500",
+ "summary": "Taxiway Quebec Alpha closed south of taxiway Quebec Charlie at EGKK for maintenance work, daily 2300 to 0500.",
+ "summary_of": "3251ca3f28fe",
+ "text": "TWY QUEBEC ALPHA CLSD S OF TWY QUEBEC CHARLIE DUE WIP.",
+ "to": "2026-12-05T05:00Z",
+ "type": "N",
+ "upper": ""
+}

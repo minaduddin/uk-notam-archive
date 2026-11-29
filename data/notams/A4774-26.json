@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.35,
+  -2.2833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-29T18:50Z",
+ "from": "2026-12-01T09:00Z",
+ "id": "A4774/26",
+ "loc": [
+  "EGCC"
+ ],
+ "lower": "",
+ "q": "IUCG",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Instrument landing system for runway 05L/23R at EGCC reduced to Category One.",
+ "summary_of": "e9a377d5a3e3",
+ "text": "ILS RWY 05L/23R REDUCED TO CAT ONE.",
+ "to": "2026-12-01T16:00Z",
+ "type": "N",
+ "upper": ""
+}

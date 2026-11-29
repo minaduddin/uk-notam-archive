@@ -1,0 +1,25 @@
+{
+ "coord": [
+  58.2167,
+  -6.3333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-11-29T18:50Z",
+ "from": "2026-12-06T12:45Z",
+ "id": "I8159/26",
+ "loc": [
+  "EGPO"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGPO opening hours changed to 1315 to 1700 on Sundays.",
+ "summary_of": "f92a1164f69f",
+ "text": "AD OPENING HOURS AMENDED SUNDAY 1315-1700",
+ "to": "2026-12-13T17:45Z",
+ "type": "N",
+ "upper": ""
+}
