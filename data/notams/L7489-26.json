@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.9667,
+  -2.15
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-29T10:10Z",
+ "from": "2026-11-29T09:00Z",
+ "id": "L7489/26",
+ "loc": [
+  "EGHA"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome not available to aircraft requiring a licensed aerodrome, due to no rescue and fire fighting cover, at EGHA.",
+ "summary_of": "58cc5e98e799",
+ "text": "AD NOT AVBL TO ACFT REQUIRING USE OF A LICENSED AD DUE NO RFFS \nCOVER",
+ "to": "2026-11-29T17:00Z",
+ "type": "N",
+ "upper": ""
+}

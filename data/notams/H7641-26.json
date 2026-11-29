@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.25,
+  -0.1
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-29T10:10Z",
+ "from": "2026-12-06T07:54Z",
+ "id": "H7641/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WMLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "SUN SR-SS",
+ "summary": "Model rocket launches within 1 nautical mile of Elsworth, Cambridgeshire, daily between sunrise and sunset, up to 7,800 ft.",
+ "summary_of": "4cd12c6a87ba",
+ "text": "MODEL ROCKET FIRING WI 1NM RADIUS OF 521503N 0000538W (ELSWORTH,\nCAMBRIDGESHIRE). LAUNCH SUBJ ATC CLR. FOR INFO 07813 037022 /\n07989 785181. AR-2026-10883/01.",
+ "to": "2027-02-07T16:58Z",
+ "type": "N",
+ "upper": "7800FT AMSL"
+}
