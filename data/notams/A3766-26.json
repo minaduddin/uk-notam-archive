@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4,
+  -3.35
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T01:15Z",
+ "from": "2026-12-07T00:00Z",
+ "id": "A3766/26",
+ "loc": [
+  "EGFF"
+ ],
+ "lower": "",
+ "q": "FAAP",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Prior permission is required to land or depart at EGFF because of an expected increase in air traffic.",
+ "summary_of": "e22458488814",
+ "text": "PPR IS MANDATORY DUE TO AN EXPECTED INCREASE IN TFC. CTC YOUR \nHANDLING AGENT OR FIXED BASE OPERATOR TO CONFIRM HANDLING AND SLOTS, \nWHILST PLACING ANY COMMERCIAL REQUESTS TO AIRPORT COORDINATOR LTD",
+ "to": "2026-12-14T23:59Z",
+ "type": "N",
+ "upper": ""
+}

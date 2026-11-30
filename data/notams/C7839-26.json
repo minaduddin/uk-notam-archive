@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.8333,
+  -1.45
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T01:15Z",
+ "from": "2026-11-29T23:30Z",
+ "id": "C7839/26",
+ "loc": [
+  "EGNX"
+ ],
+ "lower": "",
+ "q": "NLAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Locator EMW at East Midlands, operating on 393 kHz, is out of service.",
+ "summary_of": "0c59be53f823",
+ "text": "LOCATOR EMW/EAST MIDLANDS 393KHZ U/S",
+ "to": "2026-12-04T18:00Z",
+ "type": "N",
+ "upper": ""
+}

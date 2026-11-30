@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.35,
+  -2.2833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T01:15Z",
+ "from": "2026-12-06T22:30Z",
+ "id": "A4755/26",
+ "loc": [
+  "EGCC"
+ ],
+ "lower": "",
+ "q": "MRLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "2230-0600",
+ "summary": "Runway 05L/23R at EGCC closed nightly from 22:30 to 06:00 for works; all operations use runway 05R/23L.",
+ "summary_of": "b3b2f4aef493",
+ "text": "RWY 05L/23R CLSD DUE WIP. ALL OPR TO USE RWY 05R-23L. WIP WILL BE \nCANCELLED IN FORECASTED LVP. CREWS SHOULD CONSIDER ADDN FUEL UPLIFT \nAT ORIGIN DUE POTENTIAL FOR INCREASED HOLDING",
+ "to": "2026-12-11T06:00Z",
+ "type": "N",
+ "upper": ""
+}

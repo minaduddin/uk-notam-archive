@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.4833,
+  -4.55
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-11-30T01:15Z",
+ "from": "2026-12-06T22:00Z",
+ "id": "I7794/26",
+ "loc": [
+  "EGPK"
+ ],
+ "lower": "",
+ "q": "SPLT",
+ "radius": 16,
+ "removed": null,
+ "sched": "",
+ "summary": "Reduced flow rate at Prestwick radar due to a single air traffic controller; aircraft using Prestwick as an alternate may face delays.",
+ "summary_of": "ce41191bec45",
+ "text": "PRESTWICK RADAR OPR REDUCED FLOW RATE DUE TO SINGLE ATC \nCONTROLLER. ACFT WISHING TO USE PRESTWICK AS AN ALTN COULD \nEXPERIENCE DELAYS. ALL ACFT INBD TO PRESTWICK ARE TO MONITOR 121.5 \nAS MANDATED",
+ "to": "2026-12-07T07:00Z",
+ "type": "N",
+ "upper": ""
+}
