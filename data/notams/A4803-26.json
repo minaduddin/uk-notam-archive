@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5833,
+  0.9333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-11-30T20:31Z",
+ "id": "A4803/26",
+ "loc": [
+  "EGMC"
+ ],
+ "lower": "",
+ "q": "SPLT",
+ "radius": 22,
+ "removed": null,
+ "sched": "",
+ "summary": "Southend radar unavailable within 22 nautical miles, so controllers cannot advise on aircraft not showing transponder information.",
+ "summary_of": "09211e2d54a9",
+ "text": "SOUTHEND PSR U/S. SSR ONLY. ATC UNABLE TO PASS ADVICE ON UNKNOWN\nACFT THAT ARE NOT DISPLAYING TRANSPONDER INFORMATION",
+ "to": "2026-12-01T07:30Z",
+ "type": "N",
+ "upper": ""
+}

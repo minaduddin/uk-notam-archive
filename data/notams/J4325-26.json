@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.9333,
+  -0.5333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-12-01T10:30Z",
+ "id": "J4325/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "RTCS",
+ "radius": 6,
+ "removed": null,
+ "sched": "",
+ "summary": "Temporary restricted area north west of Luton, from ground level up to 3,500 feet, applies to all aircraft including drones, balloons and kites.",
+ "summary_of": "3fbd42693883",
+ "text": "RESTRICTED AREA (TEMPORARY) INSTALLED NORTH WEST OF LUTON) AREA E.\nWI AREA BOUNDED BY: \n520038N 0002832W - 515941N 0002619W - 515312N 0003549W - \n515258N 0003709W - 520038N 0002832W. APPLIES TO ALL ACFT INCLUDING \nANY SMALL BALLOON, ANY KITE, ANY UAS AND ANY PARACHUTE INCLUDING A \nPARASCENDING PARACHUTE OR PARAMOTOR. DOES NOT APPLY TO ANY ACFT \nFLYING IN ACCORDANCE WITH EXCEPTIONS STATED IN THE BRIEFING SHEET. A \nBRIEFING SHEET BFS 144/2026 WITH CHART, REFERS. FURTHER DETAILS \nWWW.NATS.AERO/AIS. RESTRICTION OF FLYING REGULATIONS MADE UNDER \nARTICLE 239 OF THE AIR NAV ORDER 2016. AR-2026-10868/05.",
+ "to": "2026-12-01T11:20Z",
+ "type": "N",
+ "upper": "3500FT AMSL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5167,
+  -2.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-12-05T00:00Z",
+ "id": "N1013/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Lit crane 192 ft above ground at Filton, Gloucestershire, in low flying area 2.",
+ "summary_of": "f2120ba2a501",
+ "text": "LIT CRANE AT PSN 513109N 0023424W (FILTON, GLOUCESTERSHIRE)\nIN LOW FLYING AREA 2 AND NIGHT ROTORY REGION 2. HGT 192FT AGL \n/ 442FT AMSL. 18/11/190/LFC",
+ "to": "2027-03-05T23:59Z",
+ "type": "N",
+ "upper": ""
+}

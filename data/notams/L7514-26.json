@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.0833,
+  0.1333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-12-03T07:00Z",
+ "id": "L7514/26",
+ "loc": [
+  "EGSU"
+ ],
+ "lower": "",
+ "q": "MXXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Holding point A24 at EGSU is closed due to work in progress.",
+ "summary_of": "8892b725d501",
+ "text": "HOLD A24 CLSD DUE WIP",
+ "to": "2026-12-03T19:00Z",
+ "type": "N",
+ "upper": ""
+}

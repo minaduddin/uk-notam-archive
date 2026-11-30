@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4,
+  -0.0167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-12-04T16:30Z",
+ "id": "H7857/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WOLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Laser display within 1 nautical mile of Beckenham.",
+ "summary_of": "71b29086d58a",
+ "text": "LASER DISPLAY WI 1NM RADIUS OF 512330N 0000122W (BECKENHAM). FOR\nINFO 02034220777. AR-2026-11314/01.",
+ "to": "2026-12-04T19:00Z",
+ "type": "N",
+ "upper": "UNL"
+}

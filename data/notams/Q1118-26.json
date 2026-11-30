@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.3667,
+  0.4833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-11-30T16:52Z",
+ "id": "Q1118/26",
+ "loc": [
+  "EGUN"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGUN open for official business only; aircraft needing maintenance or overnight stays not authorised to land.",
+ "summary_of": "b20a33b73284",
+ "text": "AD OPN FOR OFFICIAL BUSINESS ONLY. ACFT REQUIRING MAINT OR REMAIN \nOVER NIGHT ARE NOT AUTHORIZED TO LAND. AD IS NOT A SUITABLE \nALTN.",
+ "to": "2027-02-25T23:59Z",
+ "type": "R",
+ "upper": ""
+}

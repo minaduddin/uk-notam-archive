@@ -1,0 +1,25 @@
+{
+ "coord": [
+  59.0,
+  -2.9167
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-12-02T07:00Z",
+ "id": "I8188/26",
+ "loc": [
+  "EGPA"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "WED-FRI 0700-1900",
+ "summary": "Crane up to 99 feet above ground level near Kirkwall Airport, Wednesday to Friday, 0700 to 1900.",
+ "summary_of": "383fb8e547ee",
+ "text": "CRANE OPR AT PSN 590026N 0025456W (5548M HDG 352 DEG MAG FROM \nKIRKWALL AIRPORT) MAX HGT 99FT AGL 138FT AMSL. LOWERED DURING LVP. \nCONTACT KIRKWALL ATC FOR INFO 01856 886206",
+ "to": "2026-12-04T19:00Z",
+ "type": "N",
+ "upper": ""
+}

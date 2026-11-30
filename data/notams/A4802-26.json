@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4833,
+  -0.4667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-12-01T23:00Z",
+ "id": "A4802/26",
+ "loc": [
+  "EGLL"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Heathrow aerodrome closed; airlines are asked not to use it as an alternate airport when planning flights.",
+ "summary_of": "d5082cc788c7",
+ "text": "AD CLSD. FOR FLT PLANNING AIRLINES ARE REQUESTED NOT TO USE\nHEATHROW AS AN ALTN. START OF AD CLOSURE WILL BE DELAYED UNTIL\nSCHEDULED MOVEMENTS ARE COMPLETED. MOVEMENTS DELAYED INTO THE NIGHT\nQUOTA PERIOD ARE STILL SUBJECT TO AD AUTHORITY APPROVAL. FOR INFO\nCONTACT AIRFIELD DUTY MANAGER 0208 7457373))",
+ "to": "2026-12-02T03:00Z",
+ "type": "N",
+ "upper": ""
+}

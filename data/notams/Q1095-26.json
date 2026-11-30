@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-11-30T12:13Z",
+ "id": "Q1095/26",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGUL restricted to official business only during its operating hours.",
+ "summary_of": "1a4c212c9acc",
+ "text": "AD IS OFFICIAL BUSINESS ONLY DURING HR OF OPR.",
+ "to": "2026-12-04T18:00Z",
+ "type": "N",
+ "upper": ""
+}

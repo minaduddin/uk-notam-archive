@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.0667,
+  -0.6167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-11-30T15:04Z",
+ "id": "L7512/26",
+ "loc": [
+  "EGTC"
+ ],
+ "lower": "",
+ "q": "FAXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Flights of 2,700 kilograms or more maximum take-off weight at EGTC must obtain prior permission from airport handling.",
+ "summary_of": "d346e00f0488",
+ "text": "ALL FLIGHTS AT OR ABOVE 2700KG MTOW MUST OBTAIN PPR VIA AIPORT\nHANDLING 01234 758114",
+ "to": "2026-12-31T18:30Z",
+ "type": "R",
+ "upper": ""
+}

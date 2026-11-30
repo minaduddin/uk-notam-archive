@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.75,
+  -0.7333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-12-01T10:45Z",
+ "id": "J4327/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "RTCS",
+ "radius": 8,
+ "removed": null,
+ "sched": "",
+ "summary": "Temporary restricted area near Halton aerodrome, from ground level up to 3,500 feet, applies to all aircraft including drones, balloons and kites.",
+ "summary_of": "b956fca95540",
+ "text": "RESTRICTED AREA (TEMPORARY) INSTALLED (VCY HALTON AD) AREA G.\nWI AREA BOUNDED BY: 515150.0N 0004336.0W - 514409.0N 0004005.0W -\n514226.0N 0004110.0W - 513803.0N 0004450.0W - 514749.0N 0004354.0W - \n515150.0N 0004336.0W. APPLIES TO ALL ACFT INCLUDING ANY SMALL \nBALLOON, ANY KITE, ANY UAS AND ANY PARACHUTE INCLUDING A \nPARASCENDING PARACHUTE OR PARAMOTOR. DOES NOT APPLY TO ANY ACFT \nFLYING IN ACCORDANCE WITH EXCEPTIONS STATED IN THE BRIEFING SHEET. A \nBRIEFING SHEET BFS 144/2026 WITH CHART, REFERS. FURTHER DETAILS \nWWW.NATS.AERO/AIS. RESTRICTION OF FLYING REGULATIONS MADE UNDER \nARTICLE 239 OF THE AIR NAV ORDER 2016. AR-2026-10868/07.",
+ "to": "2026-12-01T11:40Z",
+ "type": "N",
+ "upper": "3500FT AMSL"
+}

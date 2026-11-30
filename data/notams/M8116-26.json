@@ -1,0 +1,26 @@
+{
+ "coord": [
+  52.9667,
+  0.9167
+ ],
+ "est": false,
+ "fir": "EGXX",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-12-01T09:00Z",
+ "id": "M8116/26",
+ "loc": [
+  "EGPX",
+  "EGTT"
+ ],
+ "lower": "FL195",
+ "q": "RMCA",
+ "radius": 77,
+ "removed": null,
+ "sched": "",
+ "summary": "Temporary reserved area 003 activated between 19,500 and 24,500 feet, with military autonomous flights beyond visual line of sight not permitted (EGPX and EGTT).",
+ "summary_of": "c4b557647060",
+ "text": "TRA 003 ACTIVATED\nMIL AUTONOMOUS OPS ARE NOT PERMITTED IN ACCORDANCE WITH TRA BEYOND \nVISUAL LINE OF SIGHT PROCEDURES.",
+ "to": "2026-12-01T18:00Z",
+ "type": "N",
+ "upper": "FL245"
+}

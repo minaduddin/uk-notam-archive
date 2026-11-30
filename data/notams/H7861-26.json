@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.2667,
+  -2.85
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-12-02T08:10Z",
+ "id": "H7861/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 2,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Drone operations within 1 nautical mile of Witherslack, up to 400 feet above ground level, between sunrise and sunset.",
+ "summary_of": "1f8b29f41002",
+ "text": "UAS OPR WI 1NM RADIUS OF 541622N 0025030W (WITHERSLACK). MAX HGT\n400FT AGL. FOR INFO 07502 107645. AR-2026-11332/01.",
+ "to": "2026-12-02T15:52Z",
+ "type": "N",
+ "upper": "1200FT AMSL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.8167,
+  -0.6833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-12-07T14:00Z",
+ "id": "B1864/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "CACF",
+ "radius": 136,
+ "removed": null,
+ "sched": "",
+ "summary": "London control frequency 130.925 MHz unavailable due to work in progress; standby frequency 133.975 MHz should be used.",
+ "summary_of": "f744768925a1",
+ "text": "LONDON CTL FREQ 130.925MHZ (WELIN W) NOT AVBL DUE WIP. USE \nSTANDBY FREQ 133.975MHZ.",
+ "to": "2026-12-07T15:00Z",
+ "type": "N",
+ "upper": ""
+}

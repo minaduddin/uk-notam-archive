@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.8333,
+  -1.3167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-12-01T11:30Z",
+ "id": "L7509/26",
+ "loc": [
+  "EGTK"
+ ],
+ "lower": "",
+ "q": "NLAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Oxford locator beacon, operating on 367.5 kilohertz, is out of service for maintenance at EGTK.",
+ "summary_of": "0ea5d14f44a5",
+ "text": "LOCATOR OX/OXFORD 367.5KHZ U/S DUE MAINT",
+ "to": "2026-12-01T13:30Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5833,
+  -0.3833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-12-03T17:15Z",
+ "id": "Q1094/26",
+ "loc": [
+  "EGWU"
+ ],
+ "lower": "SFC",
+ "q": "WOLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Laser display from ground level upwards within 1 nautical mile of Harrow.",
+ "summary_of": "78f08903e15d",
+ "text": "LASER DISPLAY WI 1NM RADIUS OF 513451N 0002320W (HARROW). FOR \nINFO 02034 220777. AR-2026-11311/01.",
+ "to": "2026-12-03T18:00Z",
+ "type": "N",
+ "upper": "UNL"
+}

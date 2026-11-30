@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-11-30T20:27Z",
+ "id": "Q1123/26",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "MRXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Hammerhead turning area at south end of runway 05/23 at EGUL limited to daytime use due to unserviceable taxiway lights.",
+ "summary_of": "01c1a3b619d2",
+ "text": "RWY 05/23 POINT 4 SOUTH END OF RWY (EOR) HAMMER HEAD LTD TO \nDAYTIME USE ONLY DUE TO TWY LIGHTS U/S",
+ "to": "2026-12-31T23:59Z",
+ "type": "N",
+ "upper": ""
+}

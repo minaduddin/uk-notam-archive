@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.7,
+  -3.8833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-12-02T08:00Z",
+ "id": "H7865/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "XXLW",
+ "radius": 5,
+ "removed": null,
+ "sched": "0800-1700",
+ "summary": "Underslung load operations along a route near Llanfihangel-y-Pennant, Gwynedd, up to 500 feet above ground level, 0800 to 1700.",
+ "summary_of": "e73813d3af35",
+ "text": "CIVIL AIRCRAFT NOTIFICATION PROCEDURE - UNDERSLUNG LOADS OPR WI \n2NM EITHER SIDE OF TRACK AND 2NM RADIUS BTN PSN 524139N 0035152W AND \n524138N 0035351W (LLANFIHANGEL-Y-PENNANT, GWYNEDD) LOW FLYING AREA 7 \nAND NIGHT SECTOR 5DN. MAX HGT 500FT AGL. ACFT MAY BE RESTRICTED IN \nABILITY TO MANOEUVRE AND UNABLE TO COMPLY WITH RAC. OPS CTC \n07885 079717. 26/11/192/LFC",
+ "to": "2026-12-04T17:00Z",
+ "type": "N",
+ "upper": "3500FT AMSL"
+}

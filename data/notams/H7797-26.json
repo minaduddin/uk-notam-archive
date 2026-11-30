@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.1667,
+  1.2
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-12-07T15:00Z",
+ "id": "H7797/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "XXLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "1500-2330",
+ "summary": "Searchlight display within 1 nautical mile of Framsden, from 1500 to 2330.",
+ "summary_of": "5c001cc878b9",
+ "text": "SEARCHLIGHT DISPLAY WI 1NM RADIUS OF 521022N 0011154E (FRAMSDEN).\nFOR INFO 07590 767499. AR-2026-10608/05.",
+ "to": "2026-12-19T23:30Z",
+ "type": "N",
+ "upper": "UNL"
+}

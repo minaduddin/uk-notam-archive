@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.8333,
+  -2.7667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-12-07T18:00Z",
+ "id": "L7398/26",
+ "loc": [
+  "EGCV"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "07-12 1800-0600",
+ "summary": "No out of hours aircraft movements permitted at EGCV on the stated days, during evenings and nights.",
+ "summary_of": "2ddf6c21307a",
+ "text": "NO OUT OF HOURS MOVES",
+ "to": "2026-12-13T06:00Z",
+ "type": "N",
+ "upper": ""
+}

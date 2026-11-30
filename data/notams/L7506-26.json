@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.7833,
+  -1.2333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-11-30T13:08Z",
+ "id": "L7506/26",
+ "loc": [
+  "EGCJ"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "0800-1730",
+ "summary": "Temporary crane up to 110 feet high near Sherburn in Elmet, operating daily from 0800 to 1730.",
+ "summary_of": "de4507018361",
+ "text": "TEMPORARY CRANE OPR WI 0.1NM RADIUS OF 534701.28N 0011409.31W\n(SHERBURN IN ELMET) ELEVATION 137FT AMSL (HEIGHT 110FT AGL)",
+ "to": "2026-12-07T17:30Z",
+ "type": "N",
+ "upper": ""
+}

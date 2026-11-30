@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6833,
+  -1.7667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-11-30T13:30Z",
+ "id": "Q1104/26",
+ "loc": [
+  "EGVA"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Crane up to 89 ft tall near Fairford aerodrome, about 2,300 ft north of runway 09/27 centreline.",
+ "summary_of": "d30ec7e1bc0d",
+ "text": "CRANE OPR PSN 514123N 0014604W (FAIRFORD AD, 2300FT NORTH OF RWY \n09/27 CL). HGT 89FT AGL/346.85FT AMSL",
+ "to": "2026-12-04T23:59Z",
+ "type": "N",
+ "upper": ""
+}

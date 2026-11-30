@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.2333,
+  -4.1667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-12-03T00:00Z",
+ "id": "N1010/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Lit crane 92 ft above ground at Menai Bridge, Anglesey, in low flying area 7.",
+ "summary_of": "2a858a5c84fe",
+ "text": "LIT CRANE AT PSN 531345N 0040956W (MENAI BRIDGE, ANGLESEY) IN LOW \nFLYING AREA 7 AND NIGHT SECTOR 5DN HGT 92FT AGL 252FT AMSL. \n26/11/185/LFC",
+ "to": "2027-03-03T23:59Z",
+ "type": "N",
+ "upper": ""
+}

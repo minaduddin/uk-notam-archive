@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.3667,
+  0.4833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-12-02T13:00Z",
+ "id": "Q1115/26",
+ "loc": [
+  "EGUN"
+ ],
+ "lower": "",
+ "q": "MRHW",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Personnel and equipment on runway 10/28 at EGUN for barrier maintenance; they can clear with 5 minutes' notice to air traffic control.",
+ "summary_of": "93f318e0d8f5",
+ "text": "PERSONNEL AND EQPT LOCATED ON RWY 10/28 FOR BARRIER MAINT. CAN \nVACATE WITH 5 MIN PRIOR NOTICE TO ATC.",
+ "to": "2026-12-02T15:00Z",
+ "type": "N",
+ "upper": ""
+}

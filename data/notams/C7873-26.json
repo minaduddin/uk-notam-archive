@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.7833,
+  -1.85
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-12-01T07:30Z",
+ "id": "C7873/26",
+ "loc": [
+  "EGHH"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Bournemouth aerodrome closed due to staff sickness.",
+ "summary_of": "7775bc193fda",
+ "text": "AD CLOSED DUE STAFF SICKNESS",
+ "to": "2026-12-01T08:00Z",
+ "type": "N",
+ "upper": ""
+}

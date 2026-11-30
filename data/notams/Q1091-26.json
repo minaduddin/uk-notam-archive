@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6167,
+  -1.1
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-12-03T14:30Z",
+ "id": "Q1091/26",
+ "loc": [
+  "EGUB"
+ ],
+ "lower": "",
+ "q": "CACF",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Benson approach radio frequency 136.455 MHz unavailable; for ground-to-air use by 28 Squadron only.",
+ "summary_of": "422a423defca",
+ "text": "BENSON APP VHF FREQ 136.455MHZ NOT AVBL. TO BE USED AS A/G COMMS\nFOR 28 SQUADRON ONLY. CTC SOUTHERN MIL INITIAL CTC FREQ CH134.035 OR \nFOR BENSON MATZ TRANSITS CONTACT SOUTHERN MIL CH120.905.",
+ "to": "2026-12-03T16:30Z",
+ "type": "N",
+ "upper": ""
+}

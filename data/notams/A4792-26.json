@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.15,
+  -0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-11-30T10:08Z",
+ "id": "A4792/26",
+ "loc": [
+  "EGKK"
+ ],
+ "lower": "",
+ "q": "MPXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Apron stand surfaces amended at EGKK, with concrete block paving for stands 49L to 52R.",
+ "summary_of": "4c83c1164caf",
+ "text": "AMEND AIP ENTRY FOR APRON PHYSICAL CHARACTERISTICS AS FOLLOWS:\nPARKING STANDS (A) - ALL STANDS EXCEPT AS DETAILED IN (B) BELOW.\nSURFACE: CONCRETE, PCR 1178/R/C/W/U \nPARKING STANDS (B) INCLUDES STANDS 49L, 49, 49R, 50, 51L, 51, 51R,\n52L, 52 AND 52R.\nSURFACE: CONCRETE BLOCK PAVING, PCR 787/F/C/W/U\nUK AIP EGKK AD 2.8-1 REFERS.",
+ "to": "PERM",
+ "type": "R",
+ "upper": ""
+}

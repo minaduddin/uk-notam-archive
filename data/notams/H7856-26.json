@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.1,
+  -1.0667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-12-04T16:00Z",
+ "id": "H7856/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "XXLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "1600-2130",
+ "summary": "Searchlight display within 1 nautical mile of Blidworth, from 1600 to 2130.",
+ "summary_of": "c6e762ba8ee5",
+ "text": "SEARCHLIGHT DISPLAY WI 1NM RADIUS OF 530629N 0010355W \n(BLIDWORTH). FOR INFO 07585 708303. AR-2026-11303/01.",
+ "to": "2027-02-28T21:30Z",
+ "type": "N",
+ "upper": "UNL"
+}

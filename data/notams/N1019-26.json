@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.3167,
+  0.7667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-11-30T15:49Z",
+ "id": "N1019/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "OLAS",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Aviation obstruction light out of service on a wind turbine at Racebank Offshore Windfarm, North Sea.",
+ "summary_of": "7a3facfcc0aa",
+ "text": "AIR NAVIGATION OBST LGT U/S AT PSN 531910N 0004624E (RACEBANK\nOFFSHORE WINDFARM, NORTH SEA). OBST TYPE WIND TURBINE. HGT UP TO\n591FT AGL / 591FT AMSL. FOR INFO CONTACT 07775 005465.\nAR-2026-11225/03.",
+ "to": "2027-02-26T12:00Z",
+ "type": "N",
+ "upper": ""
+}

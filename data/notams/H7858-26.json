@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.1833,
+  -0.7833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-12-05T08:00Z",
+ "id": "H7858/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 2,
+ "removed": null,
+ "sched": "0800-2200",
+ "summary": "Drone flights beyond visual line of sight within 1 nautical mile of Horton, up to 400 feet above ground level, 0800 to 2200.",
+ "summary_of": "18a36e35aad1",
+ "text": "UAS OPR BEYOND VISUAL LINE OF SIGHT (BVLOS) UTILISING VISUAL \nOBSERVERS (EXTENDED LINE OF SIGHT) WI 1NM RADIUS OF PSN\n521123N 0004639W (HORTON). MAX HGT 400FT AGL. FOR INFO 07701 076007.\nAR-2026-11328/01.",
+ "to": "2026-12-06T22:00Z",
+ "type": "N",
+ "upper": "800FT AMSL"
+}

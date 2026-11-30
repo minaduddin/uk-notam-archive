@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.15,
+  -0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-12-01T05:00Z",
+ "id": "A4801/26",
+ "loc": [
+  "EGKK"
+ ],
+ "lower": "",
+ "q": "SACF",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Airport information broadcast frequency 136.525 MHz in use at EGKK.",
+ "summary_of": "42fc808a6ef9",
+ "text": "ATIS FREQUENCY 136.525 IN USE",
+ "to": "2026-12-01T06:30Z",
+ "type": "N",
+ "upper": ""
+}

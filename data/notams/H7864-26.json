@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.8,
+  -0.65
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T23:38Z",
+ "from": "2026-12-04T14:00Z",
+ "id": "H7864/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Swarm of 100 drones within 0.1 nautical miles of Tring, Hertfordshire, up to 400 feet above ground level.",
+ "summary_of": "3cd3991bf574",
+ "text": "UAS SWARM OPR WI 0.1NM RADIUS OF 514806N 0003911W (TRING,\nHERTFORDSHIRE). SWARM MADE UP OF 100 UAS. MAX HGT 400FT AGL. FOR\nINFO 07481 557474. AR-2026-11334/01.",
+ "to": "2026-12-04T22:00Z",
+ "type": "N",
+ "upper": "900FT AMSL"
+}
