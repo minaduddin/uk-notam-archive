@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.2,
+  0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T10:30Z",
+ "from": "2026-11-30T11:00Z",
+ "id": "A4790/26",
+ "loc": [
+  "EGSC"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Training approach service not available at EGSC.",
+ "summary_of": "32a9b5529437",
+ "text": "TRG APCH NOT AVBL.",
+ "to": "2026-11-30T13:00Z",
+ "type": "N",
+ "upper": ""
+}

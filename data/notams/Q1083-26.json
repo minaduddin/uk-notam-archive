@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.2,
+  -1.3833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T10:30Z",
+ "from": "2026-12-02T16:30Z",
+ "id": "Q1083/26",
+ "loc": [
+  "EGXZ"
+ ],
+ "lower": "SFC",
+ "q": "WELW",
+ "radius": 5,
+ "removed": null,
+ "sched": "02-03 09-10 1630-2000",
+ "summary": "Air exercise with high energy manoeuvres within 4 nautical miles of Topcliffe, up to 7,800 ft, at speeds up to 450 knots.",
+ "summary_of": "9b0b531bb270",
+ "text": "AIR EXER. WILL CONDUCT HIGH ENERGY MANOEUVRES IN SUPPORT OF\nGROUND OPS WI 4NM RADIUS OF 541222N 0012253W (TOPCLIFFE). ACFT\nMAY OPR AT SPEEDS OF UP TO 450 KNOTS IAS AND MAY BE UNABLE TO\nCOMPLY WITH RAC. FOR FURTHER INFO AIC Y007/2023 REFERS. OPS CTC\nFREQ 271.400MHZ FOR INFO 07854 720917. AR-2026-11177/01.",
+ "to": "2026-12-10T20:00Z",
+ "type": "N",
+ "upper": "7800FT AMSL"
+}

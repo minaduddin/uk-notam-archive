@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.5333,
+  -1.5
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T10:30Z",
+ "from": "2026-11-30T08:47Z",
+ "id": "J4318/26",
+ "loc": [
+  "EGNV"
+ ],
+ "lower": "SFC",
+ "q": "RMXX",
+ "radius": 7,
+ "removed": null,
+ "sched": "",
+ "summary": "Temporary reserved area up to 700 ft above mean sea level at Teesside International Airport for a Prime Air beyond visual line of sight drone trial, now extended.",
+ "summary_of": "0e2601c63479",
+ "text": "AIP SUP 059/2026 TEMPORARY RESERVED AREA (TEESSIDE INTERNATIONAL\nAIRPORT) PRIME AIR BVLOS TRIAL - SUPPLEMENT EXTENDED UNTIL DEC 2027.",
+ "to": "2027-01-06T23:59Z",
+ "type": "N",
+ "upper": "700FT AMSL"
+}

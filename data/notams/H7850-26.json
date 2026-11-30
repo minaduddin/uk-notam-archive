@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.8667,
+  -0.9833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T10:30Z",
+ "from": "2026-11-30T16:00Z",
+ "id": "H7850/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WOLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "1600-2359",
+ "summary": "Lasers and searchlights within 1 nautical mile of Havant, daily from 1600 to 2359, from ground level upwards.",
+ "summary_of": "15631ff69b59",
+ "text": "LASERS, SEARCHLIGHTS WI 1NM RADIUS OF 505225N 0005832W (HAVANT).\nFOR INFO 07917669060. AR-2026-11317/01.",
+ "to": "2027-01-04T23:59Z",
+ "type": "N",
+ "upper": "UNL"
+}

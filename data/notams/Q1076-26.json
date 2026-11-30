@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6833,
+  -1.7833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T10:30Z",
+ "from": "2026-11-30T07:42Z",
+ "id": "Q1076/26",
+ "loc": [
+  "EGVA"
+ ],
+ "lower": "",
+ "q": "MRXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 09/27 at EGVA is wet, with no standing water.",
+ "summary_of": "dcea1bf3105e",
+ "text": "RWY 09/27 SFC COND IS WET WITH NO STANDING WATER",
+ "to": "2026-11-30T18:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.3667,
+  0.4833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T10:30Z",
+ "from": "2026-11-30T09:00Z",
+ "id": "Q1080/26",
+ "loc": [
+  "EGUN"
+ ],
+ "lower": "",
+ "q": "MPLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Hardstand 6 at EGUN is closed to non-participating aircraft.",
+ "summary_of": "fdc93412f72f",
+ "text": "HARDSTAND 6 CLSD TO NON-PARTICIPATING ACFT.",
+ "to": "2026-11-30T14:00Z",
+ "type": "N",
+ "upper": ""
+}

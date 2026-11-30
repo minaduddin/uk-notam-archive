@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4833,
+  -0.05
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T10:30Z",
+ "from": "2026-12-03T20:00Z",
+ "id": "C7846/26",
+ "loc": [
+  "EGLC"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone operations beyond visual line of sight within 1 nautical mile of Peckham, London, up to 400 feet above ground.",
+ "summary_of": "3a0085c1542b",
+ "text": "UAS OPR BEYOND VISUAL LINE OF SIGHT (BVLOS) UTILISING VISUAL\nOBSERVERS (EXTENDED LINE OF SIGHT) WI 1NM RADIUS OF 512850N 0000327W \n(PECKHAM, LONDON). MAX HGT 400FT AGL. FOR INFO 07915\n594836 / 07771 682929. AR-2026-11291/01.",
+ "to": "2026-12-04T04:00Z",
+ "type": "N",
+ "upper": "600FT AMSL"
+}

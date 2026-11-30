@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.3167,
+  -0.85
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T10:30Z",
+ "from": "2026-12-01T07:00Z",
+ "id": "L7500/26",
+ "loc": [
+  "EGLK"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway Echo at EGLK is closed between E2 and the western hangars.",
+ "summary_of": "f521a7354b6c",
+ "text": "TWY ECHO CLSD BTN E2 TO WESTERN HANGARS.",
+ "to": "2027-01-15T18:00Z",
+ "type": "N",
+ "upper": ""
+}

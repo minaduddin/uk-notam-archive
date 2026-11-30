@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.7,
+  -3.3333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-11-30T10:30Z",
+ "from": "2026-12-07T09:00Z",
+ "id": "Q744/26",
+ "loc": [
+  "EGQS"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway truck and caravan are unavailable at EGQS, with final aerodrome checks made from the tower's visual control room.",
+ "summary_of": "4e0e0735e400",
+ "text": "TRUCK RUNWAY CARAVAN NOT AVBL. AD LAST LOOK CHECKS WILL BE \nCARRIED OUT FROM THE TOWER IN THE VISUAL CONTROL ROOM.",
+ "to": "2026-12-09T19:00Z",
+ "type": "N",
+ "upper": ""
+}

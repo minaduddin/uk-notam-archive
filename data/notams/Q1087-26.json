@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.25,
+  -4.5333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T10:30Z",
+ "from": "2026-11-30T09:57Z",
+ "id": "Q1087/26",
+ "loc": [
+  "EGOV"
+ ],
+ "lower": "",
+ "q": "SPAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Revised operating hours at EGOV: Monday 0954 to 1100, Tuesday to Thursday 0845 to 1945, Friday 0845 to 1700.",
+ "summary_of": "d7d5911b705f",
+ "text": "REVISED ATS AND AD OPR HR:\nMON      0954-1100\nTUE-THU  0845-1945\nFRI      0845-1700",
+ "to": "2026-12-04T23:59Z",
+ "type": "R",
+ "upper": ""
+}

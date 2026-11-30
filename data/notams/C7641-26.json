@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.45,
+  -1.7167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T10:30Z",
+ "from": "2026-12-07T07:00Z",
+ "id": "C7641/26",
+ "loc": [
+  "EGBB"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Lit mobile crane up to 134 feet above ground near Birmingham Airport (EGBB).",
+ "summary_of": "c144d86a6640",
+ "text": "LIT MOBILE CRANE OPR 522642N 0014325W (118 DEG MAG 1916M FM\nBIRMINGHAM ARP) MAX HGT 134FT AGL / 425FT AMSL",
+ "to": "2026-12-13T16:00Z",
+ "type": "N",
+ "upper": ""
+}

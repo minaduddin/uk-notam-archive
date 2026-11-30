@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.3667,
+  0.4833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T10:30Z",
+ "from": "2026-11-30T09:00Z",
+ "id": "Q1079/26",
+ "loc": [
+  "EGUN"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway Alpha between Hardstand 5 and Taxiway Alpha East at EGUN is closed to non-participating aircraft.",
+ "summary_of": "850d165b76cd",
+ "text": "TWY ALPHA BETWEEN HARDSTAND 5 AND TWY ALPHA EAST CLSD TO \nNON-PARTICIPATING ACFT. CAUTION: AIRFIELD MARKING PATTERN (AMP-2) \nPANELS SITED 5FT FROM THE NORTH AND SOUTH EDGES OF TWY.",
+ "to": "2026-11-30T14:00Z",
+ "type": "N",
+ "upper": ""
+}

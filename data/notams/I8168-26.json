@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.85,
+  -4.3667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-11-30T10:30Z",
+ "from": "2026-12-03T08:00Z",
+ "id": "I8168/26",
+ "loc": [
+  "EGPF"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Mobile crane up to 89 feet above ground near Glasgow.",
+ "summary_of": "8a47bd244777",
+ "text": "MOBILE CRANE OPR PSN 555116N 0042201W (GLASGOW). MAX HGT 89FT AGL \n/ 127FT AMSL (APRX). JIB WILL BE LOWERED IN LVP. SITE CONTACT JOHN \nMELDRUM 07436070367.",
+ "to": "2026-12-03T17:30Z",
+ "type": "N",
+ "upper": ""
+}

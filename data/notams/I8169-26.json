@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.0167,
+  -7.45
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-11-30T10:30Z",
+ "from": "2026-11-30T09:30Z",
+ "id": "I8169/26",
+ "loc": [
+  "EGPR"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Revised opening hours at EGPR, varying by day of the week.",
+ "summary_of": "3261ec710985",
+ "text": "REVISED AD OPR HR:\nMON-TUE 1230-1530\nWED-THU 0830-1000\nFRI 1030-1300\nSAT 0915-1400",
+ "to": "2026-12-05T15:30Z",
+ "type": "N",
+ "upper": ""
+}

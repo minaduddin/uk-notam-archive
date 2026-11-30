@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.7667,
+  -3.0333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T10:30Z",
+ "from": "2026-11-30T14:00Z",
+ "id": "C7844/26",
+ "loc": [
+  "EGNH"
+ ],
+ "lower": "",
+ "q": "FUAU",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aviation petrol not available at EGNH.",
+ "summary_of": "84a2a72244d1",
+ "text": "AVGAS NOT AVBL",
+ "to": "2026-11-30T17:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.8667,
+  -4.45
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-11-30T10:30Z",
+ "from": "2026-12-07T06:00Z",
+ "id": "I7882/26",
+ "loc": [
+  "EGPF"
+ ],
+ "lower": "",
+ "q": "NVXX",
+ "radius": 25,
+ "removed": null,
+ "sched": "",
+ "summary": "Glasgow navigation beacon may show bearing fluctuations within 25 nautical miles due to a temporary crane.",
+ "summary_of": "652d20db4c8d",
+ "text": "VOR/DME GOW/GLASGOW 115.40 MHZ CH101X THERE MAY BE OBSERVATIONS OF\nDVOR BEARING FLUCTUATIONS WITHIN THE 355-040 DEG. MAG. SECTOR\nRADIALS FROM THE GLASGOW VOR/DME STATION, DUE TO A TEMPORARY\nCRANE IN THE VICINITY",
+ "to": "2027-01-30T18:00Z",
+ "type": "N",
+ "upper": ""
+}

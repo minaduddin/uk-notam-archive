@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6,
+  -0.0833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T10:30Z",
+ "from": "2026-12-02T00:00Z",
+ "id": "N1004/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Lit crane up to 236 ft above ground level at West Green, London.",
+ "summary_of": "00ece132a43a",
+ "text": "LIT CRANE AT PSN 513539N 0000456W (WEST GREEN, LONDON) IN LOW \nFLYING AREA THAMES VALLEY AVOIDANCE AREA DAY AND NIGHT. HGT 236FT \nAGL/ 336FT AMSL. 26/11/182/LFC",
+ "to": "2027-03-02T23:59Z",
+ "type": "N",
+ "upper": ""
+}

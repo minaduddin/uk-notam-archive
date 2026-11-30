@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.1333,
+  0.95
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T10:30Z",
+ "from": "2026-12-01T00:01Z",
+ "id": "Q1085/26",
+ "loc": [
+  "EGUW"
+ ],
+ "lower": "",
+ "q": "CPAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Precision approach radar for runway 05/23 at EGUW is unavailable due to work in progress.",
+ "summary_of": "dd6e7674e316",
+ "text": "PAR 05/23 NOT AVBL DUE WIP",
+ "to": "2027-02-28T17:00Z",
+ "type": "N",
+ "upper": ""
+}

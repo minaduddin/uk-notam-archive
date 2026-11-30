@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.05,
+  -0.3833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T10:30Z",
+ "from": "2026-12-01T10:30Z",
+ "id": "J4323/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "RTCS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Temporary restricted area C west of Meppershall aerodrome, surface to 3,500 ft above mean sea level, covering all aircraft, drones and balloons.",
+ "summary_of": "e0244ff71371",
+ "text": "RESTRICTED AREA (TEMPORARY) INSTALLED (WEST OF MEPPERSHALL AD)\nAREA C. WI AREA BOUNDED BY: 520038.0N 0002832.0W - \n520606.0N 0001712.0W - 515941.0N 0002619.0W - 520038.0N 0002832.0W.\nAPPLIES TO ALL ACFT INCLUDING ANY SMALL BALLOON, ANY KITE, ANY\nUAS AND ANY PARACHUTE INCLUDING A PARASCENDING PARACHUTE OR\nPARAMOTOR. DOES NOT APPLY TO ANY ACFT FLYING IN ACCORDANCE WITH\nEXCEPTIONS STATED IN THE BRIEFING SHEET. A BRIEFING SHEET BFS\n144/2026 WITH CHART, REFERS. FURTHER DETAILS WWW.NATS.AERO/AIS.\nRESTRICTION OF FLYING REGULATIONS MADE UNDER ARTICLE 239 OF THE\nAIR NAV ORDER 2016. AR-2026-10868/03.",
+ "to": "2026-12-01T11:25Z",
+ "type": "N",
+ "upper": "3500FT AMSL"
+}

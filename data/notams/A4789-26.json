@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.15,
+  -0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T10:30Z",
+ "from": "2026-11-30T06:49Z",
+ "id": "A4789/26",
+ "loc": [
+  "EGKK"
+ ],
+ "lower": "",
+ "q": "MPXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Changed surface details for aircraft parking stands at EGKK, including concrete block paving on stands 49L to 52R.",
+ "summary_of": "48fc8a69fff7",
+ "text": "AMEND AIP ENTRY FOR APRON PHYSICAL CHARACTERISTICS AS FOLLOWS:\nPARKING STANDS (A) - ALL STANDS EXCEPT AS DETAILED IN (B) BELOW.\nSURFACE: CONCRETE, PCR 1178/R/C/W/U \nPARKING STANDS (B) INCLUDES STANDS 49L, 49, 49R, 50L, 50, 50R, 51L,\n51, 51R, 52L, 52 AND 52R. SURFACE: CONCRETE BLOCK PAVING, PCR \n787/F/C/W/U. UK AIP AD 2.8-1 REFERS.",
+ "to": "PERM",
+ "type": "N",
+ "upper": ""
+}

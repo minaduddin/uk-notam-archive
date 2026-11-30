@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.15,
+  -1.75
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T10:30Z",
+ "from": "2026-11-30T09:30Z",
+ "id": "B1947/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "SELC",
+ "radius": 30,
+ "removed": null,
+ "sched": "",
+ "summary": "Lower airspace radar service at Boscombe Down is closed, covering 30 nautical miles.",
+ "summary_of": "a73297abff7f",
+ "text": "BOSCOMBE DOWN LOWER AIRSPACE RADAR SERVICE CLSD",
+ "to": "2026-11-30T17:00Z",
+ "type": "N",
+ "upper": ""
+}

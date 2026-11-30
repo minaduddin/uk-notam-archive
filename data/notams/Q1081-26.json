@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.3667,
+  0.4833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-11-30T10:30Z",
+ "from": "2026-11-30T09:00Z",
+ "id": "Q1081/26",
+ "loc": [
+  "EGUN"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiways Charlie North, Delta North and part of Alpha at EGUN are closed to non-participating aircraft.",
+ "summary_of": "36d795d27c60",
+ "text": "TWY CHARLIE NORTH, TWY DELTA NORTH, AND TWY ALPHA BETWEEN TWY \nDELTA NORTH AND AMC RAMP CLOSED TO NON-PARTICIPATING ACFT.",
+ "to": "2026-11-30T14:00Z",
+ "type": "N",
+ "upper": ""
+}
