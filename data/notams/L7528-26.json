@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6667,
+  -0.3
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-03T19:00Z",
+ "id": "L7528/26",
+ "loc": [
+  "EGTR"
+ ],
+ "lower": "SFC",
+ "q": "WOLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Laser display within 1 nautical mile of Green Street, Elstree, from ground level upwards.",
+ "summary_of": "cb2f6c1d8666",
+ "text": "LASER DISPLAY WI 1NM RADIUS OF 514011N 0001824W (GREEN STREET,\nELSTREE). FOR INFO 01923 856812. AR-2026-11370/01.",
+ "to": "2026-12-03T19:10Z",
+ "type": "N",
+ "upper": "UNL"
+}

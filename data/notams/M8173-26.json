@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.6167,
+  -4.4167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-02T09:00Z",
+ "id": "M8173/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "FL195",
+ "q": "RMCA",
+ "radius": 50,
+ "removed": null,
+ "sched": "",
+ "summary": "North Wales military training areas activated at EGTT, between 0900 and 1915, with heights from 19,500 ft to 66,000 ft.",
+ "summary_of": "1f1574e4404b",
+ "text": "THE FOLLOWING NORTH WALES MILITARY TRAINING AREAS ACTIVATED:\nNORTH LOW  0900-1915 FL195-FL260\nNORTH LOW  1300-1500 FL195-FL285\nNORTH LOW  1630-1800 FL195-FL285\nNORTH HIGH 1300-1500 FL285-FL660\nNORTH HIGH 1630-1800 FL285-FL660\nSOUTH LOW  0900-1915 FL195-FL260\nSOUTH LOW  1300-1500 FL195-FL285\nSOUTH LOW  1630-1800 FL195-FL285\nSOUTH HIGH 1300-1500 FL285-FL660\nSOUTH HIGH 1630-1800 FL285-FL660",
+ "to": "2026-12-02T19:15Z",
+ "type": "N",
+ "upper": "FL660"
+}

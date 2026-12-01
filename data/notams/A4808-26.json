@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5167,
+  -0.5333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-07T13:00Z",
+ "id": "A4808/26",
+ "loc": [
+  "EGLL"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "1300-2359",
+ "summary": "Swarm of 500 drones operating within 0.3 nautical miles of Slough, up to 394 feet above ground, 1300 to 2359.",
+ "summary_of": "23675b4ab9d2",
+ "text": "UAS SWARM OPR WI 0.3NM RADIUS OF 513105N 0003221W (SLOUGH). SWARM\nMADE UP OF 500 UAS. MAX HGT 394FT AGL. FOR INFO 07500 873866.\nAR-2026-11348/01.",
+ "to": "2027-02-07T23:59Z",
+ "type": "N",
+ "upper": "600FT AMSL"
+}

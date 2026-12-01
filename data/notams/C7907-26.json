@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.5667,
+  -1.3167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-03T17:30Z",
+ "id": "C7907/26",
+ "loc": [
+  "EGNV"
+ ],
+ "lower": "SFC",
+ "q": "WOLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "1730-2030",
+ "summary": "Laser display within 1 nautical mile of Stockton-on-Tees, between 1730 and 2030.",
+ "summary_of": "331588df2686",
+ "text": "LASER DISPLAY WI 1NM RADIUS OF 543347N 0011833W \n(STOCKTON-ON-TEES). FOR INFO 07768 628601. AR-2026-11273/01.",
+ "to": "2026-12-06T20:30Z",
+ "type": "N",
+ "upper": "UNL"
+}

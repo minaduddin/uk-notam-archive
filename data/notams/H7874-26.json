@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.1333,
+  -6.0333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-02T10:00Z",
+ "id": "H7874/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "SFC",
+ "q": "XXLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "1000-1600",
+ "summary": "Underslung load operations near County Down, Northern Ireland, up to 2,900 feet, between 1000 and 1600.",
+ "summary_of": "5e28686edd19",
+ "text": "CIVIL AIRCRAFT NOTIFICATION PROCEDURE - UNDERSLUNG LOADS OPR WI \n2NM RADIUS OF PSN 540812N 0060154W (COUNTY DOWN, NORTHERN IRELAND) \nLOW FLYING AREA 19. MAX HGT 500FT AGL. ACFT MAY BE RESTRICTED IN \nABILITY TO MANOEUVRE AND UNABLE TO COMPLY WITH RAC OPS CTC \n07776 462424. 26/12/001/LFC",
+ "to": "2026-12-03T16:00Z",
+ "type": "N",
+ "upper": "2900FT AMSL"
+}

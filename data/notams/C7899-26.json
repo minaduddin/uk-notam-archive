@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.3667,
+  -2.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-04T00:20Z",
+ "id": "C7899/26",
+ "loc": [
+  "EGGD"
+ ],
+ "lower": "",
+ "q": "AECD",
+ "radius": 21,
+ "removed": null,
+ "sched": "",
+ "summary": "Bristol control area, control zone and aerodrome traffic zone deactivated, with no air traffic service at EGGD.",
+ "summary_of": "689dba70eed0",
+ "text": "BRISTOL CTA/CTR/ATZ DEACTIVATED. ATS NOT AVBL, FREQUENCIES \nWILL NOT BE MONITORED. AIRSPACE REVERTS TO CLASS G. IN THE EVENT OF \nAN EMERG CTC CONTROL CENTRE ON 01275 473400",
+ "to": "2026-12-04T05:00Z",
+ "type": "N",
+ "upper": ""
+}

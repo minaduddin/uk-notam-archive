@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4667,
+  -2.6667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-01T12:00Z",
+ "id": "H7879/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "1200-2200",
+ "summary": "Swarm of 25 drones at Bristol up to 165 feet above ground, between 1200 and 2200.",
+ "summary_of": "2dd028e8e5e9",
+ "text": "UAS SWARM OPR WI AREA BOUNDED BY \n512813N 0023938W - 512814N 0023938W - 512816N 0023930W - \n512817N 0023925W - 512816N 0023924W - 512814N 0023924W - \n512812N 0023924W - 512811N 0023927W - 512810N 0023929W - \n512810N 0023931W - 512811N 0023931W - 512811N 0023932W - \n512812N 0023933W - 512811N 0023934W - 512813N 0023938W (BRISTOL). \nSWARM MADE UP OF 25 UAS. MAX HGT 165FT AGL. FOR INFO 07752 050515 / \n07756 688617. AR-2026-11162/01.",
+ "to": "2026-12-02T22:00Z",
+ "type": "N",
+ "upper": "400FT AMSL"
+}

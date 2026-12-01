@@ -1,0 +1,25 @@
+{
+ "coord": [
+  58.65,
+  -4.75
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-02T10:30Z",
+ "id": "M8171/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "SFC",
+ "q": "RDCA",
+ "radius": 11,
+ "removed": null,
+ "sched": "",
+ "summary": "Danger area EGD802 at Cape Wrath (South East) activated, from ground level up to 24,000 ft.",
+ "summary_of": "c79f3f2bc7d3",
+ "text": "DANGER AREA EGD802 CAPE WRATH (SOUTH EAST) ACTIVATED",
+ "to": "2026-12-02T18:30Z",
+ "type": "N",
+ "upper": "24000FT AMSL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.1,
+  -5.6667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-01T08:10Z",
+ "id": "L7521/26",
+ "loc": [
+  "EGHC"
+ ],
+ "lower": "",
+ "q": "MRLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Grass runways 02/20 and 11/29 closed at EGHC.",
+ "summary_of": "f1da1ebeb65f",
+ "text": "GRASS RWY 02/20 AND GRASS RWY 11/29 CLSD",
+ "to": "2027-02-27T12:45Z",
+ "type": "N",
+ "upper": ""
+}

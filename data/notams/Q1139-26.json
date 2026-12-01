@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.65,
+  0.55
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-01T09:19Z",
+ "id": "Q1139/26",
+ "loc": [
+  "EGYM"
+ ],
+ "lower": "",
+ "q": "ICXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Instrument landing system for runway 23 at EGYM is restricted, with an unreliable glide path and localiser and distance measuring equipment only.",
+ "summary_of": "827f32d5cae7",
+ "text": "ILS RWY 23 RESTRICTED. GLIDEPATH UNRELIABLE. EXPECT LOCALISER/DME \nONLY",
+ "to": "2027-01-31T23:59Z",
+ "type": "N",
+ "upper": ""
+}

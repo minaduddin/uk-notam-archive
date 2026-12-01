@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4667,
+  -1.15
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-04T08:00Z",
+ "id": "H7872/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WPLW",
+ "radius": 4,
+ "removed": null,
+ "sched": "",
+ "summary": "Parachuting within 3 nautical miles of Kimcote up to 5,600 feet, with drop height subject to air traffic control clearance.",
+ "summary_of": "505d89fa7a1e",
+ "text": "PJE WI 3NM RADIUS OF 522743N 0010921W (KIMCOTE). DROP HGT SUBJ \nATC CLR. FOR INFO 07817 484395. AR-2026-11268/02.",
+ "to": "2026-12-04T13:00Z",
+ "type": "N",
+ "upper": "5600FT AMSL"
+}

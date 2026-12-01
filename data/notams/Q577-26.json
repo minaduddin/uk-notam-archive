@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.7,
+  -3.3333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-08T08:30Z",
+ "id": "Q577/26",
+ "loc": [
+  "EGQS"
+ ],
+ "lower": "",
+ "q": "NNAS",
+ "radius": 25,
+ "removed": null,
+ "sched": "",
+ "summary": "Tactical air navigation beacon at Lossiemouth, channel 50X, out of service due to a power outage.",
+ "summary_of": "418502451b46",
+ "text": "TACAN LSM/LOSSIEMOUTH FREQ 111.300MHZ CH50X U/S DUE POWER OUTAGE",
+ "to": "2026-12-08T18:30Z",
+ "type": "N",
+ "upper": ""
+}

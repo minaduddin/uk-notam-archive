@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.55,
+  -4.8
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-01T11:55Z",
+ "id": "N1021/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "",
+ "q": "OLAS",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Obstacle light at Dalnacroich reported unserviceable; the obstacle is 75 ft high, 1,900 ft above sea level.",
+ "summary_of": "a0ca5c9ef689",
+ "text": "REPORT OF AIR NAV OBST LGT U/S PSN 573317N 0044742W \n(DALNACROICH). HGT 75FT AGL/1900FT AMSL. FOR INFO 01613 790400. \nAR-2026-11373/01.",
+ "to": "2027-01-31T00:00Z",
+ "type": "N",
+ "upper": ""
+}

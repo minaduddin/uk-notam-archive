@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.5833,
+  -5.7167
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-01T15:30Z",
+ "id": "I8211/26",
+ "loc": [
+  "EGAC"
+ ],
+ "lower": "",
+ "q": "SPLC",
+ "radius": 16,
+ "removed": null,
+ "sched": "1530-1600, 1730-1800, 1930-2000",
+ "summary": "Belfast City air traffic service unavailable during staff breaks between 1530 and 2000 due to staff shortages.",
+ "summary_of": "37131e90a548",
+ "text": "BELFAST CITY ATS NOT AVBL DUE STAFF SHORTAGES. ATCO BREAKS \nPLANNED TO MINIMISE DISRUPTION. IN THE EVENT OF AN EMERG, PILOTS ARE \nTO MAKE BLIND CALLS ON CH122.830 AND CTC FIRE 028 9093 5222.",
+ "to": "2026-12-01T20:00Z",
+ "type": "N",
+ "upper": ""
+}

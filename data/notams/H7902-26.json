@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.8167,
+  -4.1167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-02T05:30Z",
+ "id": "H7902/26",
+ "loc": [
+  "EGFD"
+ ],
+ "lower": "SFC",
+ "q": "WLLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "MON- FRI 0530-1500 EXC DEC 24 25",
+ "summary": "Weather balloon releases within one nautical mile of Llanbedr Aerodrome, Monday to Friday, 0530 to 1500.",
+ "summary_of": "6d19dbe0432e",
+ "text": "MET BALLOON RELEASE/S WI 1NM RADIUS OF 524905N 0040729W (LLANBEDR \nAD). THIS ACTIVITY WILL NOT BE WHOLLY CONTAINED WI LATERAL DIMENSION \nAS NOTIFIED. FOR INFO 0114 213 1050. AR-2026-11315/01.",
+ "to": "2027-02-26T15:00Z",
+ "type": "N",
+ "upper": "UNL"
+}

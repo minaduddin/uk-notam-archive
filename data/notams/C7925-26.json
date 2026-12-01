@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.5167,
+  -1.4333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-02T02:00Z",
+ "id": "C7925/26",
+ "loc": [
+  "EGNV"
+ ],
+ "lower": "",
+ "q": "FAXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Radio navigation aid frequency check in progress at EGNV.",
+ "summary_of": "15c82c04fec2",
+ "text": "NAVAID RADIO FREQ CHECK IN PROGRESS. ANY INTERFERENCE REPORT TO\nAIRPORT DUTY MANAGER 07341568547)",
+ "to": "2026-12-04T04:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.8833,
+  -5.05
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-01T12:03Z",
+ "id": "N1022/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "",
+ "q": "OLAS",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Obstacle light at Strone reported unserviceable; the obstacle is 75 ft high, 1,600 ft above sea level.",
+ "summary_of": "732764b18818",
+ "text": "REPORT OF AIR NAV OBST LGT U/S PSN 565329N 0050236W (STRONE).\nHGT 75FT AGL/1600FT AMSL. FOR INFO 01613 790400. AR-2026-11374/01.",
+ "to": "2027-01-31T00:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.4167,
+  -1.2
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-02T08:04Z",
+ "id": "H7885/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WGLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Multiple paragliders within 2 nautical miles of Carlton Bank, North Yorkshire, up to 3,600 feet, between sunrise and sunset.",
+ "summary_of": "b44ea9ee662e",
+ "text": "CIVIL AIRCRAFT NOTIFICATION PROCEDURE - MULTIPLE PARAGLIDERS OPR \nWI 2NM RADIUS OF PSN 542455N 0011206W (CARLTON BANK, NORTH \nYORKSHIRE) LOW FLYING AREA 11 . 2000FT AGL. CTC 07803 956953. \n26/12/002/LFC",
+ "to": "2026-12-02T15:44Z",
+ "type": "N",
+ "upper": "3600FT AMSL"
+}

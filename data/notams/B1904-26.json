@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.3667,
+  -4.15
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-08T08:00Z",
+ "id": "B1904/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "GWXX",
+ "radius": 4,
+ "removed": null,
+ "sched": "0800-1700",
+ "summary": "Radio frequency jamming affecting aircraft within 3 nautical miles up to 34,700 feet, reported under EGTT.",
+ "summary_of": "16ceb618b04c",
+ "text": "VHF (138-174MHZ) AND UHF (400-470MHZ) RADIO FREQ JAMMING. JAMMERS \nLOCATED AT PSN 502143N 0040929W. ACTIVITY MAY AFFECT ACFT WI 3NM SFC \nTO 34700FT AMSL OR ABOVE (ALL DIRECTIONS). RADIO COM SYSTEMS OPR WI \nTHE AFFECTED FREQ BANDS MAY SUFFER INTERMITTENT OR TOTAL LOSS OF \nSER. FOR INFO / CEASE JAMMING CTC 07725 824785 / 07481 507289 / \n07904 992802.  AR-2026-10640/01.",
+ "to": "2026-12-10T17:00Z",
+ "type": "N",
+ "upper": ""
+}

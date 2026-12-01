@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.5167,
+  -1.4333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-02T05:15Z",
+ "id": "C7887/26",
+ "loc": [
+  "EGNV"
+ ],
+ "lower": "",
+ "q": "FFCH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Airport fire and rescue cover raised to category 7 at EGNV at set times on named days.",
+ "summary_of": "c707d9917abe",
+ "text": "RFFS CAT UPGRADED TO CAT 7\nWED: 0515-0600, 1430-1515\nTHU: 1815-1940\nFRI: 0100-0200, 1140-1345\nSAT: 2330-0030\nSUN: 1650-1815",
+ "to": "2026-12-06T18:15Z",
+ "type": "N",
+ "upper": ""
+}

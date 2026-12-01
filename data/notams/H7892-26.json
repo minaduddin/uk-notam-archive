@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.3667,
+  -4.2667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-07T09:00Z",
+ "id": "H7892/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 2,
+ "removed": null,
+ "sched": "0900-1600",
+ "summary": "Drone flights beyond visual line of sight within 1.1 nautical miles of Antony, up to 400ft above ground, 0900 to 1600 daily.",
+ "summary_of": "ee9dd5138b3d",
+ "text": "UAS OPR BEYOND VISUAL LINE OF SIGHT (BVLOS) UTILISING VISUAL\nOBSERVERS (EXTENDED LINE OF SIGHT) WI 1.1NM RADIUS OF \n502219N 0041556W (ANTONY). MAX HGT 400FT AGL. FOR INFO 07479 252635.\nAR-2026-11369/01.",
+ "to": "2026-12-09T16:00Z",
+ "type": "N",
+ "upper": "800FT AMSL"
+}

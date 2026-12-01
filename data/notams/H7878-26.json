@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.0833,
+  -2.8
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-03T08:00Z",
+ "id": "H7878/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WPLW",
+ "radius": 9,
+ "removed": null,
+ "sched": "",
+ "summary": "Parachuting within 8 nautical miles of Credenhill up to 13,100 feet, with drop height subject to air traffic control clearance.",
+ "summary_of": "1f83053f0df1",
+ "text": "PJE WI 8NM RADIUS OF 520450N 0024805W (CREDENHILL). DROP HGT SUBJ \nTO ATC CLR. FOR INFO 07817 484395. AR-2026-11267/02.",
+ "to": "2026-12-03T16:30Z",
+ "type": "N",
+ "upper": "13100FT AMSL"
+}

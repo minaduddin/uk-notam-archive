@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.8333,
+  1.35
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-03T09:00Z",
+ "id": "H7904/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 4,
+ "removed": null,
+ "sched": "0900-1600",
+ "summary": "Drone flights beyond visual line of sight between Ingworth and Edingthorpe Green, up to 400ft above ground, 0900 to 1600 daily.",
+ "summary_of": "2a74be8724d1",
+ "text": "UAS OPR BEYOND VISUAL LINE OF SIGHT (BVLOS) UTILISING VISUAL\nOBSERVERS (EXTENDED LINE OF SIGHT) WI AREA BOUNDED BY \n525000N 0012530E - 524928N 0012521E - 524913N 0012029E - \n524820N 0011704E - 524937N 0011607E - 525032N 0012006E - \n525018N 0012521E - 525000N 0012530E (INGWORTH TO EDINGTHORPE GREEN). \nMAX HGT 400FT AGL. FOR INFO 07399 828318. AR-2026-11383/01.",
+ "to": "2026-12-04T16:00Z",
+ "type": "N",
+ "upper": "600FT AMSL"
+}

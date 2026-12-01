@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.5,
+  -6.8667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-01T18:15Z",
+ "id": "I8206/26",
+ "loc": [
+  "EGPU"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Out of hours aircraft movements not permitted at EGPU, except air ambulance and search and rescue.",
+ "summary_of": "16c5e8d6d206",
+ "text": "NO OUT OF HOURS MOVEMENTS EXCEPT AIR AMBULANCE AND SAR.",
+ "to": "2026-12-31T12:00Z",
+ "type": "N",
+ "upper": ""
+}

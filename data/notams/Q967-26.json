@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.35,
+  0.7667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-08T08:30Z",
+ "id": "Q967/26",
+ "loc": [
+  "EGXH"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 2,
+ "removed": null,
+ "sched": "08-10 14-17 0830-1630",
+ "summary": "Unmanned aircraft (drone) operations in an area around RAF Honington, up to 400 feet above ground level.",
+ "summary_of": "f078896a82e8",
+ "text": "UAS OPR WI AREA BOUNDED BY:\n522055N 0004609E - 522056N 0004610E - 522103N 0004627E - \n522101N 0004655E - 522054N 0004717E - 522046N 0004731E - \n522035N 0004734E - 522031N 0004724E - 522030N 0004708E - \n522028N 0004647E - 522026N 0004605E - 522022N 0004512E -\n522028N 0004504E - 522033N 0004503E - 522040N 0004606E - \n522055N 0004608E - 522055N 0004609E (RAF HONINGTON). MAX HGT \n400FT AGL. FOR INFO 07812 149767. AR-2026-11168/01.",
+ "to": "2026-12-17T16:30Z",
+ "type": "N",
+ "upper": "600FT AMSL"
+}

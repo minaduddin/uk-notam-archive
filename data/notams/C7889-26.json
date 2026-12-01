@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.2833,
+  -0.7833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-01T08:30Z",
+ "id": "C7889/26",
+ "loc": [
+  "EGLF"
+ ],
+ "lower": "",
+ "q": "PBXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "01-06 08-10 15 0830-1600",
+ "summary": "Helicopter route east unavailable at EGLF on set days, 0830 to 1600.",
+ "summary_of": "df2cd1c68634",
+ "text": "HEL RTE EAST NOT AVBL",
+ "to": "2026-12-15T16:00Z",
+ "type": "N",
+ "upper": ""
+}

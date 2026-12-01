@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6833,
+  -1.7833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-01T08:38Z",
+ "id": "Q1136/26",
+ "loc": [
+  "EGVA"
+ ],
+ "lower": "",
+ "q": "MRXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 09/27 at EGVA is wet, with less than a tenth of an inch of standing water.",
+ "summary_of": "7a14a8248b30",
+ "text": "RWY 09/27 SFC COND IS WET WITH LESS THAN 1/10TH INCH OF STANDING \nWATER",
+ "to": "2026-12-01T18:00Z",
+ "type": "N",
+ "upper": ""
+}

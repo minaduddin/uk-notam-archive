@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.5833,
+  -0.3667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-03T00:00Z",
+ "id": "C7916/26",
+ "loc": [
+  "EGNJ"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Illuminated crane near Humberside, up to 115 feet above ground level.",
+ "summary_of": "19e0109da570",
+ "text": "LIT CRANE OPR AT PSN 533517N 0002132W (342 DEG MAG, 1701M FM\nHUMBERSIDE ARP) MAX HGT 194FT AMSL, 115FT AGL",
+ "to": "2026-12-04T23:59Z",
+ "type": "N",
+ "upper": ""
+}

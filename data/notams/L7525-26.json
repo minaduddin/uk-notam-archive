@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.2167,
+  -0.1333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-01T10:15Z",
+ "id": "L7525/26",
+ "loc": [
+  "EGKR"
+ ],
+ "lower": "",
+ "q": "FFCG",
+ "radius": 5,
+ "removed": null,
+ "sched": "0900-1700",
+ "summary": "Rescue and fire fighting service at EGKR reduced to category A1/H1 from 0900 to 1700 due to staff sickness.",
+ "summary_of": "9a103ce439bf",
+ "text": "RFFS DOWNGRADED TO CAT A1/H1 DUE TO STAFF SICKNESS.",
+ "to": "2026-12-03T17:00Z",
+ "type": "N",
+ "upper": ""
+}

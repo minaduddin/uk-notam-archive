@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.6167,
+  -5.8833
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-02T09:00Z",
+ "id": "I8210/26",
+ "loc": [
+  "EGAC"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Mobile crane operating near Belfast City, up to 67ft above ground.",
+ "summary_of": "c0af8cc99abc",
+ "text": "MOBILE CRANE OPR PSN 543651N 0055306W (BELFAST CITY). MAX HGT \n67FT AGL, 77FT AMSL.",
+ "to": "2026-12-02T14:00Z",
+ "type": "N",
+ "upper": ""
+}

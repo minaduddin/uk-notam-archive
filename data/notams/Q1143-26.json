@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-02T08:00Z",
+ "id": "Q1143/26",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "MXHW",
+ "radius": 5,
+ "removed": null,
+ "sched": "WED-FRI 0800-1100",
+ "summary": "Workers and equipment between taxiways Victor and Tango at EGUL, Wednesday to Friday, 0800 to 1100.",
+ "summary_of": "9cac9da070e8",
+ "text": "MEN AND EQUIPMENT WORKING BTN TWY VICTOR AND TWY TANGO.",
+ "to": "2026-12-04T11:00Z",
+ "type": "N",
+ "upper": ""
+}

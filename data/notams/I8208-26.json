@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.4833,
+  -7.3667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-01T11:19Z",
+ "id": "I8208/26",
+ "loc": [
+  "EGPL"
+ ],
+ "lower": "",
+ "q": "FMLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 06 anemometer out of service at EGPL; winds are derived from the runway 24 anemometer.",
+ "summary_of": "2a99682507b8",
+ "text": "RWY 06 ANEMOMETER U/S. ALL WINDS DERIVED FM RWY 24 ANEMOMETER.",
+ "to": "2026-12-16T16:30Z",
+ "type": "N",
+ "upper": ""
+}

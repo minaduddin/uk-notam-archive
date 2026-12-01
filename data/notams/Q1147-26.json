@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.65,
+  0.55
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-01T14:12Z",
+ "id": "Q1147/26",
+ "loc": [
+  "EGYM"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Marham aerodrome opening hours at EGYM: Tuesday 0800 to 1745, Wednesday 0800 to 1730, Thursday 0845 to 1545, closed Friday to Sunday.",
+ "summary_of": "8c238d5f5a84",
+ "text": "MARHAM AD OPR HOURS:\nTUE - 0800-1745\nWED - 0800-1730\nTHU - 0845-1545\nFRI - CLOSED\nSAT/SUN - CLOSED",
+ "to": "2026-12-06T23:59Z",
+ "type": "N",
+ "upper": ""
+}

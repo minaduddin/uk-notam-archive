@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.8167,
+  1.4833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-01T15:51Z",
+ "from": "2026-12-03T09:00Z",
+ "id": "H7896/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 4,
+ "removed": null,
+ "sched": "0900-1600",
+ "summary": "Drone flights beyond visual line of sight between Spa Common and Happisburgh, up to 400ft above ground, 0900 to 1600 daily.",
+ "summary_of": "5896962e66f5",
+ "text": "UAS OPR BEYOND VISUAL LINE OF SIGHT (BVLOS) UTILISING VISUAL\nOBSERVERS (EXTENDED LINE OF SIGHT) WI AREA BOUNDED BY \n525004N 0012424E - 524931N 0012659E - 524938N 0013248E - \n524917N 0013319E - 524855N 0013258E - 524853N 0012728E - \n524935N 0012359E - 525004N 0012424E (BTN SPA COMMON AND \nHAPPISBURGH). MAX HGT 400FT AGL. FOR INFO 07399 828318. \nAR-2026-11380/01.",
+ "to": "2026-12-04T16:00Z",
+ "type": "N",
+ "upper": "600FT AMSL"
+}
