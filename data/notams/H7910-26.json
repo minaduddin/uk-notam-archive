@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.0667,
+  -4.8333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-03T11:00Z",
+ "id": "H7910/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "SFC",
+ "q": "WDLW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Explosive demolitions at Chirmorrie within a 0.16 nautical mile radius, up to 1,900 ft above sea level.",
+ "summary_of": "1de005f7a460",
+ "text": "EXPLOSIVE DEMOLITIONS WI 0.16NM RADIUS OF 550333N 0044951W \n(CHIRMORRIE). FOR INFO 07501 495283 / 07881 787364. AR-2026-11399/01.",
+ "to": "2026-12-03T16:00Z",
+ "type": "N",
+ "upper": "1900FT AMSL"
+}

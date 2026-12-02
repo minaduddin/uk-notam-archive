@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.5167,
+  -4.6
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-02T10:00Z",
+ "id": "I8230/26",
+ "loc": [
+  "EGPK"
+ ],
+ "lower": "",
+ "q": "FAXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Drinking water servicing vehicles out of service at EGPK.",
+ "summary_of": "4552b9c81fea",
+ "text": "POTABLE WATER SERVICING VEHICLES OFFLINE.",
+ "to": "2026-12-07T23:59Z",
+ "type": "N",
+ "upper": ""
+}

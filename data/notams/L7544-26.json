@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6,
+  -4.0667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-05T09:00Z",
+ "id": "L7544/26",
+ "loc": [
+  "EGFH"
+ ],
+ "lower": "",
+ "q": "FFCG",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Rescue and firefighting cover downgraded to category 0 at EGFH.",
+ "summary_of": "6b9d37e60f0c",
+ "text": "RFFS DOWNGRADED TO CAT 0",
+ "to": "2026-12-06T16:00Z",
+ "type": "N",
+ "upper": ""
+}

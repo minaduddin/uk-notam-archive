@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.9667,
+  0.9167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-03T18:00Z",
+ "id": "M8204/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "FL195",
+ "q": "RMCA",
+ "radius": 77,
+ "removed": null,
+ "sched": "",
+ "summary": "Temporary reserved area TRA 003 activated near EGTT, radius 77 nautical miles, between 19,500 and 24,500 feet.",
+ "summary_of": "e331081cd522",
+ "text": "TRA 003 ACTIVATED.",
+ "to": "2026-12-03T19:45Z",
+ "type": "N",
+ "upper": "FL245"
+}

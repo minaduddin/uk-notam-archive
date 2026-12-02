@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.5833,
+  -5.7167
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-02T13:45Z",
+ "id": "I8233/26",
+ "loc": [
+  "EGAC"
+ ],
+ "lower": "",
+ "q": "SPLT",
+ "radius": 16,
+ "removed": null,
+ "sched": "",
+ "summary": "Belfast City radar may be unavailable due to staffing, with Aldergrove radar possibly helping guide aircraft onto the Belfast City approach.",
+ "summary_of": "c2350bd3499e",
+ "text": "BELFAST CITY RADAR MAY NOT BE AVBL DUE STAFFING. ALDERGROVE RADAR \nMAY PROVIDE ASSISTANCE WITH VECTORING ON TO THE BELFAST CITY ILS.",
+ "to": "2026-12-02T21:30Z",
+ "type": "N",
+ "upper": ""
+}

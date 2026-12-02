@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.7333,
+  1.0667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-03T09:00Z",
+ "id": "H7917/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 4,
+ "removed": null,
+ "sched": "0900-1600",
+ "summary": "Drones flying beyond the operator's visual line of sight in an area at Sparham, up to 400 ft, from 9am to 4pm daily.",
+ "summary_of": "e69478efc6e4",
+ "text": "UAS OPR BEYOND VISUAL LINE OF SIGHT (BVLOS) UTILISING VISUAL\nOBSERVERS (EXTENDED LINE OF SIGHT) WI AREA BOUNDED BY \n524652N 0010732E - 524515N 0010716E - 524126N 0010025E - \n524228N 0005858E - 524629N 0010546E - 524652N 0010732E (SPARHAM). \nMAX HGT 400FT AGL. FOR INFO 07399 828318. AR-2026-11385/01.",
+ "to": "2026-12-04T16:00Z",
+ "type": "N",
+ "upper": "600FT AMSL"
+}

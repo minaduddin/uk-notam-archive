@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.6833,
+  1.2833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-02T10:39Z",
+ "id": "A4823/26",
+ "loc": [
+  "EGSH"
+ ],
+ "lower": "",
+ "q": "MXXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Illuminated sign for taxiway Alpha unserviceable at EGSH.",
+ "summary_of": "129d5145e538",
+ "text": "TWY ALPHA ILLUMINATED SIGN U/S",
+ "to": "2026-12-11T21:30Z",
+ "type": "N",
+ "upper": ""
+}

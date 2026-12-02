@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.4333,
+  -5.0
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-02T00:00Z",
+ "id": "C7926/26",
+ "loc": [
+  "EGHQ"
+ ],
+ "lower": "",
+ "q": "FAXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Single engine taxiing not permitted onto stand 21 on the Alpha apron at EGHQ due to upslope.",
+ "summary_of": "fb46c258fb14",
+ "text": "GROUND MOVEMENT - SINGLE ENGINE TAXI NOT PERMITTED ONTO STAND 21 \nON THE ALPHA APRON DUE TO UP SLOPE. UK AIP EGHQ AD 2.20-2 REFERS.",
+ "to": "PERM",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.45,
+  -5.0167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-01T16:03Z",
+ "id": "C7933/26",
+ "loc": [
+  "EGHQ"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Unlit obstacle at Newquay aerodrome up to 151 feet above ground level, 446 feet above sea level.",
+ "summary_of": "b3727a5fbd7d",
+ "text": "UNLIT OBSTACLE PSN 502631N 0050040W (NEWQUAY AD) MAX HGT 446FT \nAMSL / 151FT AGL",
+ "to": "2027-03-01T19:30Z",
+ "type": "N",
+ "upper": ""
+}

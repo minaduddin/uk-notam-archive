@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.2,
+  0.1
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-08T16:00Z",
+ "id": "A4647/26",
+ "loc": [
+  "EGSC"
+ ],
+ "lower": "SFC",
+ "q": "WOLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Laser display within 1 nautical mile of Cambridge, from ground level upwards.",
+ "summary_of": "96d0a4a55f55",
+ "text": "LASER DISPLAY WI 1NM RADIUS OF 521210N 0000619E (CAMBRIDGE).  FOR\nINFO 07973 252483. AR-2026-10993/01.",
+ "to": "2026-12-08T21:00Z",
+ "type": "N",
+ "upper": "UNL"
+}

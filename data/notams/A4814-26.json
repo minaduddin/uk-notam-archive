@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.8833,
+  0.2333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-03T09:00Z",
+ "id": "A4814/26",
+ "loc": [
+  "EGSS"
+ ],
+ "lower": "",
+ "q": "ICLS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Instrument landing system for runway 04/22 at EGSS may be interrupted due to maintenance.",
+ "summary_of": "65f83ecdeebc",
+ "text": "RWY 04/22 ILS /DME SUBJECT TO INTERRUPTION DUE MAINT.",
+ "to": "2026-12-03T17:00Z",
+ "type": "N",
+ "upper": ""
+}

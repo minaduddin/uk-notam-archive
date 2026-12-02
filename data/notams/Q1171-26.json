@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6167,
+  -1.1
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-02T11:33Z",
+ "id": "Q1171/26",
+ "loc": [
+  "EGUB"
+ ],
+ "lower": "",
+ "q": "MPLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "0600-1700",
+ "summary": "Parking slots 11 to 15 at EGUB closed daily from 0600 to 1700 due to work in progress.",
+ "summary_of": "a8a47b1143a8",
+ "text": "PARKING SLOTS 11-15 CLSD DUE WIP",
+ "to": "2026-12-09T17:00Z",
+ "type": "R",
+ "upper": ""
+}

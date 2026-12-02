@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.25,
+  -2.3333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-03T08:30Z",
+ "id": "H7926/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "XXLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Underslung load operations within two nautical miles of Dent, Westmorland and Furness, up to 500 ft above ground.",
+ "summary_of": "5868439b4e28",
+ "text": "CIVIL AIRCRAFT NOTIFICATION PROCEDURE - UNDERSLUNG LOADS OPR WI \n2NM RADIUS OF PSN 541442N 0021942W (DENT, WESTMORLAND AND FURNESS) \nLOW FLYING AREA 17 AND NIGHT SECTOR 3BW. MAX HGT 500FT AGL. ACFT MAY \nBE RESTRICTED IN ABILITY TO MANOEUVRE AND UNABLE TO COMPLY WITH RAC \nOPS CTC 07776 462424. 26/12/014/LFC",
+ "to": "2026-12-03T17:00Z",
+ "type": "N",
+ "upper": "2700FT AMSL"
+}

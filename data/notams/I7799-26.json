@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.4833,
+  -4.55
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-09T02:00Z",
+ "id": "I7799/26",
+ "loc": [
+  "EGPK"
+ ],
+ "lower": "",
+ "q": "AECD",
+ "radius": 16,
+ "removed": null,
+ "sched": "DEC 09-14 0200-0300, 19-28 0200-0300, JAN 02-03 0200-0300",
+ "summary": "Prestwick Airport controlled airspace deactivated on selected nights between 0200 and 0300 during controller breaks.",
+ "summary_of": "e8755bd83ead",
+ "text": "PRESTWICK AIRPORT CTA/CTR/ATZ DEACTIVATED. AIRSPACE REVERTS TO \nCLASS G. ATS NOT AVAILABLE DUE TO MANDATED CONTROLLER BREAKS. PILOTS \nTRANSITIONING THE AREA ARE ADVISED TO MONITOR CH129.455",
+ "to": "2027-01-03T03:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.2,
+  0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-07T08:00Z",
+ "id": "A4815/26",
+ "loc": [
+  "EGSC"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Training approach unavailable at EGSC.",
+ "summary_of": "bb36bcffb935",
+ "text": "TRAINING APCH NOT AVBL",
+ "to": "2026-12-07T18:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.25,
+  -0.6833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-03T12:00Z",
+ "id": "D4733/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "RDCA",
+ "radius": 17,
+ "removed": null,
+ "sched": "",
+ "summary": "Danger area EGD039 at Portsmouth activated, with airspace up to 17,000 ft within a 17 nautical mile radius.",
+ "summary_of": "6ac586cf6afe",
+ "text": "DANGER AREA ACTIVATED EGD039 PORTSMOUTH",
+ "to": "2026-12-03T16:00Z",
+ "type": "N",
+ "upper": "17000FT AMSL"
+}

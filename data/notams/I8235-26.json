@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.6833,
+  -6.2667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-02T12:38Z",
+ "id": "I8235/26",
+ "loc": [
+  "EGPI"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome at EGPI closed, with normal procedures for search and rescue and air ambulance flights.",
+ "summary_of": "b49715121d7e",
+ "text": "AD CLOSED. NORMAL PROCEDURES FOR SAR AND AIR AMBULANCE",
+ "to": "2026-12-02T13:30Z",
+ "type": "N",
+ "upper": ""
+}

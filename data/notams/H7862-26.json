@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.1333,
+  -2.1333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-09T08:00Z",
+ "id": "H7862/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 2,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Drone activity within a 1 nautical mile radius of Chicklade, up to 673 ft above ground, between sunrise and sunset.",
+ "summary_of": "edcc40619562",
+ "text": "UAS OPR WI 1NM RADIUS OF 510803N 0020754W (CHICKLADE). MAX HGT\n673FT AGL. FOR INFO 07968 785431. AR-2026-11285/01.",
+ "to": "2026-12-11T16:01Z",
+ "type": "N",
+ "upper": "1500FT AMSL"
+}

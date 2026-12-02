@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.2,
+  0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-04T14:00Z",
+ "id": "A4821/26",
+ "loc": [
+  "EGSC"
+ ],
+ "lower": "",
+ "q": "AZCD",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome closed at EGSC, with its air traffic zone deactivated and air traffic services unavailable.",
+ "summary_of": "c622d89ad81a",
+ "text": "ATZ DEACTIVATED, ATS NOT AVBL, AD CLSD",
+ "to": "2026-12-04T15:00Z",
+ "type": "N",
+ "upper": ""
+}

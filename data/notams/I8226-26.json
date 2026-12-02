@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.65,
+  -6.2167
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-02T20:30Z",
+ "id": "I8226/26",
+ "loc": [
+  "EGAA"
+ ],
+ "lower": "",
+ "q": "MRLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "MON-SAT 2030-0500, SUN 2030-0400 EXC 07 10",
+ "summary": "Runway 07/25 at EGAA closed to landings, with runway 25 open only for departures via taxiway Bravo, during evenings and nights.",
+ "summary_of": "8f188c140ffe",
+ "text": "RWY 07/25 NOT AVBL FOR LANDING TFC. RWY 25 AVBL FOR DEP VIA TWY\nBRAVO ONLY)",
+ "to": "2026-12-19T05:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.2833,
+  -0.7833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-02T12:00Z",
+ "id": "C7947/26",
+ "loc": [
+  "EGLF"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway Delta closed between D1 and D2 at EGLF.",
+ "summary_of": "964c2c52f825",
+ "text": "TWY DELTA CLSD BTN D1 AND D2",
+ "to": "2026-12-04T12:00Z",
+ "type": "N",
+ "upper": ""
+}

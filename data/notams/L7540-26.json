@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6,
+  -4.0667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-02T12:00Z",
+ "id": "L7540/26",
+ "loc": [
+  "EGFH"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome closed at EGFH due to weather.",
+ "summary_of": "4c29ce565730",
+ "text": "AD CLSD DUE WEATHER",
+ "to": "2026-12-02T16:00Z",
+ "type": "N",
+ "upper": ""
+}

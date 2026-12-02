@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.35,
+  -0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-02T10:40Z",
+ "id": "L7541/26",
+ "loc": [
+  "EGTF"
+ ],
+ "lower": "",
+ "q": "STLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "At EGTF, during air traffic closure, solo student take-offs and landings are prohibited and circuit flying is unavailable.",
+ "summary_of": "9a423ddc2676",
+ "text": "REVISED A/G COM SER HR:\n1310-1410\nDURING ATS CLOSURE PERIOD TKOF AND LDG BY SOLO STUDENTS PROHIBITED,\nCIRCUIT FLYING NOT AVBL AND NORMAL OUT OF HR PRODECURES APPLY.",
+ "to": "2026-12-02T18:00Z",
+ "type": "N",
+ "upper": ""
+}

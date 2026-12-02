@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.6,
+  -2.3167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-03T12:00Z",
+ "id": "H7912/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WDLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Explosive demolitions at Weymouth Bay, Dorset, within a 1 nautical mile radius, up to 2,000 ft above ground.",
+ "summary_of": "42ab7e8daaa4",
+ "text": "DEMOLITION OF EXPLOSIVES WILL TAKE PLACE WI 1NM RADIUS OF PSN \n503600N 0021838W (WEYMOUTH BAY, DORSET) LOW FLYING AREA 2 AND NIGHT \nROTARY REGION 2. MAX HGT 2000FT AGL. ON SITE CTC 07757 722309. \n26/12/010/LFC",
+ "to": "2026-12-03T18:00Z",
+ "type": "N",
+ "upper": "2000FT AMSL"
+}

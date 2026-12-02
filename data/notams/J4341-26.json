@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4833,
+  0.5167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-02T10:55Z",
+ "id": "J4341/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "RTCS",
+ "radius": 6,
+ "removed": null,
+ "sched": "",
+ "summary": "Temporary drone restriction area around RAF Feltwell, Norfolk, within five nautical miles, up to 1,200 ft above sea level.",
+ "summary_of": "7949fc1177e4",
+ "text": "RESTRICTED AREA (TEMPORARY) INSTALLED FOR UAS ONLY (RAF FELTWELL,\nNORFOLK) WI 5NM RADIUS OF PSN 522845.87N 0003109.12E. PILOTS ARE \nFORBIDDEN TO FLY UAS WITHIN THE DESIGNATED AREA WITHOUT THE \nPERMISSION OF EMERGENCY CONTROLLING AUTHORITY: RAF LAKENHEATH ATC \nUNIT CTC TEL 01638-543610 OR EMAIL USAFE-UK.A3(AT)US.AF.MIL. \nRESTRICTION OF FLYING REGULATIONS MADE UNDER ARTICLE 239 OF AIR NAV \nORDER 2016. AR-2026-10693/04.",
+ "to": "2026-12-09T12:00Z",
+ "type": "R",
+ "upper": "1200FT AMSL"
+}

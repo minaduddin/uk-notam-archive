@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.3333,
+  -2.85
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-09T09:00Z",
+ "id": "A4667/26",
+ "loc": [
+  "EGGP"
+ ],
+ "lower": "",
+ "q": "PDAU",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Standard departure route unavailable at EGGP as the Wallasey navigation beacon is out of service for maintenance.",
+ "summary_of": "6f63a9616c4a",
+ "text": "SID NOT AVBL DUE VOR/DME WAL/WALLASEY 114.10MHZ CH088X DVOR OUT \nOF SERVICE FOR MAINT. PILOTS SHOULD EXP A HDG AND CLR LVL ON FIRST \nCTC WITH ATC AS PART OF THEIR DEP INSTRUCTIONS. OPERATORS SHOULD \nFLIGHT PLAN AS NORMAL.",
+ "to": "2026-12-09T15:00Z",
+ "type": "N",
+ "upper": ""
+}

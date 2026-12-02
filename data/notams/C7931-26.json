@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.4333,
+  -5.0
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-02T00:00Z",
+ "id": "C7931/26",
+ "loc": [
+  "EGHQ"
+ ],
+ "lower": "",
+ "q": "AZXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Newquay air traffic zone and flight restriction zone: drone flights not permitted without permission from Newquay air traffic control.",
+ "summary_of": "16c53dbf0436",
+ "text": "NEWQUAY ATZ AND FRZ - UAS FLIGHT IS NOT PERMITTED UNLESS \nPERMISSION HAS BEEN GRANTED BY NEWQUAY ATC VIA AIR PORTAL \n(HTTPS://APP.AIRPORTAL.AERO). UK AIP EGHQ AD 2.20-1 REFERS.",
+ "to": "PERM",
+ "type": "N",
+ "upper": ""
+}

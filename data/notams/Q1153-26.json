@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.75,
+  -1.5833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-07T08:00Z",
+ "id": "Q1153/26",
+ "loc": [
+  "EGVN"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "0800-1600",
+ "summary": "Crane up to 40 feet high at Hangar 66, RAF Brize Norton, operating daily from 0800 to 1600.",
+ "summary_of": "265e288a5eec",
+ "text": "CRANE OPR PSN 514520N 0013450W (HANGAR 66, RAF BRIZE NORTON) MAX \nHGT 40FT AGL, 321FT AMSL",
+ "to": "2026-12-18T16:00Z",
+ "type": "N",
+ "upper": ""
+}

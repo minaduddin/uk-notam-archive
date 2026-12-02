@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.7833,
+  -1.85
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-02T08:30Z",
+ "id": "C7936/26",
+ "loc": [
+  "EGHH"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "02 0830-1630, 03 0900-1600",
+ "summary": "Taxiway Romeo closed at EGHH during set hours on the 2nd and 3rd.",
+ "summary_of": "0b1145ae6be6",
+ "text": "TWY ROMEO CLSD.",
+ "to": "2026-12-03T16:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6333,
+  -1.1167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-08T08:00Z",
+ "id": "Q1165/26",
+ "loc": [
+  "EGUB"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Crane up to 69 feet high within 1 nautical mile of a position near Benson, at EGUB.",
+ "summary_of": "da2846a28a53",
+ "text": "CRANE OPR WI 1NM OF PSN 513735N 0010640W (BENSON). MAX HGT 69FT \nAGL /239FT AMSL",
+ "to": "2026-12-08T16:00Z",
+ "type": "N",
+ "upper": ""
+}

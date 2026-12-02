@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-02T12:31Z",
+ "id": "Q1177/26",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "MKLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Protective aircraft shelter 5 at EGUL is tow-only.",
+ "summary_of": "cba9e794f5ce",
+ "text": "AIRCREW USE CAUTION: PROTECTIVE AIRCRAFT SHELTER 5 IS TOW ONLY",
+ "to": "2026-12-31T21:00Z",
+ "type": "N",
+ "upper": ""
+}

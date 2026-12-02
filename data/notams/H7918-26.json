@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.7833,
+  1.2
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-07T08:00Z",
+ "id": "H7918/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 4,
+ "removed": null,
+ "sched": "0800-1700",
+ "summary": "Drone flights beyond visual line of sight near Reepham and Aylsham, up to 400 ft above ground, between 0800 and 1700.",
+ "summary_of": "551f588bca58",
+ "text": "UAS OPR BEYOND VISUAL LINE OF SIGHT (BVLOS) UTILISING VISUAL\nOBSERVERS (EXTENDED LINE OF SIGHT) WI AREA BOUNDED BY \n524913N 0011600E - 524814N 0011650E - 524534N 0010725E - \n524652N 0010733E - 524913N 0011600E (REEPHAM TO AYLSHAM). MAX HGT \n400FT AGL. FOR INFO 07399 828318. AR-2026-11387/01.",
+ "to": "2026-12-11T17:00Z",
+ "type": "N",
+ "upper": "600FT AMSL"
+}

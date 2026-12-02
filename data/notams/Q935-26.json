@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6833,
+  -1.7833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-09T06:00Z",
+ "id": "Q935/26",
+ "loc": [
+  "EGVA"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGVA is closed.",
+ "summary_of": "152a52e56e7d",
+ "text": "AD CLSD.",
+ "to": "2026-12-09T18:00Z",
+ "type": "N",
+ "upper": ""
+}

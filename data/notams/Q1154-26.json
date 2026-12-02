@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6167,
+  -1.1
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-03T12:20Z",
+ "id": "Q1154/26",
+ "loc": [
+  "EGUB"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Circuit embargo in force at EGUB due to a charity event.",
+ "summary_of": "ada2fb9b3a6a",
+ "text": "CIRCUIT EMBARGO IN FORCE DUE CHARITY EVENT.",
+ "to": "2026-12-03T14:45Z",
+ "type": "N",
+ "upper": ""
+}

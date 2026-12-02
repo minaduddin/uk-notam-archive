@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.65,
+  0.55
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-03T14:00Z",
+ "id": "D4738/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "RDCA",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Danger area EGD220A at Marham activated, with airspace up to 10,500 ft within a 5 nautical mile radius.",
+ "summary_of": "a9c4c7b66ddb",
+ "text": "DANGER AREA EGD220A MARHAM ACTIVATED",
+ "to": "2026-12-03T15:45Z",
+ "type": "N",
+ "upper": "FL105"
+}

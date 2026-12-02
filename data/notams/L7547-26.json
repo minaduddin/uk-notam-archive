@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5833,
+  -0.5167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-03T07:30Z",
+ "id": "L7547/26",
+ "loc": [
+  "EGLD"
+ ],
+ "lower": "",
+ "q": "AZCA",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Denham aerodrome traffic zone activated at EGLD, with air traffic service operating hours extended.",
+ "summary_of": "05e3b9749525",
+ "text": "DENHAM ATZ ACTIVATED, ATS OPR HRS EXTENDED",
+ "to": "2026-12-03T08:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.1667,
+  -1.5333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-03T22:00Z",
+ "id": "H7908/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WMLW",
+ "radius": 1,
+ "removed": null,
+ "sched": "03 2200-0300, 04 1900-2300, 05 0100-0700",
+ "summary": "Illumination flares near Hutton Conyers, within a 0.54 nautical mile radius, descending by parachute, up to 1,300 ft.",
+ "summary_of": "0bb0f705b92e",
+ "text": "ILLUMINANTS WI 0.54NM RADIUS OF 541003N 0013153W (HUTTON\nCONYERS). ILLUMINANTS WILL DESCEND BY PARACHUTE. FOR INFO \n07926 203085. AR-2026-11386/01.",
+ "to": "2026-12-05T07:00Z",
+ "type": "N",
+ "upper": "1300FT AMSL"
+}

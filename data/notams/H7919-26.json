@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.6667,
+  0.8333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-07T09:00Z",
+ "id": "H7919/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 3,
+ "removed": null,
+ "sched": "0900-1600",
+ "summary": "Drone flights beyond visual line of sight between Necton and Scarning, up to 400 ft above ground, between 0900 and 1600.",
+ "summary_of": "3f901aa8eced",
+ "text": "UAS OPR BEYOND VISUAL LINE OF SIGHT (BVLOS) UTILISING VISUAL\nOBSERVERS (EXTENDED LINE OF SIGHT) WI AREA BOUNDED BY \n524142N 0005159E - 524019N 0005355E - 523909N 0005133E - \n523829N 0004701E - 524009N 0004606E - 524026N 0004718E - \n524011N 0004934E - 524035N 0005127E - 524142N 0005159E (NECTON TO \nSCARNING). MAX HGT 400FT AGL. FOR INFO 07399 828318. \nAR-2026-11397/01.",
+ "to": "2026-12-09T16:00Z",
+ "type": "N",
+ "upper": "800FT AMSL"
+}

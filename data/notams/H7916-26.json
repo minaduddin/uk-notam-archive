@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.2833,
+  -3.8833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-02T07:54Z",
+ "id": "H7916/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WGLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Multiple paragliders operating within a 2 nautical mile radius of Penmaenbach, Conwy, up to 2,000 ft above ground.",
+ "summary_of": "bdbf22674a5d",
+ "text": "CIVIL AIRCRAFT NOTIFICATION PROCEDURE - MULTIPLE PARAGLIDERS OPR \nWI 2NM RADIUS OF PSN 531706N 0035246W (PENMAENBACH, CONWY). LOW \nFLYING AREA 7. 2000FT AGL. CTC 07475 456740. 26/12/013/LFC",
+ "to": "2026-12-02T16:00Z",
+ "type": "N",
+ "upper": "3300FT AMSL"
+}

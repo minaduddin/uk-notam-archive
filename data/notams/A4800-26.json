@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.3333,
+  -2.85
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-08T16:30Z",
+ "id": "A4800/26",
+ "loc": [
+  "EGGP"
+ ],
+ "lower": "",
+ "q": "FFCH",
+ "radius": 5,
+ "removed": null,
+ "sched": "08 1630-1735, 09 1900-0115",
+ "summary": "Rescue and firefighting service at EGGP set at category 9 during specified periods.",
+ "summary_of": "e3a8f8375960",
+ "text": "RFFS CAT 9",
+ "to": "2026-12-10T01:15Z",
+ "type": "N",
+ "upper": ""
+}

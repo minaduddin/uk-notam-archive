@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.2333,
+  -0.95
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-07T00:00Z",
+ "id": "Q1175/26",
+ "loc": [
+  "EGVO"
+ ],
+ "lower": "",
+ "q": "MXLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway Echo at EGVO is restricted due to fencing and unavailable to aircraft with a wingspan over 23.9 metres.",
+ "summary_of": "b7293e882044",
+ "text": "TWY ECHO RESTRICTED DUE FENCING, NOT AVBL TO ACFT WITH A WINGSPAN \nGREATER THAN 23.9M. ALTERNATIVE TAXI ROUTES AND REVISED TAXI PATTERN \nTO POINT ECHO AS DIRECTED BY ATC.",
+ "to": "2027-02-28T23:59Z",
+ "type": "N",
+ "upper": ""
+}

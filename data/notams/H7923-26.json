@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.1833,
+  -5.55
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-07T08:39Z",
+ "id": "H7923/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 3,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Drone operations within 1.7 nautical miles of Ardfern, up to 394 ft above ground, between sunrise and sunset.",
+ "summary_of": "c821d6c98f24",
+ "text": "UAS OPR WI 1.7NM RADIUS OF 561118N 0053301W (ARDFERN). MAX HGT\n394FT AGL. FOR INFO 07787 550469. AR-2026-11409/01.",
+ "to": "2026-12-10T15:47Z",
+ "type": "N",
+ "upper": "1000FT AMSL"
+}

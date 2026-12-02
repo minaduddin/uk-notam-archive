@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.1667,
+  -0.5167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-03T19:00Z",
+ "id": "D4740/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "RDCA",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Danger area EGD324A at Waddington activated, with airspace up to 10,500 ft within a 5 nautical mile radius.",
+ "summary_of": "d60a7c07b5cf",
+ "text": "DANGER AREA EGD324A WADDINGTON LOW ACTIVATED",
+ "to": "2026-12-03T23:30Z",
+ "type": "N",
+ "upper": "FL105"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  49.95,
+  -5.25
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-02T13:00Z",
+ "id": "D4732/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "RDCA",
+ "radius": 7,
+ "removed": null,
+ "sched": "",
+ "summary": "Danger area EGD005B, the Predannack Corridor, activated, with airspace up to 3,500 ft within a 7 nautical mile radius.",
+ "summary_of": "cea2b4f634cb",
+ "text": "DANGER AREA EGD005B PREDANNACK CORRIDOR ACTIVATED",
+ "to": "2026-12-02T20:00Z",
+ "type": "N",
+ "upper": "3500FT AMSL"
+}

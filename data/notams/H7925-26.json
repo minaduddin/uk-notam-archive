@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.3667,
+  -4.1667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-08T11:00Z",
+ "id": "H7925/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone operations within one nautical mile of Stonehouse, Plymouth, up to 400 ft above ground.",
+ "summary_of": "6e38b2360c68",
+ "text": "UAS OPR WI 1NM RADIUS OF 502202N 0040945W (STONEHOUSE, PLYMOUTH).\nMAX HGT 400FT AGL. FOR INFO 07479 252635. AR-2026-11423/01.",
+ "to": "2026-12-08T13:00Z",
+ "type": "N",
+ "upper": "700FT AMSL"
+}

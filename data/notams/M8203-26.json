@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5833,
+  1.0
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-03T08:30Z",
+ "id": "M8203/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "RDCA",
+ "radius": 9,
+ "removed": null,
+ "sched": "",
+ "summary": "Shoeburyness danger areas EGD138C and D activated, from the surface up to 6,000 ft (C) and 9,000 ft (D), within 9 nautical miles of EGTT.",
+ "summary_of": "2a72d24eacaf",
+ "text": "THE FOLLOWING SHOEBURYNESS DANGER AREAS ARE ACTIVATED:\nEGD138C 0830-1700 SFC-6000FT AMSL\nEGD138D 0830-1700 SFC-9000FT AMSL",
+ "to": "2026-12-03T17:00Z",
+ "type": "N",
+ "upper": "9000FT AMSL"
+}

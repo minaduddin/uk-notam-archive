@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.7833,
+  -1.85
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-02T11:45Z",
+ "id": "C7948/26",
+ "loc": [
+  "EGHH"
+ ],
+ "lower": "",
+ "q": "ICAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Instrument landing system for runway 08 at EGHH unserviceable.",
+ "summary_of": "ce4f7ff73988",
+ "text": "ILS RWY 08 U/S",
+ "to": "2026-12-04T16:00Z",
+ "type": "N",
+ "upper": ""
+}

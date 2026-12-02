@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.65,
+  -4.85
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-03T10:00Z",
+ "id": "M8202/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "RDCA",
+ "radius": 35,
+ "removed": null,
+ "sched": "",
+ "summary": "Aberporth danger areas EGD201H and J activated, from the surface to 66,000 ft, within 35 nautical miles of EGTT.",
+ "summary_of": "a1bf05476329",
+ "text": "THE FOLLOWING ABERPORTH DANGER AREAS ARE ACTIVATED:\nEGD201H 1000-1300 SFC-FL660\nEGD201J 1000-1300 SFC-FL660",
+ "to": "2026-12-03T13:00Z",
+ "type": "N",
+ "upper": "FL660"
+}

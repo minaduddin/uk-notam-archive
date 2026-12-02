@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.7,
+  0.95
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-07T09:00Z",
+ "id": "H7920/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 3,
+ "removed": null,
+ "sched": "0900-1600",
+ "summary": "Drone flights beyond visual line of sight between Scarning and Swanton Morley, up to 400 ft above ground, between 0900 and 1600.",
+ "summary_of": "baeed1377377",
+ "text": "UAS OPR BEYOND VISUAL LINE OF SIGHT (BVLOS) UTILISING VISUAL\nOBSERVERS (EXTENDED LINE OF SIGHT) WI AREA BOUNDED BY \n524230N 0005900E - 524153N 0010016E - 524116N 0005911E - \n524116N 0005542E - 524020N 0005410E - 524118N 0005312E - \n524240N 0005714E - 524230N 0005900E (SCARNING TO SWANTON MORLEY). \nMAX HGT 400FT AGL. FOR INFO 07399 828318. AR-2026-11395/01.",
+ "to": "2026-12-09T16:00Z",
+ "type": "N",
+ "upper": "700FT AMSL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.3667,
+  0.4833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-02T11:27Z",
+ "id": "Q1170/26",
+ "loc": [
+  "EGUN"
+ ],
+ "lower": "",
+ "q": "MXXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Standing water reported on taxiway Charlie South at EGUN.",
+ "summary_of": "1d2da40dd1af",
+ "text": "CAUTION:PONDING LOCATED AT TWY CHARLIE SOUTH.",
+ "to": "2026-12-05T23:59Z",
+ "type": "N",
+ "upper": ""
+}

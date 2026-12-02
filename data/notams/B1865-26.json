@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.2167,
+  0.0667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-09T11:00Z",
+ "id": "B1865/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "CACF",
+ "radius": 128,
+ "removed": null,
+ "sched": "",
+ "summary": "London Control radio frequency 135.425 megahertz out of service at EGTT; use 133.975 megahertz instead.",
+ "summary_of": "017654418c76",
+ "text": "LONDON CONTROL FREQ 135.425MHZ - CH41 U/S. ALTN FREQ 133.975MHZ \nSHALL BE USED.",
+ "to": "2026-12-09T12:00Z",
+ "type": "N",
+ "upper": ""
+}

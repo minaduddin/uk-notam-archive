@@ -1,0 +1,25 @@
+{
+ "coord": [
+  58.6167,
+  -4.8667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-02T13:47Z",
+ "from": "2026-12-03T09:00Z",
+ "id": "M8209/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "SFC",
+ "q": "RDCA",
+ "radius": 4,
+ "removed": null,
+ "sched": "",
+ "summary": "Danger area EGD803 at Garvie Island activated, from surface up to 24,000 feet above sea level.",
+ "summary_of": "c33a7a8447ad",
+ "text": "DANGER AREA EGD803 GARVIE ISLAND ACTIVATED",
+ "to": "2026-12-03T18:30Z",
+ "type": "N",
+ "upper": "24000FT AMSL"
+}
