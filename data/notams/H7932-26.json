@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.2167,
+  -4.8333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-03T12:00Z",
+ "id": "H7932/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "SFC",
+ "q": "XXLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Civil aircraft underslung load operations within 2 nautical miles of Rest and Be Thankful, Argyll and Bute, up to 500 ft above ground.",
+ "summary_of": "92852c22f8d6",
+ "text": "CIVIL AIRCRAFT NOTIFICATION PROCEDURE - UNDERSLUNG LOADS OPR WI \n2NM RADIUS OF PSN 561258N 0045012W (REST AND BE THANKFUL, ARGYLL AND \nBUTE) LOW FLYING AREA 14 AND NIGHT SECTOR 1A . MAX HGT 500FT AGL. \nACFT MAY BE RESTRICTED IN ABILITY TO MANOEUVRE AND UNABLE TO COMPLY \nWITH RAC OPS. CTC 07557574508. 26/12/017/LFC",
+ "to": "2026-12-03T16:30Z",
+ "type": "N",
+ "upper": "4000FT AMSL"
+}

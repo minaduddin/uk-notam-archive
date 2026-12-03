@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.4667,
+  -4.3167
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-06T10:00Z",
+ "id": "H7958/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "SFC",
+ "q": "ROXX",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Military aircraft must avoid an equestrian event within 2 nautical miles of Dumfries House, Cumnock, up to 2,000 ft above ground.",
+ "summary_of": "fe63bc15faa1",
+ "text": "MIL ACFT SHALL AVOID AN EQUESTRIAN EVENT WI 2NM RADIUS OF PSN \n552741N 0041835W (DUMFRIES HOUSE, CUMNOCK) LOW FLYING AREA \n16.SURFACE TO 2000FT AGL. EVENT CTC 02476 840728 12/03/025/LFC",
+ "to": "2026-12-06T13:00Z",
+ "type": "N",
+ "upper": "2900FT AMSL"
+}

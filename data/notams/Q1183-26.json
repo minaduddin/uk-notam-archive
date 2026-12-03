@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-02T14:17Z",
+ "id": "Q1183/26",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "MKLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Protective aircraft shelters 31 to 33 at EGUL restricted to daytime use in good visibility because taxiway lights are out of service.",
+ "summary_of": "71c1b644538f",
+ "text": "PROTECTIVE AIRCRAFT SHELTER (PAS) 31 TO 33 LTD TO DAYTIME USE AND \nVMC\nONLY DUE ALL TWY LIGHTS U/S",
+ "to": "2027-02-24T22:00Z",
+ "type": "R",
+ "upper": ""
+}

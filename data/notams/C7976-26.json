@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.5167,
+  -1.4333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-03T18:15Z",
+ "id": "C7976/26",
+ "loc": [
+  "EGNV"
+ ],
+ "lower": "",
+ "q": "FFCH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Rescue and firefighting cover raised to category 7 at EGNV at set times on Thursday, Friday, Saturday and Sunday.",
+ "summary_of": "9770750c31bc",
+ "text": "RFFS CAT UPGRADED TO CAT 7\nTHU  1815-1940\nFRI  0230-0315, 1140-1305, 1445-1530\nSAT  2310-2355\nSUN  1650-1815",
+ "to": "2026-12-06T18:15Z",
+ "type": "N",
+ "upper": ""
+}

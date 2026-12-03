@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.7,
+  -3.3333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-04T08:30Z",
+ "id": "Q1221/26",
+ "loc": [
+  "EGQS"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway Charlie closed at aerodrome EGQS due to work in progress.",
+ "summary_of": "535831677649",
+ "text": "TAXIWAY CHARLIE CLOSED DUE WIP",
+ "to": "2026-12-04T12:00Z",
+ "type": "N",
+ "upper": ""
+}

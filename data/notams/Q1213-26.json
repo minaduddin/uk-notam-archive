@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.1,
+  -0.1667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-07T09:00Z",
+ "id": "Q1213/26",
+ "loc": [
+  "EGXC"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "EGXC opening hours revised to Monday to Wednesday 0900-1730, Thursday 0900-1445 and Friday 0930-1245.",
+ "summary_of": "4bf9c2ee9467",
+ "text": "REVISED AD OPR HR:\nMON-WED   0900-1730\nTHU       0900-1445\nFRI       0930-1245\nACFT MAY OPR OUTSIDE THE PUBLISHED TIMING BY PRIOR AGREEMENT",
+ "to": "2026-12-11T17:30Z",
+ "type": "N",
+ "upper": ""
+}

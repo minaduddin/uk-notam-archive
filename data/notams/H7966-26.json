@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.8833,
+  -3.05
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-07T06:00Z",
+ "id": "H7966/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WCLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Kite flying within 1 nautical mile of Cleveleys, up to 3,000 ft above ground.",
+ "summary_of": "148129820dfc",
+ "text": "KITE FLYING WI 1NM RADIUS OF 535300N 0030250W (CLEVELEYS). MAX\nHGT 3000FT AGL. FOR INFO 07907 734146. AR-2026-11468/01.",
+ "to": "2026-12-07T17:00Z",
+ "type": "N",
+ "upper": "3100FT AMSL"
+}

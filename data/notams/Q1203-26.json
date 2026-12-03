@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-07T06:00Z",
+ "id": "Q1203/26",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGUL open for official business only during its operating hours.",
+ "summary_of": "7c389b5ed489",
+ "text": "AERODROME IS OFFICIAL BUSINESS ONLY DURING HOURS OF OPERATIONS.",
+ "to": "2026-12-11T22:00Z",
+ "type": "N",
+ "upper": ""
+}

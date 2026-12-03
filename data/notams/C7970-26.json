@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.5667,
+  -0.35
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-03T10:38Z",
+ "id": "C7970/26",
+ "loc": [
+  "EGNJ"
+ ],
+ "lower": "",
+ "q": "MRLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Helicopter air taxi operations not permitted on runway 08/26 between the runway 26 threshold and holding point Sierra at EGNJ.",
+ "summary_of": "83430fc1e1cd",
+ "text": "RWY 08/26 HEL AIR TAXI NOT PERMITTED BTN 26 THR AND HOLDING\nPOINT SIERRA.\nNOTAM WILL BE SUPERSEDED BY AIP SUP WEF 07 JAN 2027.",
+ "to": "2027-01-06T23:59Z",
+ "type": "R",
+ "upper": ""
+}

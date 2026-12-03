@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.5833,
+  -5.7
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-03T11:04Z",
+ "id": "I8256/26",
+ "loc": [
+  "EGAD"
+ ],
+ "lower": "",
+ "q": "FUAU",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aviation jet fuel not available at aerodrome EGAD.",
+ "summary_of": "7b8fc744770c",
+ "text": "JET A-1 NOT AVAILABLE",
+ "to": "2026-12-03T17:00Z",
+ "type": "N",
+ "upper": ""
+}

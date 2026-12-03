@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.4833,
+  -6.1333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-10T08:00Z",
+ "id": "H7749/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 3,
+ "removed": null,
+ "sched": "0800-2300",
+ "summary": "Drone swarm of 700 unmanned aircraft up to 400 ft above ground within 0.3 nautical miles of Broughmore, from 0800 to 2300.",
+ "summary_of": "5a0c820c5a03",
+ "text": "UAS SWARM OPR WI 0.3NM RADIUS OF 542918N 0060747W (BROUGHMORE).\nSWARM MADE UP OF 700 UAS. MAX HGT 400FT AGL. \nFOR INFO 07525 916291. AR-2026-11125/01.",
+ "to": "2026-12-17T23:00Z",
+ "type": "N",
+ "upper": "600FT AMSL"
+}

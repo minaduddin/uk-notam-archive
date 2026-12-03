@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.7667,
+  0.1
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-06T06:00Z",
+ "id": "H7970/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WCLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Kite flying within 1 nautical mile of Seaford, up to 3,000 ft above ground.",
+ "summary_of": "824dee0b3a71",
+ "text": "KITE FLYING WI 1NM RADIUS OF 504557N 0000619E (SEAFORD). MAX HGT\n3000FT AGL. FOR INFO CTC BRITISH KITE SPARRING ORG (BKSO)\n07448 298238 OR BRITISH ASIAN KITE SPARRING SOCIETY (BAKSS) \n07717 155066. AR-2026-11458/03.",
+ "to": "2026-12-06T17:00Z",
+ "type": "N",
+ "upper": "3400FT AMSL"
+}

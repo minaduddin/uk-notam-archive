@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.15,
+  -0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-03T15:23Z",
+ "id": "A4828/26",
+ "loc": [
+  "EGKK"
+ ],
+ "lower": "",
+ "q": "FWAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 08R windsock unavailable at EGKK.",
+ "summary_of": "7b091e6f6330",
+ "text": "RWY 08R WINDSOCK U/S",
+ "to": "2026-12-03T17:00Z",
+ "type": "N",
+ "upper": ""
+}

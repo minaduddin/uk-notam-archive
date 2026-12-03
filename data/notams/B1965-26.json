@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.15,
+  -1.75
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-03T15:48Z",
+ "id": "B1965/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "SEAU",
+ "radius": 30,
+ "removed": null,
+ "sched": "",
+ "summary": "Boscombe Down lower airspace radar service unavailable at EGTT.",
+ "summary_of": "e15f908830ad",
+ "text": "BOSCOMBE DOWN LOWER AIRSPACE RADAR SERVICE NOT AVBL",
+ "to": "2026-12-03T17:00Z",
+ "type": "N",
+ "upper": ""
+}

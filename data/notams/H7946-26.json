@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.2167,
+  -3.35
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-06T08:00Z",
+ "id": "H7946/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WCLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Kite flying within 1 nautical mile of Silecroft, up to 3,000 ft above ground.",
+ "summary_of": "525d25dd31f3",
+ "text": "KITE FLYING WI 1NM RADIUS OF 541305N 0032100W (SILECROFT). \nMAX HGT 3000FT AGL. FOR INFO 07867 520530 / 07872 935741.\nAR-2026-11435/01.",
+ "to": "2026-12-06T16:30Z",
+ "type": "N",
+ "upper": "3400FT AMSL"
+}

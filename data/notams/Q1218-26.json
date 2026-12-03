@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6833,
+  -1.7833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-04T06:00Z",
+ "id": "Q1218/26",
+ "loc": [
+  "EGVA"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "0600-0800 1630-1800",
+ "summary": "Aerodrome EGVA closed daily from 0600 to 0800 and 1630 to 1800.",
+ "summary_of": "7e174be6f4f0",
+ "text": "AD CLSD",
+ "to": "2026-12-04T18:00Z",
+ "type": "N",
+ "upper": ""
+}

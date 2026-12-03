@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.0333,
+  1.4667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-06T07:46Z",
+ "id": "H7944/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WCLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Kite flying within 1 nautical mile of Shingle Beach, Shingle Street, up to 3,000 ft above ground, between sunrise and sunset.",
+ "summary_of": "ea8804f28421",
+ "text": "KITE FLYING WI 1NM RADIUS OF 520159N 0012730E (SHINGLE BEACH, \nSHINGLE STREET). MAX HGT 3000FT AGL. \nFOR INFO 07710 512442 / 07411 390489. \nAR-2026-11433/01.",
+ "to": "2026-12-06T15:44Z",
+ "type": "N",
+ "upper": "3100FT AMSL"
+}

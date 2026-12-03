@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.8167,
+  -1.2
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-03T17:00Z",
+ "id": "L7567/26",
+ "loc": [
+  "EGHF"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGHF is closed, with a 5 nautical mile radius affected.",
+ "summary_of": "e780ac9c7d5e",
+ "text": "AD CLOSED",
+ "to": "2026-12-03T18:00Z",
+ "type": "N",
+ "upper": ""
+}

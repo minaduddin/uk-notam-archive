@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.1,
+  -0.1667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-07T12:15Z",
+ "id": "Q1214/26",
+ "loc": [
+  "EGXC"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "MON 1215-1300, WED 1300-1345",
+ "summary": "On Monday 1215 to 1300 and Wednesday 1300 to 1345, EGXC diversions from non-based aircraft are visual-only with air traffic approval due to staffing.",
+ "summary_of": "d23a9a6c4b19",
+ "text": "DIVERSION REQUESTS FM NON-STN BASED ACFT LIMITED/RESTRICTED TO \nVFR ONLY AND SUBJ ATC PRIOR APPROVAL DUE TO STAFFING RESTRICTIONS",
+ "to": "2026-12-09T13:45Z",
+ "type": "N",
+ "upper": ""
+}

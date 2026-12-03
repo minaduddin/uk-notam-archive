@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4167,
+  -3.4333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-05T00:00Z",
+ "id": "L7566/26",
+ "loc": [
+  "EGSY"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Lit crane at Llantwit Major, 115 ft above ground level and 253 ft above sea level, within 1 nautical mile.",
+ "summary_of": "22609527a50d",
+ "text": "LIT CRANE OPR 512444N 0032622W (LLANTWIT MAJOR). HGT 115FT AGL, \n253FT AMSL.",
+ "to": "2026-12-05T23:59Z",
+ "type": "N",
+ "upper": ""
+}

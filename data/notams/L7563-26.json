@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6667,
+  -2.05
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-03T07:35Z",
+ "id": "L7563/26",
+ "loc": [
+  "EGBP"
+ ],
+ "lower": "",
+ "q": "FAHX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Bird activity has increased on and around aerodrome EGBP, within 5 nautical miles of the aerodrome.",
+ "summary_of": "e6f785f82e88",
+ "text": "AERODROME BIRD ACTIVITY INCREASED ON AD AND VCY OF AD BOUNDARY",
+ "to": "2026-12-31T23:59Z",
+ "type": "N",
+ "upper": ""
+}

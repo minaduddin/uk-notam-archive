@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.15,
+  -1.75
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-03T08:40Z",
+ "id": "Q1205/26",
+ "loc": [
+  "EGDM"
+ ],
+ "lower": "",
+ "q": "PILT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Satellite navigation approaches unavailable at Boscombe Down, EGDM.",
+ "summary_of": "b2fab56216c0",
+ "text": "BOSCOMBE DOWN RNP APPROACH NOT AVBL",
+ "to": "2026-12-18T23:59Z",
+ "type": "N",
+ "upper": ""
+}

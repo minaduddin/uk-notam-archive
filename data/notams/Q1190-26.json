@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.6167,
+  -0.4833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-02T15:39Z",
+ "id": "Q1190/26",
+ "loc": [
+  "EGXT"
+ ],
+ "lower": "",
+ "q": "PIAU",
+ "radius": 5,
+ "removed": null,
+ "sched": "MON-FRI 0800-1730, SAT SUN 0900-1700",
+ "summary": "Satellite navigation approaches unavailable at EGXT due to staffing, Monday to Friday 0800 to 1730 and weekends 0900 to 1700.",
+ "summary_of": "1e2eb5b15f6c",
+ "text": "RNP APPROACHES NOT AVBL DUE TO STAFFING",
+ "to": "2026-12-18T17:30Z",
+ "type": "N",
+ "upper": ""
+}

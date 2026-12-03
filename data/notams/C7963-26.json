@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.7833,
+  -1.85
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-03T06:38Z",
+ "id": "C7963/26",
+ "loc": [
+  "EGHH"
+ ],
+ "lower": "",
+ "q": "LXAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway Bravo 1 lead-on and lead-off lights unavailable at EGHH.",
+ "summary_of": "1a4b43470327",
+ "text": "TWY BRAVO 1 LEAD ON / LEAD OFF LIGHTS U/S",
+ "to": "2027-01-31T16:00Z",
+ "type": "N",
+ "upper": ""
+}

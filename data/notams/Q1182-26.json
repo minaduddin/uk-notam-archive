@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-02T14:10Z",
+ "id": "Q1182/26",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "MXLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway Taxitrak Sierra restricted to daytime use in good visibility at EGUL because taxiway lights are out of service.",
+ "summary_of": "cdc997a9757c",
+ "text": "TAXITRAK SIERRA LTD TO DAYTIME USE AND VMC ONLY AT SOUTHEAST \nARM/DEARM PAD (POINT4) DUE ALL TWY LIGHTS U/S.",
+ "to": "2026-12-31T23:59Z",
+ "type": "R",
+ "upper": ""
+}

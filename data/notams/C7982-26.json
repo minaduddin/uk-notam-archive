@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.9333,
+  -1.4167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-10T07:00Z",
+ "id": "C7982/26",
+ "loc": [
+  "EGHI"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Crane up to 109 ft above ground, or 287 ft above sea level, near Southampton.",
+ "summary_of": "b94d3decf228",
+ "text": "CRANE OPR PSN 505621N 0012500W (SOUTHAMPTON) MAX HGT 109FT AGL, \n287FT AMSL",
+ "to": "2026-12-11T18:30Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.55,
+  -4.05
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-04T07:30Z",
+ "id": "I8255/26",
+ "loc": [
+  "EGPE"
+ ],
+ "lower": "",
+ "q": "AZCD",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Inverness aerodrome traffic zone deactivated and aerodrome closed for controller rest period; emergency helicopters may still operate.",
+ "summary_of": "c33d60b30e68",
+ "text": "INVERNESS ATZ DE-ACTIVATED. AD CLOSED FOR MANDATORY ATC \nCONTROLLER REST PERIOD. HELIMED AND COASTGUARD MAY STILL OPR FM THE \nHEL EMERG SERVICES BASES. PILOTS TRANSITTING THE AREA ARE ADVISED TO \nMONITOR 122.605MHZ. TIMES MAY BE SUBJECT TO SHORT NOTICE CHANGE.",
+ "to": "2026-12-04T08:00Z",
+ "type": "N",
+ "upper": ""
+}

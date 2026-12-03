@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.25,
+  -4.5333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-07T08:30Z",
+ "id": "Q1222/26",
+ "loc": [
+  "EGOV"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGOV operating hours: Monday to Wednesday 0845 to 1945, Thursday and Friday 0845 to 1700.",
+ "summary_of": "4b4e373d6d6d",
+ "text": "AD OPR HR:\nMON-WED 0845-1945\nTHU-FRI 0845-1700",
+ "to": "2026-12-11T17:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,26 @@
+{
+ "coord": [
+  55.6333,
+  -4.2
+ ],
+ "est": false,
+ "fir": "EGXX",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-03T15:00Z",
+ "id": "B1964/26",
+ "loc": [
+  "EGPX",
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "CACF",
+ "radius": 122,
+ "removed": null,
+ "sched": "1500-1600 1700-1830",
+ "summary": "Scottish Flight Information Service Area A closed and unmonitored at EGPX and EGTT between 1500-1600 and 1700-1830; pilots asked to use alternative frequencies.",
+ "summary_of": "20ccc01edb3b",
+ "text": "SCOTTISH FIS FREQ 119.875MHZ AREA A IS CLSD AND NOT MONITORED. \nPILOTS ARE REQ TO USE ALTN FREQ 127.275MHZ WITHIN AREA E, 123.775MHZ \nWITHIN AREA G, 124.500MHZ WITHIN AREA H.",
+ "to": "2026-12-03T18:30Z",
+ "type": "N",
+ "upper": ""
+}

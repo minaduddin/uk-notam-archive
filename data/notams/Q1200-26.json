@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.3667,
+  0.4833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-02T18:33Z",
+ "id": "Q1200/26",
+ "loc": [
+  "EGUN"
+ ],
+ "lower": "",
+ "q": "MPXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Apron lighting not available on hardstands 5 and 8 at EGUN.",
+ "summary_of": "ca10eee5cde5",
+ "text": "APRON LGT NOT AVBL ON HARDSTAND 5 AND 8. LIGHT-ALL (ACFT GND\nEQPT) COORDINATION REQUIRED VIA TRANSIENT ALERT FOR ACFT PARKED AT \nTHIS LOCATION.",
+ "to": "2026-12-31T23:59Z",
+ "type": "R",
+ "upper": ""
+}

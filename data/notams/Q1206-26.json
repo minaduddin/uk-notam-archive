@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-03T09:23Z",
+ "id": "Q1206/26",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "FFCG",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aircraft rescue and firefighting cover at EGUL reduced to two vehicles carrying 6,000 gallons of foam agent.",
+ "summary_of": "64deb593e848",
+ "text": "RFFS CAPABILITY DOWNGRADED TO 2 VEHICLES WITH 6000 GALLONS AGENT \nAVBL. CRITICAL LEVEL OF SER FOR CAT 10 AND 9 ACFT, REDUCED LEVEL OF \nSER FOR CAT 8 ACFT.",
+ "to": "2026-12-07T12:00Z",
+ "type": "N",
+ "upper": ""
+}

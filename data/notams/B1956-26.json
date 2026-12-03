@@ -1,0 +1,26 @@
+{
+ "coord": [
+  55.0667,
+  -5.0
+ ],
+ "est": false,
+ "fir": "EGXX",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-10T02:00Z",
+ "id": "B1956/26",
+ "loc": [
+  "EGTT",
+  "EGPX"
+ ],
+ "lower": "",
+ "q": "CACF",
+ "radius": 396,
+ "removed": null,
+ "sched": "",
+ "summary": "London Control radio frequency unavailable for a 30-minute period at EGTT and EGPX; traffic moved to an alternative frequency.",
+ "summary_of": "6e7e090a3617",
+ "text": "LONDON CONTROL FREQ 136.200 MHZ NOT AVLB FOR A 30MIN PERIOD BTN \n0200-0300. TFC WILL BE TRANSITIONED TO AN ALTN FREQ PRIOR TO WORK \nCOMMENCING. IF FREECALL TFC EXPERIENCE ANY ISSUES USE ALTN FREQ \n132.050MHZ.",
+ "to": "2026-12-10T03:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  59.15,
+  -2.9333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-04T19:45Z",
+ "id": "H7938/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "FL430",
+ "q": "XXLW",
+ "radius": 231,
+ "removed": null,
+ "sched": "",
+ "summary": "Single G550 meteorological research flight between 43,000 and 45,000 ft over a large area of airspace.",
+ "summary_of": "82936297ff83",
+ "text": "MET RESEARCH FLT. ONE G550 OPR WI AREA BOUNDED BY:\n603016N 0093020W - 610000N 0093226W - 610000N 0000000E - \n600000N 0000000E - 574701N 0034800E - 573652N 0093020W - \n603016N 0093020W. ACFT MAY NOT BE ABLE TO FLY SEMI-CIRCULAR FL. ACN \nAR 2026-6197 REFERS. FOR INFO 0049 1722 000688 AR-2026-11425/01.",
+ "to": "2026-12-04T23:59Z",
+ "type": "N",
+ "upper": "FL450"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.65,
+  0.55
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-08T08:00Z",
+ "id": "Q1188/26",
+ "loc": [
+  "EGYM"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Crane up to 66 feet above ground at RAF Marham.",
+ "summary_of": "7ebd8a3aa71f",
+ "text": "CRANE OPR PSN 523910N 0003301E (RAF MARHAM) MAX HGT 66FT AGL/ \n145FT AMSL.",
+ "to": "2026-12-08T16:00Z",
+ "type": "N",
+ "upper": ""
+}

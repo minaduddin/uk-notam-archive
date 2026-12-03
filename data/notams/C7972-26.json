@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.3,
+  -0.7667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-03T16:00Z",
+ "id": "C7972/26",
+ "loc": [
+  "EGLF"
+ ],
+ "lower": "SFC",
+ "q": "XXLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "1600-2100",
+ "summary": "Searchlight display within 1 nautical mile of Farnborough, 1600-2100, from ground level upwards.",
+ "summary_of": "2921985dd267",
+ "text": "SEARCHLIGHT DISPLAY WI 1NM RADIUS OF 511739N 0004626W\n(FARNBOROUGH).  FOR INFO 07971 574054. AR-2026-11443/01.",
+ "to": "2027-01-06T21:00Z",
+ "type": "N",
+ "upper": "UNL"
+}

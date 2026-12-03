@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.6167,
+  -2.2167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-04T00:00Z",
+ "id": "N1025/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Lit mast up to 100 feet above ground near Rochdale, Greater Manchester, within a low flying area.",
+ "summary_of": "35a453eaca44",
+ "text": "LIT MAST PSN LAT LONG 533649N 0021239W (ROCHDALE, GREATER \nMANCHESTER) IN LOW FLYING AREA 8 AND NIGHT SECTOR 3A. HGT 100FT AGL \n600FT AMSL. 26/12/027/LFC",
+ "to": "2027-03-04T23:59Z",
+ "type": "N",
+ "upper": ""
+}

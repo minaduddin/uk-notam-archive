@@ -1,0 +1,26 @@
+{
+ "coord": [
+  55.2167,
+  2.0
+ ],
+ "est": false,
+ "fir": "EGXX",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-09T13:00Z",
+ "id": "B1928/26",
+ "loc": [
+  "EGTT",
+  "EGPX"
+ ],
+ "lower": "",
+ "q": "CACF",
+ "radius": 106,
+ "removed": null,
+ "sched": "",
+ "summary": "Scottish Flight Information Service radio frequency unavailable in Area D due to maintenance; pilots asked to use an alternative frequency at EGTT and EGPX.",
+ "summary_of": "3411d9f40c7b",
+ "text": "SCOTTISH FIS FREQ 121.325MHZ AREA D NOT AVBL DUE MAINT.\nPILOTS ARE REQ TO USE ALTN FREQ 133.875MHZ",
+ "to": "2026-12-09T14:00Z",
+ "type": "N",
+ "upper": ""
+}

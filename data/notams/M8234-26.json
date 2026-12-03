@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.4833,
+  1.0
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-03T16:27Z",
+ "from": "2026-12-04T10:00Z",
+ "id": "M8234/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "FL050",
+ "q": "RDCA",
+ "radius": 62,
+ "removed": null,
+ "sched": "",
+ "summary": "Southern complex danger areas EGD323C, J and N are activated, up to 66,000 ft, within 62 nautical miles of EGTT.",
+ "summary_of": "15d14f7c89fc",
+ "text": "THE FOLLOWING SOUTHERN COMPLEX DANGER AREAS ACTIVATED:\nEGD323C 1000-1100 FL050-FL660\nEGD323C 1300-1500 FL050-FL660\nEGD323J 1000-1100 FL150-FL660\nEGD323J 1300-1500 FL150-FL660\nEGD323N 1000-1100 FL100-FL300\nEGD323N 1300-1500 FL100-FL300",
+ "to": "2026-12-04T15:00Z",
+ "type": "N",
+ "upper": "FL660"
+}
