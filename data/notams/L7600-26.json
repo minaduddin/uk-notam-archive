@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.9667,
+  -3.2667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-04T17:52Z",
+ "from": "2026-12-04T14:44Z",
+ "id": "L7600/26",
+ "loc": [
+  "EGNO"
+ ],
+ "lower": "",
+ "q": "AFXX",
+ "radius": 43,
+ "removed": null,
+ "sched": "MON-THU 0730-0800 1600-1900, FRI 0730-1700 EXC DEC 04, DEC 04 \n1444-1700",
+ "summary": "Several transponder mandatory zones and the Warton advisory radio area near EGNO deactivated, during set weekday hours.",
+ "summary_of": "fb00126e11a7",
+ "text": "THE FOLLOWING AREAS ARE DEACTIVATED\nWALNEY TRANSPONDER MANDATORY ZONE - SFC TO FL100 \nBURBO BANK TRANSPONDER MANDATORY ZONE AREA A - SFC  TO 3500FT \nBURBO BANK TRANSPONDER MANDATORY ZONE AREA B - SFC  TO 2000FT \nBURBO BANK TRANSPONDER MANDATORY ZONE AREA C - SFC  TO FL045 \nWARTON ADVISORY RADIO AREA - FL095 TO FL190.",
+ "to": "2027-01-29T17:00Z",
+ "type": "R",
+ "upper": ""
+}

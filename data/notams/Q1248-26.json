@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.6167,
+  -0.4833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-04T17:52Z",
+ "from": "2026-12-07T08:00Z",
+ "id": "Q1248/26",
+ "loc": [
+  "EGXT"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Amended aerodrome opening hours at EGXT are 09:45 to 17:30.",
+ "summary_of": "425f8b1e87c9",
+ "text": "AMENDED AD OPR HR 0945-1730",
+ "to": "2026-12-07T17:30Z",
+ "type": "N",
+ "upper": ""
+}

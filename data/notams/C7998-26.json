@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4833,
+  -0.0667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-04T17:52Z",
+ "from": "2026-12-10T20:00Z",
+ "id": "C7998/26",
+ "loc": [
+  "EGLC"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone operations beyond visual line of sight using visual observers in South Bermondsey, London, up to 400 feet above ground level.",
+ "summary_of": "0ed7b61e909e",
+ "text": "UAS OPR BEYOND VISUAL LINE OF SIGHT (BVLOS) UTILISING VISUAL\nOBSERVERS (EXTENDED LINE OF SIGHT) WI AREA BOUNDED BY \n512834N 0000517W - 512928N 0000457W - 513000N 0000334W - \n512928N 0000207W - 512811N 0000339W - 512834N 0000517W (SOUTH \nBERMONDSEY, LONDON). MAX HGT 400FT AGL. FOR INFO 07706 145327. \nAR-2026-11481/01.",
+ "to": "2026-12-11T06:00Z",
+ "type": "N",
+ "upper": "500FT AMSL"
+}

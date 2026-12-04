@@ -1,0 +1,26 @@
+{
+ "coord": [
+  56.3833,
+  1.6333
+ ],
+ "est": false,
+ "fir": "EGXX",
+ "first_seen": "2026-12-04T17:52Z",
+ "from": "2026-12-11T11:00Z",
+ "id": "B1929/26",
+ "loc": [
+  "EGTT",
+  "EGPX"
+ ],
+ "lower": "",
+ "q": "CACF",
+ "radius": 128,
+ "removed": null,
+ "sched": "",
+ "summary": "Scottish Flight Information Service frequency 134.775 MHz unavailable for maintenance; pilots should use 133.875 MHz instead.",
+ "summary_of": "ff8d594ae9e8",
+ "text": "SCOTTISH FIS FREQ 134.775MHZ AREA C NOT AVBL DUE MAINT.\nPILOTS ARE REQ TO USE ALTN FREQ 133.875MHZ",
+ "to": "2026-12-11T12:00Z",
+ "type": "N",
+ "upper": ""
+}

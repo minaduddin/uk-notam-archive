@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.8667,
+  -1.6667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-04T17:52Z",
+ "from": "2026-12-09T07:00Z",
+ "id": "C8012/26",
+ "loc": [
+  "EGNM"
+ ],
+ "lower": "",
+ "q": "POCH",
+ "radius": 5,
+ "removed": null,
+ "sched": "0700-1900",
+ "summary": "Leeds Bradford runway 14 instrument approach minima raised due to crane activity, category A height 252 feet, 0700 to 1900.",
+ "summary_of": "6b4827d1cc0e",
+ "text": "INSTRUMENT APPROACH CHART - ILS/DME Y RWY 14 (CAT A/B).\nPROCEDURE OCA(H) INCREASED DUE CRANE ACTIVITY.\nCAT A: OCA(H) 926 (252)\nCAT B: OCA(H) 939 (265)",
+ "to": "2026-12-10T19:00Z",
+ "type": "N",
+ "upper": ""
+}

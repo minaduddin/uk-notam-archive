@@ -14,7 +14,7 @@
  "lower": "",
  "q": "CACF",
  "radius": 136,
- "removed": null,
+ "removed": "2026-12-04T17:52Z",
  "sched": "",
  "summary": "London control frequency 130.925 MHz unavailable due to work in progress; standby frequency 133.975 MHz should be used.",
  "summary_of": "f744768925a1",

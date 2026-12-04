@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.9667,
+  -2.9333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-04T17:52Z",
+ "from": "2026-12-07T00:00Z",
+ "id": "Q1238/26",
+ "loc": [
+  "EGDI"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Merryfield aerodrome open Monday and Tuesday 11:45-16:45 and 18:15-22:15, Wednesday 11:45-16:45, Thursday 13:30-16:45, closed Friday.",
+ "summary_of": "4cb371b1ac44",
+ "text": "MERRYFIELD AD HOURS OF OPERATION\nMON-TUE  1145-1645 AND 1815-2215\nWED      1145-1645\nTHU      1330-1645\nFRI      CLSD",
+ "to": "2026-12-11T23:59Z",
+ "type": "N",
+ "upper": ""
+}

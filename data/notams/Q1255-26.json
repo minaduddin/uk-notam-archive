@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-04T17:52Z",
+ "from": "2026-12-07T06:00Z",
+ "id": "Q1255/26",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "MXLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Victor ramp and taxiway Victor at EGUL closed to non-participating aircraft and vehicles.",
+ "summary_of": "ade5b1d8c8af",
+ "text": "VICTOR RAMP INCLUDING TWY VICTOR ALL CLSD TO NON-PARTICIPATING \nACFT AND VEHICLES.",
+ "to": "2026-12-07T22:00Z",
+ "type": "N",
+ "upper": ""
+}

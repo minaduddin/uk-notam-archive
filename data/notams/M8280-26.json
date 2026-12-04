@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.6167,
+  -4.4167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-04T17:52Z",
+ "from": "2026-12-07T09:00Z",
+ "id": "M8280/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "FL195",
+ "q": "RMCA",
+ "radius": 50,
+ "removed": null,
+ "sched": "",
+ "summary": "North Wales military training areas activated, between about 19,500 ft and 66,000 ft.",
+ "summary_of": "d6df1c40a049",
+ "text": "THE FOLLOWING NORTH WALES MILITARY TRAINING AREAS ACTIVATED:\nNORTH LOW 0900-1930 FL195-FL260\nNORTH LOW 1000-1130 FL195-FL285\nNORTH LOW 1300-1445 FL195-FL285\nNORTH HIGH 1000-1130 FL285-FL660\nNORTH HIGH 1300-1445 FL285-FL660\nSOUTH LOW 0900-1930 FL195-FL260\nSOUTH LOW 1000-1130 FL195-FL285\nSOUTH LOW 1300-1445 FL195-FL285\nSOUTH HIGH 1000-1130 FL285-FL660\nSOUTH HIGH 1300-1445 FL285-FL660",
+ "to": "2026-12-07T19:30Z",
+ "type": "N",
+ "upper": "FL660"
+}

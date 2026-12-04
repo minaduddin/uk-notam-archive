@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.85,
+  0.7667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-04T17:52Z",
+ "from": "2026-12-08T13:00Z",
+ "id": "H7979/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WELW",
+ "radius": 6,
+ "removed": null,
+ "sched": "",
+ "summary": "One military aircraft, including fast jets, conducting high energy manoeuvres within 5 nautical miles of Sculthorpe, up to 1,900 feet above sea level.",
+ "summary_of": "191dce0e48fa",
+ "text": "EXER. 1 MIL ACFT, INCLUDING FAST JETS, WILL CONDUCT HIGH ENERGY\nMANOEVRES WI 5NM RADIUS OF 525051N 0004546E (SCULTHORPE). ACFT\nMAY BE UNABLE TO COMPLY WITH RAC. FOR INFO MONITOR FREQ 128.900MHZ \nOR FREQ 275.825MHZ OR CTC 01638 542073 / 01638 544807.\nAR-2026-11319/01.",
+ "to": "2026-12-08T19:00Z",
+ "type": "N",
+ "upper": "1900FT AMSL"
+}

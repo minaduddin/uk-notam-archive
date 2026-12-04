@@ -1,0 +1,26 @@
+{
+ "coord": [
+  55.0667,
+  -5.0
+ ],
+ "est": false,
+ "fir": "EGXX",
+ "first_seen": "2026-12-04T17:52Z",
+ "from": "2026-12-07T06:00Z",
+ "id": "H7986/26",
+ "loc": [
+  "EGTT",
+  "EGPX"
+ ],
+ "lower": "SFC",
+ "q": "WYLW",
+ "radius": 999,
+ "removed": null,
+ "sched": "",
+ "summary": "Pipeline inspection flights across multiple low flying areas and the Thames Valley Avoidance Area, up to 2,000 feet above ground level.",
+ "summary_of": "5c197e4dbbd6",
+ "text": "PIPELINE INSPECTION NOTIFICATION PROCEDURE SYSTEM (PINS) WILL \nTAKE PLACE IN THE FOLLOWING LOW FLYING AREAS - 1, 2, 4, 5, 6, 7S, 8, \n9, 10, 11S, THAMES VALLEY AVOIDANCE AREA MAX HEIGHT 2000FT AGL. \n26/12/035/LFC",
+ "to": "2026-12-07T16:00Z",
+ "type": "N",
+ "upper": "6500FT AMSL"
+}

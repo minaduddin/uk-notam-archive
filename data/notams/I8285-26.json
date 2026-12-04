@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.6667,
+  -6.2333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-04T17:52Z",
+ "from": "2026-12-04T17:00Z",
+ "id": "I8285/26",
+ "loc": [
+  "EGAA"
+ ],
+ "lower": "",
+ "q": "NVAS",
+ "radius": 25,
+ "removed": null,
+ "sched": "",
+ "summary": "Part of the Belfast navigation beacon at EGAA is out of service.",
+ "summary_of": "60c275ca5967",
+ "text": "VOR/DME BEL/BELFAST 117.20MHZ CH119X VOR PART U/S",
+ "to": "2026-12-07T17:00Z",
+ "type": "N",
+ "upper": ""
+}

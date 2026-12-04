@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6833,
+  -1.3167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-04T17:52Z",
+ "from": "2026-12-11T15:00Z",
+ "id": "H7118/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 2,
+ "removed": null,
+ "sched": "1500-2359",
+ "summary": "Swarm of 500 drones operating within 1 nautical mile of Abingdon, up to 1,000 feet above sea level, from 3pm to 11:59pm daily.",
+ "summary_of": "b40514c50b58",
+ "text": "UAS SWARM OPR WI 1NM RADIUS OF 514129N 0011900W (ABINGDON). SWARM\nMADE UP OF 500 UAS. MAX HGT 600FT AGL. FOR INFO 07547 155440.\nAR-2026-10174/01.",
+ "to": "2026-12-12T23:59Z",
+ "type": "N",
+ "upper": "1000FT AMSL"
+}

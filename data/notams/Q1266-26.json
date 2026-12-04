@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-04T17:52Z",
+ "from": "2026-12-04T15:28Z",
+ "id": "Q1266/26",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "MXLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway Sierra limited to daytime operations and visibility over one mile at EGUL because all taxiway lights are unserviceable.",
+ "summary_of": "ae68f70829c3",
+ "text": "TAXITRAK SIERRA LTD TO DAYTIME OPERATIONS/VISIBLITY GREATER THAN\n1 MILE AT SOUTHEAST ARM/DEARM PAD (POINT4) DUE ALL TWY LIGHTS U/S.",
+ "to": "2026-12-31T23:59Z",
+ "type": "R",
+ "upper": ""
+}

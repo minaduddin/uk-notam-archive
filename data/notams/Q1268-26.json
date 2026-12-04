@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-04T17:52Z",
+ "from": "2026-12-04T15:29Z",
+ "id": "Q1268/26",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "MRXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 05/23 south end hammerhead at EGUL limited to daytime operations and visibility over one mile, as all taxiway lights are unserviceable.",
+ "summary_of": "ab0dc8540f2e",
+ "text": "RWY 05/23 POINT 4 SOUTH END OF RWY (EOR) HAMMER HEAD LTD TO\nDAYTIME OPERATIONS/VISIBLITY GREATER THAN 1 MILE DUE ALL TWY\nLIGHTS U/S",
+ "to": "2026-12-31T23:59Z",
+ "type": "R",
+ "upper": ""
+}

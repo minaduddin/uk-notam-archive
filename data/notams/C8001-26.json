@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.7833,
+  -2.9833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-04T17:52Z",
+ "from": "2026-12-07T08:00Z",
+ "id": "C8001/26",
+ "loc": [
+  "EGNH"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "0800-1600",
+ "summary": "Crane up to 66 feet above ground level within 0.1 nautical miles of Blackpool, between 0800 and 1600.",
+ "summary_of": "5bab563b3574",
+ "text": "CRANE OPR WI 0.1NM RADIUS OF 534722.85N 0025921.12W (BLACKPOOL) \nHGT 90FT AMSL/66FT AGL",
+ "to": "2027-02-26T16:00Z",
+ "type": "N",
+ "upper": ""
+}

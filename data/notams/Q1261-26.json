@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-04T17:52Z",
+ "from": "2026-12-07T06:00Z",
+ "id": "Q1261/26",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "MXLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "MON-THU 0600-2200, FRI 0600-1800",
+ "summary": "Taxiway Tango closed to non-participating aircraft and vehicles at EGUL, Monday to Thursday 0600 to 2200 and Friday 0600 to 1800.",
+ "summary_of": "ae0f496f26a8",
+ "text": "TAXITRAK TANGO CLSD TO NON-PARTICIPATING ACFT AND VEHICLES.",
+ "to": "2026-12-11T18:00Z",
+ "type": "N",
+ "upper": ""
+}

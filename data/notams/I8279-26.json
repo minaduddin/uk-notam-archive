@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.4667,
+  -5.4
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-04T17:52Z",
+ "from": "2026-12-04T12:53Z",
+ "id": "I8279/26",
+ "loc": [
+  "EGEO"
+ ],
+ "lower": "",
+ "q": "CAAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Rescue and fire service radio channel 121.6 is out of service at EGEO.",
+ "summary_of": "cb5e8b7e8ab1",
+ "text": "FREQ CH121.6 RFFS U/S",
+ "to": "2026-12-21T16:00Z",
+ "type": "N",
+ "upper": ""
+}

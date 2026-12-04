@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.8333,
+  -0.3167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-04T17:52Z",
+ "from": "2026-12-09T08:00Z",
+ "id": "C8005/26",
+ "loc": [
+  "EGKA"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Crane up to 115 feet above ground level near Lancing.",
+ "summary_of": "e8be1b6786ab",
+ "text": "CRANE OPR PSN 505002N 0001832W (LANCING) \nMAX HGT 115FTAGL/131FT AMSL",
+ "to": "2026-12-11T16:00Z",
+ "type": "N",
+ "upper": ""
+}

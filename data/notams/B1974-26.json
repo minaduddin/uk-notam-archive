@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.65,
+  0.55
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-04T17:52Z",
+ "from": "2026-12-07T08:00Z",
+ "id": "B1974/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "SEAH",
+ "radius": 30,
+ "removed": null,
+ "sched": "",
+ "summary": "Marham lower airspace radar service has revised operating hours that vary by day, within 30 nautical miles.",
+ "summary_of": "f9e69af9aaf3",
+ "text": "MARHAM LOWER AIRSPACE RADAR SER REVISED OPR HR:\n07  1130-1330\n08  0800-1730\n09  0800-1730\n10  0800-1730\n11  0845-1315",
+ "to": "2026-12-11T18:00Z",
+ "type": "N",
+ "upper": ""
+}

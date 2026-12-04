@@ -1,0 +1,25 @@
+{
+ "coord": [
+  58.9333,
+  -2.9167
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-04T17:52Z",
+ "from": "2026-12-08T08:00Z",
+ "id": "H7985/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "SFC",
+ "q": "XXLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Underslung loads operating along a track near Tankerness, Orkney Islands, up to 800 feet above sea level.",
+ "summary_of": "8ff26c0b60f9",
+ "text": "CIVIL AIRCRAFT NOTIFICATION PROCEDURE - UNDERSLUNG LOADS OPR WI \n2NM EITHER SIDE OF TRACK AND 2NM RADIUS BTN PSN 585548N 0025514W - \n585522N 0025417W (TANKERNESS, ORKNEY ISLANDS) LOW FLYING AREA 14 AND \nNIGHT SECTOR 1BE. MAX HGT 500FT AGL. ACFT MAY BE RESTRICTED IN \nABILITY TO MANOEUVRE AND UNABLE TO COMPLY WITH RAC. \nOPS CTC 01667 464406. 26/12/034/LFC",
+ "to": "2026-12-08T18:00Z",
+ "type": "N",
+ "upper": "800FT AMSL"
+}

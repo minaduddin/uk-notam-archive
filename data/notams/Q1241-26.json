@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-04T17:52Z",
+ "from": "2026-12-04T10:05Z",
+ "id": "Q1241/26",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "MRXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 05/23 at EGUL is wet, with less than 1/10 inch of standing water.",
+ "summary_of": "b48858c94277",
+ "text": "RWY 05/23 SFC COND IS CONCRETE WET ASPHALT WET, LESS THAN 1/10 \nOF AN INCH OF STANDING WATER.",
+ "to": "2026-12-04T18:00Z",
+ "type": "N",
+ "upper": ""
+}

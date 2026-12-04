@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.8167,
+  -1.2
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-04T17:52Z",
+ "from": "2026-12-04T12:10Z",
+ "id": "L7593/26",
+ "loc": [
+  "EGHF"
+ ],
+ "lower": "",
+ "q": "FFCG",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Airport fire and rescue service downgraded to category 1 at EGHF.",
+ "summary_of": "88d402550251",
+ "text": "RFFS DOWNGRADED TO CAT 1",
+ "to": "2026-12-04T18:00Z",
+ "type": "N",
+ "upper": ""
+}

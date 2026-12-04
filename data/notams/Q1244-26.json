@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.65,
+  0.55
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-04T17:52Z",
+ "from": "2026-12-07T00:00Z",
+ "id": "Q1244/26",
+ "loc": [
+  "EGYM"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Marham aerodrome hours: 11:30-13:30 on the 7th, 08:00-17:30 on the 8th to 10th, 08:45-13:15 on the 11th, closed 12th and 13th.",
+ "summary_of": "4e67abd0abc0",
+ "text": "MARHAM AD OPR HR:\n07     1130-1330\n08     0800-1730\n09     0800-1730\n10     0800-1730\n11     0845-1315\n12-13  CLSD",
+ "to": "2026-12-13T23:59Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.7,
+  -3.65
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-04T17:52Z",
+ "from": "2026-12-07T08:30Z",
+ "id": "H7975/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "SFC",
+ "q": "XXLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "0830-1700",
+ "summary": "Underslung loads operating within 2 nautical miles of Pitlochry, Perth and Kinross, up to 2,600 feet above sea level, from 8:30am to 5pm daily.",
+ "summary_of": "260604d1a35c",
+ "text": "CIVIL AIRCRAFT NOTIFICATION PROCEDURE - UNDERSLUNG LOADS OPR WI \n2NM RADIUS OF PSN 564218N 0033847W (PITLOCHRY, PERTH AND KINROSS) \nLOW FLYING AREA 14. MAX HGT 500FT AGL. ACFT MAY BE RESTRICTED IN \nABILITY TO MANOEUVRE AND UNABLE TO COMPLY WITH RAC OPS\nCTC 07776 462424. 26/12/032/LFC",
+ "to": "2026-12-08T17:00Z",
+ "type": "N",
+ "upper": "2600FT AMSL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.9667,
+  -5.0833
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-04T17:52Z",
+ "from": "2026-12-08T08:44Z",
+ "id": "H7976/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 4,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Drones flying beyond visual line of sight within 3 nautical miles of Ardechive, up to 300 feet above ground, from sunrise to sunset daily.",
+ "summary_of": "b3049653f01e",
+ "text": "UAS OPR BEYOND VISUAL LINE OF SIGHT UTILISING VISUAL OBSERVERS \n(EXTENDED LINE OF SIGHT) WI 3NM RADIUS OF 565738N 0050508W \n(ARDECHIVE). MAX HGT 300FT AGL. FOR INFO 07786 553317. \nAR-2026-11473/01.",
+ "to": "2026-12-10T15:39Z",
+ "type": "N",
+ "upper": "3000FT AMSL"
+}
