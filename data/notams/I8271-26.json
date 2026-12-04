@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.4333,
+  -5.6833
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-04T08:59Z",
+ "from": "2026-12-04T07:44Z",
+ "id": "I8271/26",
+ "loc": [
+  "EGEC"
+ ],
+ "lower": "",
+ "q": "LRXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Airfield lighting at EGEC limited to 100, 30 and 10 percent brightness settings only.",
+ "summary_of": "f7ddcc95f16e",
+ "text": "AD GROUND LIGHTING AVAILABLE BRILLIANCY SETTINGS LIMITED TO 100, \n30 AND 10 PERCENT ONLY.",
+ "to": "2026-12-31T23:59Z",
+ "type": "N",
+ "upper": ""
+}

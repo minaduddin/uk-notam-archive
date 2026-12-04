@@ -14,7 +14,7 @@
  "lower": "",
  "q": "CACF",
  "radius": 5,
- "removed": null,
+ "removed": "2026-12-04T08:59Z",
  "sched": "",
  "summary": "Predannack tower primary frequency changed from 373.95 to 337.825 MHz, and secondary frequency from 285.10 to 278.675 MHz.",
  "summary_of": "1858bde3b39b",

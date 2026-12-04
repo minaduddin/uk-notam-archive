@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.2167,
+  -0.9333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-04T08:59Z",
+ "from": "2026-12-10T18:30Z",
+ "id": "Q898/26",
+ "loc": [
+  "EGVO"
+ ],
+ "lower": "SFC",
+ "q": "WZLW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Fireworks up to 450 ft above ground near Lord Wandsworth College, Long Sutton, within 0.25 nautical miles.",
+ "summary_of": "67991e84d26d",
+ "text": "FIREWORKS WI 0.25NM RADIUS OF 511243N 0005545W (LORD WANDSWORTH \nCOLLEGE, LONG SUTTON) FIREWORKS UP TO 450FT AGL, 800FT AMSL FOR INFO \n01256 367254",
+ "to": "2026-12-10T19:15Z",
+ "type": "N",
+ "upper": "800FT AMSL"
+}

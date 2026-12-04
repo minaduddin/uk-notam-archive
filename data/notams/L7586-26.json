@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.2833,
+  -0.95
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-04T08:59Z",
+ "from": "2026-12-07T10:00Z",
+ "id": "L7586/26",
+ "loc": [
+  "EGNE"
+ ],
+ "lower": "",
+ "q": "MRLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "MON 1000-1530, TUE-WED 0900-1530",
+ "summary": "Runway 02/20 at EGNE unavailable except to aircraft with written authority from the airport manager during set hours.",
+ "summary_of": "d24ee5cd09ea",
+ "text": "RWY 02/20 NOT AVBL FOR ACFT OTHER THAN THOSE WITH SPECIFIC \nWRITTEN AUTHORISATION FROM THE AIRPORT MANAGER. UNLICENSED RWY 14/32 \nAVBL. MORE INFO CTC +441777 838521",
+ "to": "2026-12-09T15:30Z",
+ "type": "N",
+ "upper": ""
+}

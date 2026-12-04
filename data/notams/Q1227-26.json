@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.6167,
+  -0.4833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-04T08:59Z",
+ "from": "2026-12-04T08:00Z",
+ "id": "Q1227/26",
+ "loc": [
+  "EGXT"
+ ],
+ "lower": "",
+ "q": "SPLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Wittering approach and zone service unavailable; police and air ambulance to use tower frequency for emergencies.",
+ "summary_of": "8a703b0206a7",
+ "text": "WITTERING APCH AND ZONE SER NOT AVBL. POLICE AND AIR AMBULANCE TO \nUSE TWR VHF 127.974 FOR EMERG CTC. ATZ REMAINS ACTIVE",
+ "to": "2026-12-04T10:30Z",
+ "type": "N",
+ "upper": ""
+}

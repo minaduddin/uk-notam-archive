@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.45,
+  -3.8667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-04T08:59Z",
+ "from": "2026-12-04T07:43Z",
+ "id": "H7973/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WGLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Paragliding activity within 2 nautical miles of a point in Ceredigion, Wales, in low flying area 7.",
+ "summary_of": "4d005abb8a4a",
+ "text": "CIVIL AIRCRAFT NOTIFICATION PROCEDURE - MULTIPLE PARAGLIDERS OPR \nWI 2NM RADIUS OF PSN 522638N 0035151W (CEREDIGION, WALES) LOW FLYING \nAREA 7. 2000FT AGL. CTC 07779 790637. 26/12/030LFC",
+ "to": "2026-12-04T16:00Z",
+ "type": "N",
+ "upper": "3900FT AMSL"
+}

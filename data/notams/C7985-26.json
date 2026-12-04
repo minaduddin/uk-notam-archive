@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.8667,
+  -1.6667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-04T08:59Z",
+ "from": "2026-12-04T09:00Z",
+ "id": "C7985/26",
+ "loc": [
+  "EGNM"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Mobile crane up to 86 ft high near Leeds Bradford Airport.",
+ "summary_of": "489f79397ca7",
+ "text": "MOBILE CRANE OPR AT PSN 535153N 0014004W (483M 256 DEG MAG FM\nLEEDS BRADFORD ARP) MAX HGT 86FT AGL/739FT AMSL.",
+ "to": "2026-12-04T15:00Z",
+ "type": "N",
+ "upper": ""
+}
