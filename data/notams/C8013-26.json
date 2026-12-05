@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.0167,
+  -4.6333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-05T00:50Z",
+ "from": "2026-12-04T17:19Z",
+ "id": "C8013/26",
+ "loc": [
+  "EGNS"
+ ],
+ "lower": "",
+ "q": "SPCF",
+ "radius": 21,
+ "removed": null,
+ "sched": "",
+ "summary": "Ronaldsway approach radio frequency 135.905 megahertz not working; Ronaldsway radar on 120.855 megahertz in use.",
+ "summary_of": "18e5af85829f",
+ "text": "RONALDSWAY APCH CH135.905 U/S. RONALDSWAY RADAR CH120.855 IN USE.",
+ "to": "2027-01-03T16:00Z",
+ "type": "R",
+ "upper": ""
+}

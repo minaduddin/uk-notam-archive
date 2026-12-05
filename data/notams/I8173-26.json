@@ -14,7 +14,7 @@
  "lower": "",
  "q": "OLAS",
  "radius": 1,
- "removed": null,
+ "removed": "2026-12-05T00:50Z",
  "sched": "",
  "summary": "Fixed mast red obstacle light not working at Belfast City, 57 feet above ground level.",
  "summary_of": "cc9716abfea9",

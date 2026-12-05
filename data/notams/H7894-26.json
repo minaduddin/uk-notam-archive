@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.3333,
+  -0.7667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-05T00:50Z",
+ "from": "2026-12-11T19:00Z",
+ "id": "H7894/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone swarm of 150 unmanned aircraft within 0.2 nautical miles of Blackwater, up to 600 feet above ground level.",
+ "summary_of": "19c4ff042081",
+ "text": "UAS SWARM OPR WI 0.2NM RADIUS OF 512026N 0004556W (BLACKWATER).\nSWARM MADE UP OF 150 UAS. MAX HGT 600FT AGL. \nFOR INFO  07405 188200 / 07970 130950. AR-2026-11350/01.",
+ "to": "2026-12-11T23:30Z",
+ "type": "N",
+ "upper": "900FT AMSL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.5333,
+  -1.3833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-05T00:50Z",
+ "from": "2026-12-06T03:30Z",
+ "id": "C8024/26",
+ "loc": [
+  "EGNV"
+ ],
+ "lower": "",
+ "q": "AECA",
+ "radius": 12,
+ "removed": null,
+ "sched": "",
+ "summary": "Teesside International airspace activated, with aerodrome hours extended by prior permission only.",
+ "summary_of": "54b637b44d18",
+ "text": "TEESSIDE INTERNATIONAL CTA/CTR/ATZ ACTIVATED. AD/ATS OPR HR \nEXTENDED PPR ONLY",
+ "to": "2026-12-06T04:15Z",
+ "type": "N",
+ "upper": ""
+}

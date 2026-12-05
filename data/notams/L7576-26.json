@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.1667,
+  -2.9833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-05T00:50Z",
+ "from": "2026-12-11T19:45Z",
+ "id": "L7576/26",
+ "loc": [
+  "EGNR"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "11-12 1945-2230, 13 0945-1330",
+ "summary": "Lit floodlights 735 metres from Hawarden aerodrome, up to 78 feet above sea level and 50 feet above ground.",
+ "summary_of": "5ea6471662e5",
+ "text": "LIT FLOODLIGHTS OPR PSN 531018N 0025858W (735M, 203 DEG MAG FM \nHAWARDEN ARP). MAX HGT 78FT AMSL. 50FT AGL.",
+ "to": "2026-12-13T13:30Z",
+ "type": "N",
+ "upper": ""
+}

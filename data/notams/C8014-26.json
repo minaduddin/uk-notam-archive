@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.8333,
+  -0.3
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-05T00:50Z",
+ "from": "2026-12-04T17:29Z",
+ "id": "C8014/26",
+ "loc": [
+  "EGKA"
+ ],
+ "lower": "",
+ "q": "FWAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Illuminated wind direction indicator out of service at EGKA.",
+ "summary_of": "867e60455810",
+ "text": "ILLUMINATED WDI U/S",
+ "to": "2026-12-05T09:00Z",
+ "type": "N",
+ "upper": ""
+}

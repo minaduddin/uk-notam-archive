@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.0,
+  -3.4667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-05T00:50Z",
+ "from": "2026-12-11T22:30Z",
+ "id": "I8179/26",
+ "loc": [
+  "EGPH"
+ ],
+ "lower": "SFC",
+ "q": "WZLW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Fireworks within 0.5 nautical miles of Queensferry, up to 900 feet above sea level.",
+ "summary_of": "6d611d936f12",
+ "text": "FIREWORKS WI 0.5NM RADIUS OF 555945N 0032734W (QUEENSFERRY). FOR \nINFO 07900 438929. AR-2026-11286/01.",
+ "to": "2026-12-11T22:55Z",
+ "type": "N",
+ "upper": "900FT AMSL"
+}

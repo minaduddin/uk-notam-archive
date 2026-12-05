@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5167,
+  -0.0833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-05T00:50Z",
+ "from": "2026-12-11T21:55Z",
+ "id": "C7969/26",
+ "loc": [
+  "EGLC"
+ ],
+ "lower": "SFC",
+ "q": "WZLW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Fireworks within 0.5 nautical miles of Moorgate, London, up to 300 feet above sea level.",
+ "summary_of": "8b8e4f25348a",
+ "text": "FIREWORKS WI 0.5NM RADIUS OF 513119N 0000519W (MOORGATE, LONDON).\nFOR INFO 07770 431675. AR-2026-11410/01.",
+ "to": "2026-12-11T22:15Z",
+ "type": "N",
+ "upper": "300FT AMSL"
+}
