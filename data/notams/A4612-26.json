@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.4833,
+  -2.2
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-05T17:53Z",
+ "from": "2026-12-12T11:30Z",
+ "id": "A4612/26",
+ "loc": [
+  "EGCC"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone activity within 0.2 nautical miles of Manchester, up to 500 ft above ground level.",
+ "summary_of": "4d1becacb4a4",
+ "text": "UAS OPR WI 0.2NM RADIUS OF 532851N 0021202W (MANCHESTER). MAX HGT\n500FT AGL. FOR INFO 01992 924779. AR-2026-10906/01.",
+ "to": "2026-12-12T21:30Z",
+ "type": "N",
+ "upper": "800FT AMSL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.5333,
+  -1.5
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-05T17:53Z",
+ "from": "2026-12-07T08:15Z",
+ "id": "J4383/26",
+ "loc": [
+  "EGNV"
+ ],
+ "lower": "SFC",
+ "q": "RMCA",
+ "radius": 7,
+ "removed": null,
+ "sched": "",
+ "summary": "Temporary reserved area EGTR495 activated near Teesside, from the surface to 700 ft, with a radius of 7 nautical miles.",
+ "summary_of": "975377bcf8e0",
+ "text": "TEMPO RESERVED AREA EGTR495 AND ASSOCIATED TEMPO TRANSPONDER\nMANDATORY ZONE ACT. AIP SUP 059/2026 REFERS. SPECIAL USE AIRSPACE \nCROSSING SERVICE VIA TEESSIDE RADAR CH118.855. SPECIAL USE AIRSPACE \nACTIVITY INFO SERVICE VIA LONDON INFO 125.475MHZ. FOR INFO CTC \n01325 331020",
+ "to": "2026-12-07T15:41Z",
+ "type": "N",
+ "upper": "700FT AMSL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  -1.7833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-05T17:53Z",
+ "from": "2026-12-12T08:00Z",
+ "id": "C7638/26",
+ "loc": [
+  "EGBB"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Lit mobile crane up to 101 ft above ground level near Birmingham.",
+ "summary_of": "8278756a6ff1",
+ "text": "LIT MOBILE CRANE OPR 522451N 0014658W (206 DEG MAG 4996M FM \nBIRMINGHAM ARP) MAX HGT 101FT AGL / 541FT AMSL",
+ "to": "2026-12-12T20:00Z",
+ "type": "N",
+ "upper": ""
+}

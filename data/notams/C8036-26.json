@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.7667,
+  -3.0333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-05T17:53Z",
+ "from": "2026-12-05T20:00Z",
+ "id": "C8036/26",
+ "loc": [
+  "EGNH"
+ ],
+ "lower": "",
+ "q": "AZCA",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Blackpool aerodrome traffic zone activated; the aerodrome is open for pre-arranged movements only.",
+ "summary_of": "222b360f93eb",
+ "text": "BLACKPOOL ATZ ACTIVATED. AD OPEN FOR PRE-ARRANGED MOVEMENTS ONLY",
+ "to": "2026-12-05T21:00Z",
+ "type": "N",
+ "upper": ""
+}

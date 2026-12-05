@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.1833,
+  0.1333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-05T17:53Z",
+ "from": "2026-12-12T08:30Z",
+ "id": "A4836/26",
+ "loc": [
+  "EGSC"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone activity within 0.1 nautical miles of Cambridge, up to 100 ft above ground level.",
+ "summary_of": "347237dc39b0",
+ "text": "UAS OPR WI 0.1NM RADIUS OF PSN 521114N 0000806E (CAMBRIDGE) SFC TO\n107FT AMSL/100FT AGL",
+ "to": "2026-12-12T08:50Z",
+ "type": "N",
+ "upper": "107FT AMSL"
+}

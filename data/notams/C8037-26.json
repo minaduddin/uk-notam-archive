@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.0833,
+  -4.6167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-05T17:53Z",
+ "from": "2026-12-05T10:25Z",
+ "id": "C8037/26",
+ "loc": [
+  "EGNS"
+ ],
+ "lower": "",
+ "q": "MPLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aircraft parking stand 6 is closed at EGNS.",
+ "summary_of": "35f52aa4343c",
+ "text": "STAND 6 CLSD",
+ "to": "2026-12-07T20:45Z",
+ "type": "N",
+ "upper": ""
+}

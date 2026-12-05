@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.8333,
+  -0.1667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-05T17:53Z",
+ "from": "2026-12-12T16:00Z",
+ "id": "H7960/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone swarm of 800 drones operating within 0.2 nautical miles of Hove, East Sussex, up to 400 ft above ground level.",
+ "summary_of": "7e8e44c0cc5f",
+ "text": "UAS SWARM OPR WI 0.2NM RADIUS OF 504953N 0000949W (HOVE, EAST \nSUSSEX). SWARM MADE UP OF 800 UAS. MAX HGT 400FT AGL. FOR INFO\n07915 311799. AR-2026-11329/03.",
+ "to": "2026-12-12T22:00Z",
+ "type": "N",
+ "upper": "600FT AMSL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.9,
+  -2.1167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-05T17:53Z",
+ "from": "2026-12-12T08:00Z",
+ "id": "L7467/26",
+ "loc": [
+  "EGBJ"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "0800-1800",
+ "summary": "Crane up to 89 ft above ground near Cheltenham, operating 0800-1800 daily.",
+ "summary_of": "54f939904cd5",
+ "text": "CRANE OPR PSN 515357N 0020719W (CHELTENHAM).\nMAX HGT 89FT AGL / 190FT AMSL.",
+ "to": "2026-12-15T18:00Z",
+ "type": "N",
+ "upper": ""
+}
