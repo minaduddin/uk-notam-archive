@@ -14,7 +14,7 @@
  "lower": "",
  "q": "FMLT",
  "radius": 5,
- "removed": null,
+ "removed": "2026-12-05T23:57Z",
  "sched": "",
  "summary": "Wind speed sensor at the runway 27 threshold at EGGP is out of service; an upwind sensor is in use.",
  "summary_of": "bf825a268dcc",

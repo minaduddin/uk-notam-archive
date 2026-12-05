@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.6667,
+  -3.3667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-05T23:57Z",
+ "from": "2026-12-12T17:00Z",
+ "id": "H7843/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WMLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "1700-0600",
+ "summary": "Flare firing within 1 nautical mile of Woodbury, up to 2,600 feet above sea level, 1700-0600.",
+ "summary_of": "6a503ead95ef",
+ "text": "FLARE FIRING WI 1NM RADIUS OF 503954N 0032144W (WOODBURY). FLARES\nWILL DESCEND BY PARACHUTE. FOR INFO 01395 272972 / 07810 773175.\nAR-2026-11271/01.",
+ "to": "2026-12-16T06:00Z",
+ "type": "N",
+ "upper": "2600FT AMSL"
+}
