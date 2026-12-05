@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.5167,
+  -4.6
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-05T08:56Z",
+ "from": "2026-12-12T02:00Z",
+ "id": "I8113/26",
+ "loc": [
+  "EGPK"
+ ],
+ "lower": "",
+ "q": "MPLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "SAT 0200-0500, SUN 0230-0330",
+ "summary": "Passenger aircraft diversions at EGPK: stands available for fuel, but no passenger handling or terminal services, Saturday 0200-0500, Sunday 0230-0330.",
+ "summary_of": "88cfd4a59cac",
+ "text": "COMMERCIAL PAX ACFT DIVERSION: ACFT STANDS AVBL FOR FUEL AND GO.\nHOWEVER, NO PAX HANDLING OR TERMINAL BUILDING SERVICE AVBL.",
+ "to": "2026-12-13T03:30Z",
+ "type": "N",
+ "upper": ""
+}

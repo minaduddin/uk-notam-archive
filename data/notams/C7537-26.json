@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.2833,
+  -0.8
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-05T08:56Z",
+ "from": "2026-12-12T00:00Z",
+ "id": "C7537/26",
+ "loc": [
+  "EGLF"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Crane up to 132 ft high near Farnborough.",
+ "summary_of": "932254bbce57",
+ "text": "CRANE OPR PSN 511647N 0004751W (FARNBOROUGH), MAX HGT 132FT AGL, \n382FT AMSL.",
+ "to": "2026-12-19T23:59Z",
+ "type": "N",
+ "upper": ""
+}
