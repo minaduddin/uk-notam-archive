@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.9167,
+  -1.3167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-06T16:33Z",
+ "from": "2026-12-13T15:30Z",
+ "id": "C7973/26",
+ "loc": [
+  "EGHI"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone swarm of 800 drones within 0.2 nautical miles of West End, Hampshire, up to 400 feet above ground level.",
+ "summary_of": "896120342290",
+ "text": "UAS SWARM OPR WI 0.2NM RADIUS OF 505526N 0011918W (WEST END,\nHAMPSHIRE). SWARM MADE UP OF 800 UAS. MAX HGT 400FT AGL. \nFOR INFO 07915 311799. AR-2026-11465/01.",
+ "to": "2026-12-13T20:00Z",
+ "type": "N",
+ "upper": "700FT AMSL"
+}

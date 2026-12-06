@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5167,
+  -0.0833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-06T16:33Z",
+ "from": "2026-12-07T08:00Z",
+ "id": "B1980/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "GWXX",
+ "radius": 12,
+ "removed": null,
+ "sched": "",
+ "summary": "GPS satellite navigation and radio jamming within 1 nautical mile of the City of London, possibly affecting aircraft up to 34,600 feet.",
+ "summary_of": "8b09643628ed",
+ "text": "GNSS (GPS) SIGNAL AND RADIO FREQUENCY JAMMING. JAMMERS LOCATED WI\n1NM RADIUS PSN 513048N 0000520W (CITY OF LONDON). ACTIVITY MAY\nAFFECT ACFT WI 10NM SFC TO 34600FT AMSL OR ABOVE (ALL DIRECTIONS). \nMAY ALSO AFFECT AIRBORNE ELECTRONIC SITUATIONAL AWARENESS DEVICES \nAND UAS CTL. GNSS (GPS) RECEIVERS MAY SUFFER INTERMITTENT / TOTAL \nFAILURE OR GIVE INCORRECT PSN INFO. SOME ELECTRONIC SITUATIONAL \nAWARENESS DEVICES AND UAS SYSTEMS MAY SUFFER INTERMITTENT / TOTAL \nFAILURE OR GIVE INCORRECT NOTIFICATION. FOR INFO / CEASE JAMMING \n07770 444022 / 07880 503583. AR-2026-11354/01.",
+ "to": "2026-12-07T18:00Z",
+ "type": "N",
+ "upper": ""
+}

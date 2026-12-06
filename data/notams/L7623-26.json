@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.9667,
+  -2.15
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-06T16:33Z",
+ "from": "2026-12-06T14:00Z",
+ "id": "L7623/26",
+ "loc": [
+  "EGHA"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGHA is closed due to staff shortage.",
+ "summary_of": "a7d415445f83",
+ "text": "AD CLSD DUE STAFF SHORTAGE",
+ "to": "2026-12-06T17:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.5167,
+  -2.2667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-06T16:33Z",
+ "from": "2026-12-06T15:47Z",
+ "id": "L7625/26",
+ "loc": [
+  "EGBO"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway A at EGBO is closed between A1 and A2.",
+ "summary_of": "d11cd9ec5620",
+ "text": "TWY A CLSD BTN A1 AND A2",
+ "to": "2026-12-07T17:00Z",
+ "type": "N",
+ "upper": ""
+}

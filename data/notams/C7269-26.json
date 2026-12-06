@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.7667,
+  -3.0333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-06T16:33Z",
+ "from": "2026-12-13T07:00Z",
+ "id": "C7269/26",
+ "loc": [
+  "EGNH"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGNH is closed.",
+ "summary_of": "b129f2de4c60",
+ "text": "AD CLSD",
+ "to": "2026-12-13T07:45Z",
+ "type": "N",
+ "upper": ""
+}

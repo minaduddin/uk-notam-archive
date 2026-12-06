@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.0833,
+  -0.6833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-06T16:33Z",
+ "from": "2026-12-13T09:00Z",
+ "id": "D4684/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "RDCA",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Danger area EGD305 Beckingham is active, from ground level to 1,500 feet above sea level.",
+ "summary_of": "7e492ad8b6fe",
+ "text": "DANGER AREA EGD305 BECKINGHAM ACTIVE.",
+ "to": "2026-12-13T15:00Z",
+ "type": "N",
+ "upper": "1500FT AMSL"
+}

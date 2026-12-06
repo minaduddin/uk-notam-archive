@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.55,
+  -4.05
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-06T16:33Z",
+ "from": "2026-12-06T21:45Z",
+ "id": "I8309/26",
+ "loc": [
+  "EGPE"
+ ],
+ "lower": "",
+ "q": "AZCA",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Inverness air traffic zone activated, with prior permission required for all flights and radar service available.",
+ "summary_of": "e5f00cc3fa8e",
+ "text": "INVERNESS ATZ ACTIVATED. AD/ATS/MET HR OF OPR EXTD. \nAIRPORT REMAINS STRICTLY PPR. RFFS CAT 6. RADAR SER AVBL.",
+ "to": "2026-12-06T22:30Z",
+ "type": "N",
+ "upper": ""
+}

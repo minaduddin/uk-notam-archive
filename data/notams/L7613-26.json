@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.25,
+  -2.8833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-06T16:33Z",
+ "from": "2026-12-06T09:38Z",
+ "id": "L7613/26",
+ "loc": [
+  "EGBS"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "0915-1700",
+ "summary": "Revised opening hours at EGBS are 0930 to 1130, 1200 to 1400 and 1430 to 1600; outside these, all calls go to Shobdon traffic.",
+ "summary_of": "9474ef7fa7e4",
+ "text": "REVISED AD OPR HR: 0930-1130 1200-1400 1430-1600. \nOUTSIDE OF THESE HR ALL CALLS TO SHOBDON TFC.",
+ "to": "2026-12-07T17:00Z",
+ "type": "N",
+ "upper": ""
+}
