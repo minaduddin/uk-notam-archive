@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.65,
+  -6.2167
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-06T22:54Z",
+ "from": "2026-12-07T12:30Z",
+ "id": "I8312/26",
+ "loc": [
+  "EGAA"
+ ],
+ "lower": "",
+ "q": "MRLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 17/35 closed at EGAA; taxiing only available north of Juliet.",
+ "summary_of": "10c2ca31998e",
+ "text": "RWY 17/35 CLSD. AVBL TAXI ONLY NORTH OF JULIET.",
+ "to": "2026-12-07T15:00Z",
+ "type": "N",
+ "upper": ""
+}

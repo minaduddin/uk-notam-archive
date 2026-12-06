@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.8167,
+  -0.35
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-06T22:54Z",
+ "from": "2026-12-08T08:00Z",
+ "id": "C8058/26",
+ "loc": [
+  "EGKA"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Crane up to 72 feet high near East Worthing, reaching 79 feet above sea level.",
+ "summary_of": "991770ebe852",
+ "text": "CRANE OPR PSN 504913N 0002031W (EAST WORTHING) \nMAX HGT 72FT AGL/79FT AMSL",
+ "to": "2026-12-08T17:00Z",
+ "type": "N",
+ "upper": ""
+}

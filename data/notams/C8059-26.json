@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.7667,
+  -3.0333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-06T22:54Z",
+ "from": "2026-12-12T06:30Z",
+ "id": "C8059/26",
+ "loc": [
+  "EGNH"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome at EGNH open for pre-arranged movements only.",
+ "summary_of": "23fc0a4bfbdd",
+ "text": "AD OPEN FOR PRE ARRANGED MOVEMENTS ONLY",
+ "to": "2026-12-12T07:00Z",
+ "type": "N",
+ "upper": ""
+}
