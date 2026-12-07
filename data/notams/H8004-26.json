@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.3667,
+  -1.4
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-12T08:00Z",
+ "id": "H8004/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "0800-2000",
+ "summary": "Large model aircraft flying within 0.55 nautical miles of Wolston, up to 1,900 ft, 0800-2000 daily.",
+ "summary_of": "c310697b1a76",
+ "text": "FLYING OF LARGE MODEL ACFT WI 0.55NM RADIUS OF 522203N 0012346W\n(WOLSTON).  FOR INFO 07519 665738. AR-2026-11516/01.",
+ "to": "2027-03-11T20:00Z",
+ "type": "N",
+ "upper": "1900FT AMSL"
+}

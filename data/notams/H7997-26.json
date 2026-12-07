@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4333,
+  -2.6167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-08T09:00Z",
+ "id": "H7997/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Swarm of five drones operating in an area at Ashton Gate, Bristol, up to 100 ft above ground.",
+ "summary_of": "39feabd46bd8",
+ "text": "UAS SWARM OPR WI AREA BOUNDED BY \n512625N 0023718W - 512627N 0023712W - 512623N 0023709W - \n512621N 0023715W - 512625N 0023718W (ASHTON GATE, BRISTOL). \nSWARM MADE UP OF 5 UAS. MAX HGT 100FT AGL. FOR INFO 07752 050515 / \n07400 661129. AR-2026-11514/01.",
+ "to": "2026-12-08T10:30Z",
+ "type": "N",
+ "upper": "200FT AMSL"
+}

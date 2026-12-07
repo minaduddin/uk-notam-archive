@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6833,
+  -1.7833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-07T08:39Z",
+ "id": "Q1289/26",
+ "loc": [
+  "EGVA"
+ ],
+ "lower": "",
+ "q": "FFCG",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Fire and rescue cover at EGVA reduced to critical level for large aircraft such as the Boeing 747 and A380, with water supplies low.",
+ "summary_of": "22f088698727",
+ "text": "FIRE FIGHTING AND RESCUE CAPABILITY HAS BEEN DOWNGRADED\nTO CRITICAL LEVEL OF SERVICE FOR B747-400, B777, B767,\n C-5, C17, KC46, KC135 AND A-380.  AVBL WATER IS LESS  THAN Q1 + Q2. \nRFFS RESPONSE OBJECTIVE OF INITIAL CONTROL OF THE POOL  FIRE IS \nEXPECTED TO BE ACCOMPLISHED.  FULL EXTINGUISHMENT OF THE POOL  FIRE \nOR INTERIOR FIREFIGHTING IS LIMITED BASED ON THE AMOUNT OF  WATER \nAVBL AND ACFT SIZE. EFFORTS ARE CONCENTRATED ON LIFESAVING ACTIONS. \nHOWEVER, ASSETS ARE EXPECTED TO BE LOST.",
+ "to": "2026-12-31T23:59Z",
+ "type": "R",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.2333,
+  -1.9
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-10T15:00Z",
+ "id": "M8294/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "RDXX",
+ "radius": 12,
+ "removed": null,
+ "sched": "",
+ "summary": "Activity information service from Salisbury not available for danger areas including Imber, Lavington, Larkhill, Bulford and Everleigh.",
+ "summary_of": "da46742344eb",
+ "text": "SPECIAL USE AIRSPACE ACTIVITY INFORMATION SERVICE NOT AVBL FROM\nSALISBURY INFORMATION FOR THE FOLLOWING DANGER AREAS:\nEGD123  IMBER\nEGD124  LAVINGTON\nEGD125  LARKHILL\nEGD126  BULFORD\nEGD128  EVERLEIGH\nAFFECTED ACFT SHOULD CALL LONDON INFO ON 124.750MHZ",
+ "to": "2027-01-04T08:00Z",
+ "type": "N",
+ "upper": "UNL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.7,
+  -3.65
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-07T08:30Z",
+ "id": "H7989/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "SFC",
+ "q": "XXLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "0830-1700",
+ "summary": "Civil aircraft underslung load operations within 2 nautical miles of Kinross, Scotland, up to 500 ft above ground, 0830-1700 daily.",
+ "summary_of": "ab89ba2bfa4d",
+ "text": "CIVIL AIRCRAFT NOTIFICATION PROCEDURE -\nUNDERSLUNG LOADS OPR WI 2NM RADIUS OF PSN 564218N 0033847W \n(KINROSS, SCOTLAND) LOW FLYING AREA 14 AND NIGHT SECTOR 1C. \nMAX HGT 500FT AGL.  ACFT MAY BE RESTRICTED IN ABILITY TO MANOEUVRE \nAND UNABLE TO COMPLY WITH RAC OPS \nCTC 07776462424. 26/12/036/LFC",
+ "to": "2026-12-08T17:00Z",
+ "type": "N",
+ "upper": "2700FT AMSL"
+}

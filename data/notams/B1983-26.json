@@ -1,0 +1,26 @@
+{
+ "coord": [
+  53.7,
+  1.3333
+ ],
+ "est": false,
+ "fir": "EGXX",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-14T00:00Z",
+ "id": "B1983/26",
+ "loc": [
+  "EGTT",
+  "EGPX"
+ ],
+ "lower": "",
+ "q": "SELT",
+ "radius": 95,
+ "removed": null,
+ "sched": "",
+ "summary": "Swanwick Military East will only offer air traffic service to the highest priority traffic, and service cannot be guaranteed.",
+ "summary_of": "5513935925d0",
+ "text": "SWANWICK (MIL) EAST WILL ONLY BE ABLE TO OFFER AN ATS TO\nHIGHEST PRIORITY TRAFFIC AND A SERVICE CANNOT BE GUARANTEED. \nSQUADRONS ARE REQUESTED TO ENGAGE WITH 78 SQN PLANS AT THE \nEARLIEST OPPORTUNITY.",
+ "to": "2026-12-15T23:59Z",
+ "type": "N",
+ "upper": ""
+}

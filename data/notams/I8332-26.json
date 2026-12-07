@@ -1,0 +1,25 @@
+{
+ "coord": [
+  58.2,
+  -6.35
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-07T14:22Z",
+ "id": "I8332/26",
+ "loc": [
+  "EGPO"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Crane up to 130 feet above mean sea level, or 66 feet above ground, about 0.8 nautical miles south-west of Stornoway Airport.",
+ "summary_of": "903a54dcf303",
+ "text": "CRANE OPR APRX PSN 581214N 0062032W (0.8NM SW OF STORNOWAY ARP). \nMAX HGT 130FT AMSL / 66FT AGL.",
+ "to": "2026-12-07T17:30Z",
+ "type": "N",
+ "upper": ""
+}

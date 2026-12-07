@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.3833,
+  -2.7167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-07T10:00Z",
+ "id": "C8072/26",
+ "loc": [
+  "EGGD"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Mobile crane up to 106 feet above ground level near the west terminal building at Bristol Airport.",
+ "summary_of": "5f132063ae21",
+ "text": "MOBILE CRANE OPR PSN 512309N 0024245W (WEST TERMINAL BLDG, BRISTOL\nAD) MAX HGT 106FT AGL (82FT AGL IN LVP), 699FT AMSL (675FT AMSL IN \nLVP)",
+ "to": "2026-12-11T18:00Z",
+ "type": "R",
+ "upper": ""
+}

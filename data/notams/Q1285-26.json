@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.35,
+  0.4667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-10T08:00Z",
+ "id": "Q1285/26",
+ "loc": [
+  "EGUN"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Crane up to 83 ft high, about 3,116 ft south west of Mildenhall runway 10/28 centreline.",
+ "summary_of": "4f45d2a81926",
+ "text": "CRANE OPR PSN 522125.59N 0002737.29E (3,115.9 FT SOUTH WEST FROM \nMILDENHALL RWY 10/28 CL) MAX HGT 83FT AGL/103.27FT AMSL",
+ "to": "2026-12-10T16:00Z",
+ "type": "N",
+ "upper": ""
+}

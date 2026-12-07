@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6167,
+  -3.9167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-14T00:00Z",
+ "id": "N1030/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Lit crane up to 230 ft high at Waterfront, Swansea.",
+ "summary_of": "b8ad0eb2a602",
+ "text": "LIT CRANE AT PSN 513712N 0035511W (WATERFRONT, SWANSEA)\nIN LOW FLYING AREA 7 AND NIGHT ROTARY REGION 7S.\nHGT 230FT AGL 270FT AMSL. 26/12/037/LFC",
+ "to": "2027-03-14T23:59Z",
+ "type": "N",
+ "upper": ""
+}

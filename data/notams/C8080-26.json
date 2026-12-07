@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.7667,
+  -3.0333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-12T20:00Z",
+ "id": "C8080/26",
+ "loc": [
+  "EGNH"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGNH open for out-of-hours movements only.",
+ "summary_of": "3441d6e634f1",
+ "text": "AD OPEN FOR OUT OF HOURS MOVEMENT ONLY.",
+ "to": "2026-12-12T20:45Z",
+ "type": "N",
+ "upper": ""
+}

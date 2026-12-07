@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.65,
+  -6.2167
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-09T10:00Z",
+ "id": "I8334/26",
+ "loc": [
+  "EGAA"
+ ],
+ "lower": "",
+ "q": "MRXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Amendment to ground movement arrival routing at EGAA, with runway 25 not available.",
+ "summary_of": "2f6bdc4d70fa",
+ "text": "AMMENDMENT TO GROUND MOVEMENT - IFR PROCEDURAL STD ARR ROUTING \nRWY 25 NOT AVBL",
+ "to": "2026-12-09T16:00Z",
+ "type": "N",
+ "upper": ""
+}

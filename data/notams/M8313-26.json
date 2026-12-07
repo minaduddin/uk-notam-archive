@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.6167,
+  -4.4167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-07T12:46Z",
+ "id": "M8313/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "FL195",
+ "q": "RMCA",
+ "radius": 50,
+ "removed": null,
+ "sched": "",
+ "summary": "North Wales military training areas North Low and South Low activated between flight levels 195 and 660.",
+ "summary_of": "dbbf3e7ff0bf",
+ "text": "THE FOLLOWING NORTH WALES MILITARY TRAINING AREAS ACTIVATED:\nNORTH LOW 1243-1930 FL195-FL260\nSOUTH LOW 1243-1930 FL195-FL260",
+ "to": "2026-12-07T19:30Z",
+ "type": "R",
+ "upper": "FL660"
+}

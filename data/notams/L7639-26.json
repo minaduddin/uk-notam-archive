@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.8667,
+  -0.8833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-09T09:00Z",
+ "id": "L7639/26",
+ "loc": [
+  "EGHR"
+ ],
+ "lower": "SFC",
+ "q": "WCLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "0900-1600",
+ "summary": "Captive unmanned helium balloon or kite within 1 nautical mile of Funtington, up to 1,000 feet above ground, daily from 0900 to 1600.",
+ "summary_of": "dea402d69468",
+ "text": "CAPTIVE UNMANNED HELIUM BALLOON/KITE WI 1NM RADIUS OF \n505208N 0005243W (FUNTINGTON). MAX HGT 1000FT AGL. FOR INFO 07796 \n303065 / 07879 592979. AR-2026-259/03.",
+ "to": "2026-12-11T16:00Z",
+ "type": "N",
+ "upper": "1500FT AMSL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.65,
+  -6.2167
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-09T10:00Z",
+ "id": "I8328/26",
+ "loc": [
+  "EGAA"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway Lima closed between stands 18 and 25 at EGAA.",
+ "summary_of": "808b8f5351e0",
+ "text": "TWY LIMA CLSD FROM ABEAM STAND 18 TO ABEAM STAND 25",
+ "to": "2026-12-09T16:00Z",
+ "type": "N",
+ "upper": ""
+}

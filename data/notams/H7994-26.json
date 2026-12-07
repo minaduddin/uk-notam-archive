@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  -1.4167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-07T15:00Z",
+ "id": "H7994/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WOLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "1500-0100",
+ "summary": "Lasers and searchlights within 1 nautical mile of Brinklow, Warwickshire, 1500-0100 daily.",
+ "summary_of": "794f316cd869",
+ "text": "LASERS, SEARCHLIGHTS WI 1NM RADIUS OF 522452N 0012434W (BRINKLOW,\nWARWICKSHIRE).  FOR INFO 07593 448935. AR-2026-9228/03.",
+ "to": "2027-01-06T01:00Z",
+ "type": "N",
+ "upper": "UNL"
+}

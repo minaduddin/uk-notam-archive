@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.0667,
+  -1.0167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-07T15:00Z",
+ "id": "H7995/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WOLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "1500-2359",
+ "summary": "Laser display within 2.5 nautical miles of Silverstone, 1500-2359 daily.",
+ "summary_of": "12b92fd6535e",
+ "text": "LASER DISPLAY WI 2.5NM RADIUS OF 520421N 0010048W (SILVERSTONE).\nFOR INFO 07907 639031 / 07300 084227 / 01327 320310.\nAR-2026-10788/08.",
+ "to": "2026-12-31T23:59Z",
+ "type": "N",
+ "upper": "UNL"
+}

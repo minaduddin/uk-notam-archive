@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.8833,
+  -3.05
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-09T08:00Z",
+ "id": "H8005/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WCLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Kite flying within 1 nautical mile of the Cleveleys kite flying site, up to 3,000 ft above ground.",
+ "summary_of": "7e5c0c3b2c3e",
+ "text": "KITE FLYING WI 1NM RADIUS OF 535300N 0030250W (CLEVELEYS KITE\nFLYING SITE). MAX HGT 3000FT AGL. FOR INFO 07577 769666.\nAR-2026-11540/01.",
+ "to": "2026-12-09T23:00Z",
+ "type": "N",
+ "upper": "3100FT AMSL"
+}

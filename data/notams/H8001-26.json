@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.4333,
+  -1.6833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-09T08:30Z",
+ "id": "H8001/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "XXLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "0830-1600",
+ "summary": "Civil aircraft underslung load operations within 2 nautical miles of Sheffield, South Yorkshire, up to 500 ft above ground, 0830-1600 daily.",
+ "summary_of": "2269cad8ece5",
+ "text": "CIVIL AIRCRAFT NOTIFICATION PROCEDURE - UNDERSLUNG LOADS OPR WI \n2NM RADIUS OF PSN 532557N 0014102W (SHEFFIELD, SOUTH YORKSHIRE) \nLOW FLYING AREA 8. MAX HGT 500FT AGL. ACFT MAY BE RESTRICTED IN \nABILITY TO MANOEUVRE AND UNABLE TO COMPLY WITH RAC OPS \nCTC 07775 533504. 26/12/042/LFC",
+ "to": "2026-12-12T16:00Z",
+ "type": "N",
+ "upper": "2500FT AMSL"
+}

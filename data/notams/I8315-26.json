@@ -1,0 +1,25 @@
+{
+ "coord": [
+  58.2167,
+  -6.3333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-07T07:00Z",
+ "id": "I8315/26",
+ "loc": [
+  "EGPO"
+ ],
+ "lower": "",
+ "q": "AZCD",
+ "radius": 3,
+ "removed": null,
+ "sched": "0700-0715 0915-0945 1145-1215 1430-1500 1700-1800",
+ "summary": "Stornoway air traffic zone deactivated and aerodrome closed during set periods, including 0700-0715 and 1700-1800.",
+ "summary_of": "351f5e26e9bd",
+ "text": "STORNOWAY ATZ DEACTIVATED. AD/ATS CLOSED. LATEST DEP TIME 15 \nMINUTES PRIOR TO CLOSE TIME. AFIS SER AVBL FOR AIR AMBULANCE AND SAR \nFLIGHTS.",
+ "to": "2026-12-07T18:00Z",
+ "type": "N",
+ "upper": ""
+}

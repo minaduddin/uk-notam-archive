@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.6,
+  -1.4667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-09T08:05Z",
+ "id": "H8002/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Large model aircraft flying within 0.25 nautical miles of Sibson, up to 1,600 ft, between sunrise and sunset daily.",
+ "summary_of": "91f3fc673ed4",
+ "text": "FLYING OF LARGE MODEL ACFT WI 0.25NM RADIUS OF 523621N 0012750W\n(SIBSON).  FOR INFO 07916 536553. AR-2026-11527/01.",
+ "to": "2027-03-06T17:54Z",
+ "type": "N",
+ "upper": "1600FT AMSL"
+}

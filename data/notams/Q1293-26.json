@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-07T09:10Z",
+ "id": "Q1293/26",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "MRXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 05/23 at EGUL is wet, with concrete and asphalt surfaces and no standing water.",
+ "summary_of": "6538ab8e6092",
+ "text": "RWY 05/23 SURFACE CONDITION IS CONCRETE WET ASPHALT WET,\nNO STANDING WATER.",
+ "to": "2026-12-07T22:00Z",
+ "type": "N",
+ "upper": ""
+}

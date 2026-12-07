@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.55,
+  -4.05
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-08T09:00Z",
+ "id": "I8327/26",
+ "loc": [
+  "EGPE"
+ ],
+ "lower": "",
+ "q": "STXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Air traffic operational telephone network at EGPE is out of service for maintenance, with British Telecom lines available.",
+ "summary_of": "52a1391c8692",
+ "text": "AIR TRAFFIC OPERATIONAL TELEPHONE NETWORK (ATOTN) U/S DUE MAINT, \nBRITISH TELECOM LINES AVBL.",
+ "to": "2026-12-08T11:30Z",
+ "type": "N",
+ "upper": ""
+}

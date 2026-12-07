@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.8833,
+  0.2333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-14T01:45Z",
+ "id": "A4860/26",
+ "loc": [
+  "EGSS"
+ ],
+ "lower": "",
+ "q": "MRLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 04/22 closed at EGSS due to planned work.",
+ "summary_of": "2f201f81dfaf",
+ "text": "RWY 04/22 CLSD DUE PLANNED WIP",
+ "to": "2026-12-14T05:45Z",
+ "type": "N",
+ "upper": ""
+}

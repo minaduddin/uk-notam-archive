@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.7667,
+  -1.5833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-14T08:00Z",
+ "id": "Q1296/26",
+ "loc": [
+  "EGVN"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Crane up to 45 ft high at RAF Brize Norton.",
+ "summary_of": "de3dc6967007",
+ "text": "CRANE OPR PSN 514542N 0013452W (RAF BRIZE NORTON) MAX HGT 45FT\nAGL, 328FT AMSL",
+ "to": "2026-12-18T17:00Z",
+ "type": "N",
+ "upper": ""
+}

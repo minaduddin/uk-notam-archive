@@ -1,0 +1,25 @@
+{
+ "coord": [
+  49.9167,
+  -6.2833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-07T08:15Z",
+ "id": "L7628/26",
+ "loc": [
+  "EGHE"
+ ],
+ "lower": "",
+ "q": "NLAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Locator beacon on St Mary's, Scilly Isles, on 321 kilohertz, is out of service.",
+ "summary_of": "9d95350e5584",
+ "text": "LOCATOR STM/SCILLY ISLES/ST MARY'S 321KHZ U/S",
+ "to": "2026-12-08T08:15Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.2833,
+  -4.25
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-07T10:32Z",
+ "id": "N1035/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "",
+ "q": "OLAS",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Wind turbine warning lights out within 1.5 nautical miles of Bellsbank, East Ayrshire; turbine 590 ft high.",
+ "summary_of": "6168a2f46bce",
+ "text": "WIND TURBINE LGT OUT WI 1.5NM RADIUS OF 551715N 0041443W \n(BELLSBANK, EAST AYRSHIRE). HGT 590FT AGL/2600FT AMSL. FOR INFO\n+4795 274067. AR-2026-11500/02.",
+ "to": "2027-01-31T00:00Z",
+ "type": "R",
+ "upper": ""
+}

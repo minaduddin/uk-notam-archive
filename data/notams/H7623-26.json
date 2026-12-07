@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.75,
+  -0.3667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-14T14:00Z",
+ "id": "H7623/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone operations within 0.2 nautical miles near Kingston upon Hull, up to 500 feet above ground level.",
+ "summary_of": "989a430c1203",
+ "text": "UAS OPR WI 0.2NM RADIUS OF 534457N 0002157W (KINGSTON UPON HULL,\nEAST YORKSHIRE). MAX HGT 500FT AGL. FOR INFO 01992 924779.\nAR-2026-10910/01.",
+ "to": "2026-12-14T23:30Z",
+ "type": "N",
+ "upper": "600FT AMSL"
+}

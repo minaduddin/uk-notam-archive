@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6667,
+  -2.05
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-07T14:45Z",
+ "id": "L7638/26",
+ "loc": [
+  "EGBP"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "EGBP aerodrome open for scheduled movements only.",
+ "summary_of": "c93c1c97bf80",
+ "text": "AD OPEN FOR SCHEDULED MOVEMENTS ONLY",
+ "to": "2026-12-07T17:00Z",
+ "type": "N",
+ "upper": ""
+}

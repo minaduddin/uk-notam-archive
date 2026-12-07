@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.4667,
+  -5.4
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-07T07:30Z",
+ "id": "I8319/26",
+ "loc": [
+  "EGEO"
+ ],
+ "lower": "",
+ "q": "CAAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Rescue and firefighting emergency frequency 121.6 megahertz is unserviceable at EGEO.",
+ "summary_of": "80e7fd1b7e43",
+ "text": "RFFS EMERGENCY FREQ CH 121.6 U/S",
+ "to": "2026-12-21T16:00Z",
+ "type": "R",
+ "upper": ""
+}

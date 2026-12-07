@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.15,
+  -0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-08T08:00Z",
+ "id": "A4862/26",
+ "loc": [
+  "EGKK"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Crane up to 127 feet above ground level at Gatwick.",
+ "summary_of": "093cc9d9f14c",
+ "text": "CRANE WI PSN 510916N 0001104W - 510916N 0001103W -\n510916N 0001102W - 510917N 0001103W - 510916N 0001104W (GATWICK). \nMAXIMUM HEIGHT 330 FEET AMSL, 127 FEET AGL",
+ "to": "2026-12-08T15:00Z",
+ "type": "N",
+ "upper": ""
+}

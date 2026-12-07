@@ -14,7 +14,7 @@
  "lower": "",
  "q": "FALT",
  "radius": 5,
- "removed": null,
+ "removed": "2026-12-07T16:04Z",
  "sched": "",
  "summary": "Out of hours on-call service not available at EGET.",
  "summary_of": "6afadb3be0b5",

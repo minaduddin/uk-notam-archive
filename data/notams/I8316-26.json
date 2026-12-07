@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.6833,
+  -6.2667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-07T06:15Z",
+ "id": "I8316/26",
+ "loc": [
+  "EGPI"
+ ],
+ "lower": "",
+ "q": "FFCH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Rescue and firefighting cover category changed to A4 at EGPI, with category A5 available by prior arrangement.",
+ "summary_of": "33febb06acc8",
+ "text": "CHANGE RFFS CATEGORY AS FOLLOWS:\nRFFS CATEGORORY A4\nRFFS CATEGORY A5 BY PRIOR ARRANGEMENT. RFF CATEGORY A5 MAY BE \nACCEPTED UNDER RFF CATEGORY A4 REMISSION.\nUK AIP EGPI AD 2.6 AND DIGITIAL DATASET REFERS.",
+ "to": "PERM",
+ "type": "N",
+ "upper": ""
+}

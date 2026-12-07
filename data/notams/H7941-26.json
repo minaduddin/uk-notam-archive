@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.0667,
+  -3.5833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-14T06:00Z",
+ "id": "H7941/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 13,
+ "removed": null,
+ "sched": "0600-1800",
+ "summary": "Drones beyond visual line of sight, offshore 20 nautical miles north-west of Fleetwood, 0600 to 1800, up to 500 feet above ground level.",
+ "summary_of": "2584f613796a",
+ "text": "UAS OPR BEYOND VISUAL LINE OF SIGHT (BVLOS) UTILISING VISUAL\nOBSERVERS (EXTENDED LINE OF SIGHT) WI AREA BOUNDED BY \n535639N 0032523W - 535643N 0032920W - 540647N 0035506W - \n540810N 0035508W - 540931N 0034935W - 540736N 0033754W - \n540043N 0031821W - 535916N 0031538W - 535816N 0031710W - \n535639N 0032523W (OFFSHORE IRISH SEA 20NM NW OF FLEETWOOD). MAX HGT \n500FT AGL. FOR INFO 07852 318946 / 07954 823065. AR-2026-11440/01.",
+ "to": "2027-03-13T18:00Z",
+ "type": "N",
+ "upper": "500FT AMSL"
+}

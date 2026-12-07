@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.7,
+  -3.3333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-14T08:00Z",
+ "id": "Q1242/26",
+ "loc": [
+  "EGQS"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Operating hours at aerodrome EGQS revised to 0900-1900 on Monday to Wednesday.",
+ "summary_of": "9df789b16fe1",
+ "text": "AD REVISED OPR HR\nMON-WED 0900-1900",
+ "to": "2026-12-16T19:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.0333,
+  -1.7167
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-08T08:00Z",
+ "id": "I8325/26",
+ "loc": [
+  "EGNT"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "0800-1900",
+ "summary": "Lit crane operating at Newcastle International Airport, Woolsington, up to 105 ft above ground, 0800-1900 daily.",
+ "summary_of": "9fcf2c563559",
+ "text": "LIT CRANE OPR AT 550216N 0014232W (NEWCASTLE INTERNATIONAL \nAIRPORT, WOOLSINGTON) MAX HGT 105FT AGL, 360FT AMSL.",
+ "to": "2026-12-09T19:00Z",
+ "type": "N",
+ "upper": ""
+}

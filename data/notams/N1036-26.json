@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.4333,
+  -6.3
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-07T16:04Z",
+ "from": "2026-12-14T00:00Z",
+ "id": "N1036/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Lit crane up to 135 ft high at Banbridge and Craigavon.",
+ "summary_of": "5d7168840d1c",
+ "text": "LIT CRANE AT PSN 542607N 0061734W (BANBRIDGE AND CRAIGAVON)\nIN LOW FLYING AREA 19 AND NIGHT ROTARY REGION 19.\nHGT 135FT AGL 335FT AMSL. 26/12/043/LFC",
+ "to": "2026-12-14T23:59Z",
+ "type": "N",
+ "upper": ""
+}
