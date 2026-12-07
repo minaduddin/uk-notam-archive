@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4833,
+  -0.4667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-07T04:09Z",
+ "from": "2026-12-07T06:00Z",
+ "id": "A4850/26",
+ "loc": [
+  "EGLL"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Operators departing from Terminal 5 at EGLL are asked to reduce forecast baggage volumes by 5 percent due to handling system capacity.",
+ "summary_of": "962646ba07a0",
+ "text": "ALL OPR DEP FM TERMINAL 5 ARE REQUIRED TO REDUCE FCST DEPARTING \nBAGGAGE VOLUMES BY 5 PERCENT DUE HANDLING SYSTEM CAPACITY",
+ "to": "2026-12-07T23:00Z",
+ "type": "N",
+ "upper": ""
+}

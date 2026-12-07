@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.15,
+  -0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-07T04:09Z",
+ "from": "2026-12-07T23:00Z",
+ "id": "A4855/26",
+ "loc": [
+  "EGKK"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "2300-0500",
+ "summary": "Taxiway Romeo closed between taxiways Juliet and Lima, and taxiway Quebec closed between Lima and Kilo at EGKK, 2300 to 0500.",
+ "summary_of": "71ad8bc7d75a",
+ "text": "TWY ROMEO CLSD BTN TWY JULIET AND TWY LIMA AND TWY QUEBEC CLSD BTN\nTWY LIMA AND TWY KILO",
+ "to": "2026-12-12T05:00Z",
+ "type": "N",
+ "upper": ""
+}

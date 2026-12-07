@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.15,
+  -0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-07T04:09Z",
+ "from": "2026-12-07T23:00Z",
+ "id": "A4856/26",
+ "loc": [
+  "EGKK"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "2300-0500",
+ "summary": "Taxiway Quebec Alpha closed between taxiway Quebec Charlie and stand 557 at EGKK, 2300 to 0500.",
+ "summary_of": "d2549ce08a52",
+ "text": "TWY QUEBEC ALPHA CLSD BTN TWY QUEBEC CHARLIE AND STAND 557",
+ "to": "2026-12-12T05:00Z",
+ "type": "N",
+ "upper": ""
+}
