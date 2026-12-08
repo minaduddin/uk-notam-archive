@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.3167,
+  -0.85
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-08T04:57Z",
+ "from": "2026-12-12T07:00Z",
+ "id": "L7642/26",
+ "loc": [
+  "EGLK"
+ ],
+ "lower": "",
+ "q": "FFCG",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aircraft rescue and firefighting cover reduced to category one only at EGLK.",
+ "summary_of": "dd3334f9a031",
+ "text": "RFFS DOWNGRADED TO CAT 1 ONLY",
+ "to": "2026-12-12T09:30Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.1667,
+  -0.7333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-08T04:57Z",
+ "from": "2026-12-14T19:00Z",
+ "id": "H7376/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WMLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "1900-0200",
+ "summary": "Parachute-descending illuminant flares within 1 nautical mile of Rushmoor, surface to 1,900 feet above mean sea level.",
+ "summary_of": "1845a7c65835",
+ "text": "ILLUMINANTS WI 1NM RADIUS OF 510944N 0004355W (RUSHMOOR).\nILLUMINANTS WILL DESCEND BY PARACHUTE. FOR INFO 07738 631048 /\n07810 231159. AR-2026-10510/01.",
+ "to": "2026-12-17T02:00Z",
+ "type": "N",
+ "upper": "1900FT AMSL"
+}

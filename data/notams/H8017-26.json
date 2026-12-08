@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.1833,
+  -3.1
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-08T04:57Z",
+ "from": "2026-12-08T09:00Z",
+ "id": "H8017/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "SFC",
+ "q": "XXLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "0900-1700",
+ "summary": "Underslung load operations within 2 nautical miles of Edinglassie, Aboyne, up to 500 feet above ground level, 0900 to 1700.",
+ "summary_of": "27621b423aa5",
+ "text": "CIVIL AIRCRAFT NOTIFICATION PROCEDURE - UNDERSLUNG LOADS OPR WI \n2NM RADIUS OF PSN 571114N 0030620W, (EDINGLASSIE, ABOYNE) LOW FLYING \nAREA 14 AND NIGHT SECTOR 1D.  MAX HGT 500FT AGL. ACFT MAY BE \nRESTRICTED IN ABILITY TO MANOEUVRE AND UNABLE TO COMPLY WITH RAC OPS \nCTC 07776 462424. 26/12/045/LFC",
+ "to": "2026-12-09T17:00Z",
+ "type": "N",
+ "upper": "2500FT AMSL"
+}

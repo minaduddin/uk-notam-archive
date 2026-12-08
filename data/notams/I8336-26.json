@@ -1,0 +1,25 @@
+{
+ "coord": [
+  60.2,
+  -1.25
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-08T04:57Z",
+ "from": "2026-12-07T17:00Z",
+ "id": "I8336/26",
+ "loc": [
+  "EGET"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "On-call service outside normal hours not available at EGET.",
+ "summary_of": "3f56b7a5a857",
+ "text": "OUT OF HR ON CALL SER NOT AVBL",
+ "to": "2026-12-08T09:00Z",
+ "type": "N",
+ "upper": ""
+}

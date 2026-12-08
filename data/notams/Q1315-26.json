@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.3667,
+  -2.8667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-08T04:57Z",
+ "from": "2026-12-07T19:55Z",
+ "id": "Q1315/26",
+ "loc": [
+  "EGQL"
+ ],
+ "lower": "",
+ "q": "MRLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 08 at EGQL unavailable for night arrivals and departures due to substandard landing area lighting.",
+ "summary_of": "635a7854eb3c",
+ "text": "RWY08 NOT AVBL FOR NIGHT TIME ARR AND DEPS DUE ALL LANDING AREA \nLGT BELOW STD REQUIRED FOR REGULATORY COMPLIANCE FOR NIGHT TIME \nUSAGE.",
+ "to": "2027-02-07T19:00Z",
+ "type": "N",
+ "upper": ""
+}

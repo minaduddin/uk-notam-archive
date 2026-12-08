@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.95,
+  -3.3667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-08T04:57Z",
+ "from": "2026-12-07T21:20Z",
+ "id": "I8339/26",
+ "loc": [
+  "EGPH"
+ ],
+ "lower": "",
+ "q": "MXXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Holding point F1 closed at EGPH.",
+ "summary_of": "f7c99240ff95",
+ "text": "HOLDING POINT F1 CLSD",
+ "to": "2026-12-08T05:30Z",
+ "type": "N",
+ "upper": ""
+}

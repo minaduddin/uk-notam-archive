@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.35,
+  -0.7333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-08T04:57Z",
+ "from": "2026-12-14T20:00Z",
+ "id": "H7467/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WMLW",
+ "radius": 1,
+ "removed": null,
+ "sched": "14-16 2000-2330, 17 1800-2330, 18 0430-0900",
+ "summary": "Parachute-descending illuminant flares within 0.54 nautical miles of Sandhurst, surface to 1,305 feet, on set dates and times.",
+ "summary_of": "6bf25b638d43",
+ "text": "ILLUMINANTS WI 0.54NM RADIUS OF 512121N 0004420W (SANDHURST).\nILLUMINANTS WILL DESCEND BY PARACHUTE. FOR INFO 07484 516900 /\n07350 432476. AR-2026-10614/01.",
+ "to": "2026-12-18T09:00Z",
+ "type": "N",
+ "upper": "1305FT AMSL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.95,
+  -3.15
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-08T04:57Z",
+ "from": "2026-12-08T08:30Z",
+ "id": "H8016/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "SFC",
+ "q": "XXLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Underslung load operations within 2 nautical miles of Lochend, Aberdeenshire, up to 500 feet above ground level.",
+ "summary_of": "0e45d5a7238e",
+ "text": "CIVIL AIRCRAFT NOTIFICATION PROCEDURE - UNDERSLUNG LOADS OPR WI \n2NM RADIUS OF PSN 565713N 0030925W (LOCHEND, ABERDEENSHIRE) LOW \nFLYING AREA 14 AND NIGHT SECTOR 1C. MAX HGT 500FT AGL. ACFT MAY BE \nRESTRICTED IN ABILITY TO MANOEUVRE AND UNABLE TO COMPLY WITH RAC OPS \nCTC 07776 462424. 26/12/044/LFC",
+ "to": "2026-12-08T17:00Z",
+ "type": "N",
+ "upper": "4100FT AMSL"
+}
