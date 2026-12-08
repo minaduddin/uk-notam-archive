@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.3833,
+  -4.75
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-08T16:32Z",
+ "from": "2026-12-09T09:00Z",
+ "id": "M8338/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "RDCA",
+ "radius": 22,
+ "removed": null,
+ "sched": "",
+ "summary": "Aberporth danger area EGD201H activated, from ground level to 12,500 feet.",
+ "summary_of": "477ed74b8ad2",
+ "text": "DANGER AREA EGD201H ABERPORTH ACTIVATED",
+ "to": "2026-12-09T16:30Z",
+ "type": "N",
+ "upper": "FL125"
+}

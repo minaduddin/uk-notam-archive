@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.9,
+  0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-08T16:32Z",
+ "from": "2026-12-15T12:30Z",
+ "id": "J4397/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "FL150",
+ "q": "RDCS",
+ "radius": 21,
+ "removed": null,
+ "sched": "",
+ "summary": "Temporary danger area EGD388 installed near Holbeach, between 15,000 and 19,500 feet, within 21 nautical miles.",
+ "summary_of": "d8635ba60d96",
+ "text": "TEMPO DANGER AREA (TDA) EGD388 INSTALLED WI AREA BOUNDED BY\n530528N 0001622W - 530122N 0000526E - 525843N 0001225E - \n524223N 0003855E THEN ANTI CLOCKWISE ARC 5NM CENTRED ON \n523854N 0003302E TO 523600N 0002621E - 525205N 0000131W - \n525556N 0002123W - 530528N 0001622W (HOLBEACH). BEYOND VISUAL LINE \nOF SIGHT (BVLOS) UAS OPS CONTAINED WHOLLY WITHIN THE TDA. A SPECIAL \nUSE AIRSPACE CROSSING SERVICE (SUACS) WILL BE AVBL FM SWANWICK MIL \nON FREQ 259.6 OR 133.325. FOR INFO 01489 612408. AR-2026-10638/20.",
+ "to": "2027-12-15T16:45Z",
+ "type": "N",
+ "upper": "FL195"
+}

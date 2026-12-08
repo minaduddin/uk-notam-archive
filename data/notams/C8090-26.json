@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  -1.8667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-08T16:32Z",
+ "from": "2026-12-08T07:33Z",
+ "id": "C8090/26",
+ "loc": [
+  "EGBB"
+ ],
+ "lower": "",
+ "q": "PILT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Enforced speed limits at EGBB during aircraft sequencing, including 250 knots or less at the speed limit point and 165 knots on final approach.",
+ "summary_of": "4f29993cedf8",
+ "text": "PILOTS SHOULD EXPECT THE FOLLOWING ENFORCED SPEED RESTRICTIONS\nWHEN ACFT ARE BEING SEQUENCED. SPEED LIMIT POINT 250KT OR LESS\nINTERMEDIATE APCH AREA/DOWNWIND 210KT OR LESS BASE/15NM FM\nTOUCHDOWN 180KT OR LESS FINAL APPROACH BTN 8 DME AND 5 DME 165KT",
+ "to": "2027-02-17T23:59Z",
+ "type": "N",
+ "upper": ""
+}

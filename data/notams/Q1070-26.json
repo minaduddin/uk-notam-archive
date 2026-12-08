@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.0333,
+  -0.5
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-08T16:32Z",
+ "from": "2026-12-15T10:00Z",
+ "id": "Q1070/26",
+ "loc": [
+  "EGYD"
+ ],
+ "lower": "",
+ "q": "NNAS",
+ "radius": 25,
+ "removed": null,
+ "sched": "",
+ "summary": "Cranwell navigation beacon, frequency 117.4 megahertz, is out of service for maintenance, location code EGYD.",
+ "summary_of": "26c688c8499e",
+ "text": "TACAN CWZ/CRANWELL FREQ 117.4 CH121X U/S DUE MAINT.",
+ "to": "2026-12-15T14:00Z",
+ "type": "N",
+ "upper": ""
+}

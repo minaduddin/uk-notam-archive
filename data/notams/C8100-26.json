@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.3833,
+  -2.7167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-08T16:32Z",
+ "from": "2026-12-09T08:00Z",
+ "id": "C8100/26",
+ "loc": [
+  "EGGD"
+ ],
+ "lower": "",
+ "q": "ICAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Instrument landing system for runway 09/27 at EGGD out of service for maintenance.",
+ "summary_of": "53c44557e863",
+ "text": "ILS 09/27 U/S DUE MAINT. ARRIVING ACFT ARE TO EXPECT AN RNP \nAPPROACH.",
+ "to": "2026-12-09T16:00Z",
+ "type": "N",
+ "upper": ""
+}

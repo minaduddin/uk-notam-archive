@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.8833,
+  -0.3833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-08T16:32Z",
+ "from": "2026-12-09T08:00Z",
+ "id": "A4874/26",
+ "loc": [
+  "EGGW"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Lit crane up to 114 feet above ground near Luton aerodrome.",
+ "summary_of": "908f28dc4642",
+ "text": "LIT CRANE OPR PSN 515251N 0002231W (LUTON AD)(324 DEG MAG, 864M FM\nLUTON AD ARP) MAX HGT 114FT AGL, 633FT AMSL",
+ "to": "2026-12-09T16:00Z",
+ "type": "N",
+ "upper": ""
+}

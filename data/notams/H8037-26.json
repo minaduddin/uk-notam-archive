@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.5667,
+  -0.1667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-08T16:32Z",
+ "from": "2026-12-09T10:00Z",
+ "id": "H8037/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WDLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Explosives demolition within 1 nautical mile of Whittlesey, Cambridgeshire, up to 2,000 feet above ground.",
+ "summary_of": "11e54a933848",
+ "text": "DEMOLITION OF EXPLOSIVES WILL TAKE PLACE WI 1NM RADIUS\nOF PSN 523331N 0000942W (WHITTLESEY, CAMBRIDGESHIRE) \nLOW FLYING AREA 6. MAX HGT 2000FT AGL. ON SITE CTC 07557 373702. \n26/12/056/LFC",
+ "to": "2026-12-09T12:00Z",
+ "type": "N",
+ "upper": "2050FT AMSL"
+}

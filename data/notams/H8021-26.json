@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.9833,
+  -3.0833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-08T16:32Z",
+ "from": "2026-12-10T12:35Z",
+ "id": "H8021/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "ROLT",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Military aircraft to avoid an equestrian event within 2 nautical miles of Taunton, Somerset.",
+ "summary_of": "77eb4cf5ab4c",
+ "text": "MIL ACFT SHALL AVOID AN EQUESTRIAN EVENT WI 2NM RADIUS\nOF PSN 505918N 0030455W (TAUNTON, SOMERSET) LOW FLYING AREA 2.\nBTN SFC AND 2000FT AGL. EVENT CTC 01823337172. 26/12/049 LFC",
+ "to": "2026-12-10T15:05Z",
+ "type": "N",
+ "upper": "2700FT AMSL"
+}

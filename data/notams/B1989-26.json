@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.9333,
+  -2.0833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-08T16:32Z",
+ "from": "2026-12-11T10:12Z",
+ "id": "B1989/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "AECS",
+ "radius": 10,
+ "removed": null,
+ "sched": "",
+ "summary": "Temporary controlled airspace area 3, between 7,500 and 19,500 feet, controlled by London Area Control and Brize Norton.",
+ "summary_of": "7bbd382d5314",
+ "text": "TEMPO CTA (CTA 3) CLASS D INSTALLED WI AREA BOUNDED BY: \n520412N 0020545W - 515242N 0015604W - 514707N 0020509W - \n515703N 0021633W - 520412N 0020545W. FL075/FL195. CONTROLLING \nAUTHORITIES: LONDON AREA CONTROL/BRIZE NORTON ATC. AR-2026-11549/03.",
+ "to": "2026-12-11T11:02Z",
+ "type": "N",
+ "upper": ""
+}

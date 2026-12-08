@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.8333,
+  -0.3
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-08T16:32Z",
+ "from": "2026-12-09T08:00Z",
+ "id": "C8099/26",
+ "loc": [
+  "EGKA"
+ ],
+ "lower": "",
+ "q": "PIAU",
+ "radius": 5,
+ "removed": null,
+ "sched": "0800-2000",
+ "summary": "Instrument approach not available at EGKA, between 8am and 8pm daily.",
+ "summary_of": "662b1bfd31c9",
+ "text": "INSTRUMENT APPROACH NOT AVBL",
+ "to": "2026-12-11T20:00Z",
+ "type": "N",
+ "upper": ""
+}

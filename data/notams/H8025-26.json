@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.9167,
+  -0.9833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-08T16:32Z",
+ "from": "2026-12-09T09:00Z",
+ "id": "H8025/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 2,
+ "removed": null,
+ "sched": "0900-1600",
+ "summary": "Large model aircraft flying within half a nautical mile of Elvington, up to 1,600 feet, 9am to 4pm.",
+ "summary_of": "985dcf9f1bf5",
+ "text": "FLYING OF LARGE MODEL ACFT WI 0.5NM RADIUS OF 535529N 0005830W\n(ELVINGTON).  FOR INFO 07508 525011. AR-2026-11578/01.",
+ "to": "2026-12-11T16:00Z",
+ "type": "N",
+ "upper": "1600FT AMSL"
+}

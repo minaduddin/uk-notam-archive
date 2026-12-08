@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.95,
+  -3.3833
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-08T16:32Z",
+ "from": "2026-12-12T18:45Z",
+ "id": "I8352/26",
+ "loc": [
+  "EGPH"
+ ],
+ "lower": "SFC",
+ "q": "WZLW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Fireworks within half a nautical mile of Edinburgh aerodrome, up to 1,000 feet.",
+ "summary_of": "3a363b0063b1",
+ "text": "FIREWORKS WI 0.5NM RADIUS OF 555720N 0032234W (VCY EDINBURGH AD).\nFOR INFO 07971 525968.",
+ "to": "2026-12-12T19:45Z",
+ "type": "N",
+ "upper": "1000FT AMSL"
+}

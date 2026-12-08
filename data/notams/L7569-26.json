@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.1833,
+  -2.9833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-08T16:32Z",
+ "from": "2026-12-15T08:00Z",
+ "id": "L7569/26",
+ "loc": [
+  "EGNR"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway N closed between N1 and N3 at EGNR, and the police helicopter approach aiming point is unavailable.",
+ "summary_of": "14f63c46be6f",
+ "text": "TWY N CLSD BETWEEN N1 AND N3, POLICE HELICOPTER APPROACH AIMING \nPOINT NOT AVBL",
+ "to": "2026-12-15T16:00Z",
+ "type": "N",
+ "upper": ""
+}

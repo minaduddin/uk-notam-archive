@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.55,
+  -2.45
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-08T16:32Z",
+ "from": "2026-12-08T10:00Z",
+ "id": "H8022/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WGLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Multiple paragliders within 2 nautical miles of Fortuneswell, Dorset, up to 2,000 feet above ground.",
+ "summary_of": "d0f6c77bd7db",
+ "text": "CIVIL AIRCRAFT NOTIFICATION PROCEDURE - MULTIPLE PARAGLIDERS\nOPR WI 2NM RADIUS OF PSN 503315N 0022646W (FORTUNESWELL, DORSET). \nLOW FLYING AREA 2 AND NIGHT ROTARY REGION 2. 2000FT AGL. \nCTC 07958439483. 26/12/050/LFC",
+ "to": "2026-12-08T17:00Z",
+ "type": "N",
+ "upper": "2500FT AMSL"
+}

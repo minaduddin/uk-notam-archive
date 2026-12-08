@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.0667,
+  -0.6167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-08T16:32Z",
+ "from": "2026-12-14T08:00Z",
+ "id": "L7651/26",
+ "loc": [
+  "EGTC"
+ ],
+ "lower": "",
+ "q": "POCH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Instrument approach procedures for runways 03 and 21 at Cranfield have been amended.",
+ "summary_of": "3160a780b2f5",
+ "text": "RNP RWY 03 OCA/H 720/362,\nRNP RWY 21 OCA/H 720/362,\nNDB(L) DME RWY 21 OCA/H 720/362",
+ "to": "2026-12-24T18:30Z",
+ "type": "N",
+ "upper": ""
+}

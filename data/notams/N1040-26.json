@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.2833,
+  -4.2333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-08T16:32Z",
+ "from": "2026-12-08T15:37Z",
+ "id": "N1040/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Crane up to 483 ft above ground at Windy Standard wind farm, Carsphairn Forest, location code EGPX.",
+ "summary_of": "2ad6109390cb",
+ "text": "CRANE OPR PSN 551717N 0041356W (WINDY STANDARD WIND FARM, \nCARSPHAIRN FOREST) UP TO 483FT AGL/1819FT AMSL. AR-2026-11489/04.",
+ "to": "2027-01-15T23:59Z",
+ "type": "N",
+ "upper": ""
+}

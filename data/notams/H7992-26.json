@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.9833,
+  -0.3
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-08T16:32Z",
+ "from": "2026-12-15T09:00Z",
+ "id": "H7992/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "3000FT AMSL",
+ "q": "WYLW",
+ "radius": 6,
+ "removed": null,
+ "sched": "0900-1700",
+ "summary": "Aerial survey within 5 nautical miles of Heckington, up to 19,000 feet, between 9am and 5pm.",
+ "summary_of": "f30f7910129c",
+ "text": "AERIAL SURVEY WI 5NM RADIUS OF 525847N 0001746W (HECKINGTON).\nFOR INFO 01302 230501. AR-2026-11205/01.",
+ "to": "2026-12-17T17:00Z",
+ "type": "N",
+ "upper": "FL190"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.2667,
+  -2.15
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-08T16:32Z",
+ "from": "2026-12-09T08:01Z",
+ "id": "H8035/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WGLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Multiple paragliders within 2 nautical miles of Westbury, Wiltshire, up to 2,000 feet above ground, between sunrise and sunset.",
+ "summary_of": "1f6993a9b20f",
+ "text": "CIVIL AIRCRAFT NOTIFICATION PROCEDURE - MULTIPLE PARAGLIDERS OPR \nWI 2NM RADIUS OF PSN 511545N 0020851W (WESTBURY, WILTSHIRE). \n2000FT AGL. LOW FLYING AREA 1A. CTC 07553 209626. 26/12/055/LFC",
+ "to": "2026-12-09T16:01Z",
+ "type": "N",
+ "upper": "2900FT AMSL"
+}

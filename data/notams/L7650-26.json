@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.0667,
+  -0.6167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-08T16:32Z",
+ "from": "2026-12-08T13:47Z",
+ "id": "L7650/26",
+ "loc": [
+  "EGTC"
+ ],
+ "lower": "",
+ "q": "FAXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Prior permission now needed at Cranfield for aircraft of 2,700 kg and above, including circuit and instrument training, via airport handling.",
+ "summary_of": "26c8b6f8e8f5",
+ "text": "AMENDMENT TO PPR REQUIREMENTS FOR AIRCRAFT 2,700KG MTOW AND ABOVE \n- ALL REQUESTS INCLUDING THOSE FOR CIRCUITS AND INSTRUMENT TRAINING\nARE REQUIRED TO REQUEST PPR VIA AIRPORTHANDLING AT CRANFIELD.AC.UK.\nUK AIP EGTC AD 2.20-1 REFERS.",
+ "to": "PERM",
+ "type": "N",
+ "upper": ""
+}

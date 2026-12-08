@@ -1,0 +1,25 @@
+{
+ "coord": [
+  58.95,
+  -2.9
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-08T16:32Z",
+ "from": "2026-12-10T09:45Z",
+ "id": "I8351/26",
+ "loc": [
+  "EGPA"
+ ],
+ "lower": "",
+ "q": "STXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Air traffic control landline out of service at EGPA, with an alternative contact number given.",
+ "summary_of": "246d4b30e53b",
+ "text": "ATC LANDLINE U/S. FOR ATC USE ALTN CTC NUMBER 01856 923130.",
+ "to": "2026-12-10T13:45Z",
+ "type": "N",
+ "upper": ""
+}

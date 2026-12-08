@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.3667,
+  -5.15
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-08T16:32Z",
+ "from": "2026-12-08T11:17Z",
+ "id": "H8034/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WGLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "1116-SS",
+ "summary": "Multiple paragliders within 2 nautical miles of Perran Sands, Cornwall, up to 2,000 feet above ground, from 11.16am until sunset.",
+ "summary_of": "fde5ddf6ad4a",
+ "text": "CIVIL AIRCRAFT NOTIFICATION PROCEDURE - MULTIPLE PARAGLIDERS\nOPR WI 2NM RADIUS OF PSN 502141N 0050853W (PERRAN SANDS,CORNWALL). \nLOW FLYING AREA 3. 2000FT AGL. CTC 07519356404. 26/12/054/LFC",
+ "to": "2026-12-08T16:18Z",
+ "type": "N",
+ "upper": "2400FT AMSL"
+}

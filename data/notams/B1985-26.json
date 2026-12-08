@@ -1,0 +1,26 @@
+{
+ "coord": [
+  53.5,
+  -4.2333
+ ],
+ "est": false,
+ "fir": "EGXX",
+ "first_seen": "2026-12-08T16:32Z",
+ "from": "2026-12-08T10:56Z",
+ "id": "B1985/26",
+ "loc": [
+  "EGTT",
+  "EGPX"
+ ],
+ "lower": "",
+ "q": "SELT",
+ "radius": 129,
+ "removed": null,
+ "sched": "",
+ "summary": "Reduced air traffic service at Swanwick military west due to staffing levels.",
+ "summary_of": "6e99503f4ea3",
+ "text": "SWANWICK (MIL) WEST WILL OPR A REDUCED ATS DUE TO STAFFING LEVELS.\nCTC MIL WEST SUPERVISOR IN ADVANCE OF YOUR SORTIE.",
+ "to": "2026-12-08T18:00Z",
+ "type": "N",
+ "upper": ""
+}

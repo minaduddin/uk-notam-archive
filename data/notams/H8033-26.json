@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4667,
+  -2.6
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-08T16:32Z",
+ "from": "2026-12-10T18:00Z",
+ "id": "H8033/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone operations within a small area near Bristol Royal Infirmary helicopter landing site, maximum height 400 feet.",
+ "summary_of": "bd21f1d5feac",
+ "text": "UAS OPR WI 0.02NM RADIUS OF 512744N 0023555W (0.2NM NNW OF\nBRISTOL ROYAL INFIRMARY HLS, BRISTOL). MAX HGT 400FT AGL. FOR\nINFO 07838 158612. AR-2026-11582/01.",
+ "to": "2026-12-10T22:00Z",
+ "type": "N",
+ "upper": "700FT AMSL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.85,
+  -0.1167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-08T16:32Z",
+ "from": "2026-12-09T11:00Z",
+ "id": "H8028/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WDLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "1100-1300",
+ "summary": "Explosives demolition within 1 nautical mile of Cowden Beach, East Riding of Yorkshire, up to 2,100 feet, 11am to 1pm.",
+ "summary_of": "db5995fe3e89",
+ "text": "DEMOLITION OF EXPLOSIVES WILL TAKE PLACE WI 1NM RADIUS\nOF PSN 535109N 0000634W (COWDEN BEACH, EAST RIDING OF YORKSHIRE) \nLOW FLYING AREA 11. MAX HGT 2000FT AGL. ON SITE CTC 07519 170849. \n26/12/053/LFC",
+ "to": "2026-12-10T13:00Z",
+ "type": "N",
+ "upper": "2100FT AMSL"
+}

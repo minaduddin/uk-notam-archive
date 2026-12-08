@@ -1,0 +1,26 @@
+{
+ "coord": [
+  55.6333,
+  -4.2
+ ],
+ "est": false,
+ "fir": "EGXX",
+ "first_seen": "2026-12-08T16:32Z",
+ "from": "2026-12-08T18:00Z",
+ "id": "B1991/26",
+ "loc": [
+  "EGPX",
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "CACF",
+ "radius": 122,
+ "removed": null,
+ "sched": "",
+ "summary": "Scottish Flight Information Service area A frequency 119.875 MHz closed and unmonitored; alternatives 127.275, 123.775 and 124.500 MHz.",
+ "summary_of": "ceb754cc1f2c",
+ "text": "SCOTTISH FIS AREA A ON FREQ 119.875MHZ IS CLSD AND NOT MONITORED. \nTHE FOLLOWING ALTN FREQ LISTED IN ENR 6-33 ARE AVBL.\nAREA E 127.275MHZ\nAREA G 123.775MHZ\nAREA H 124.500MHZ\nALERTING AND DISTRESS SERVICE ALSO AVBL ON 121.5MHZ",
+ "to": "2026-12-08T20:00Z",
+ "type": "N",
+ "upper": ""
+}

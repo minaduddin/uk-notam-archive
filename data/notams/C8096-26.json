@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.95,
+  -1.35
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-08T16:32Z",
+ "from": "2026-12-10T10:00Z",
+ "id": "C8096/26",
+ "loc": [
+  "EGHI"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway north of A6 closed at EGHI.",
+ "summary_of": "a0f51fe96ab3",
+ "text": "TAXIWAY NORTH OF A6 CLOSED",
+ "to": "2026-12-11T13:00Z",
+ "type": "N",
+ "upper": ""
+}

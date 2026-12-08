@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.5,
+  1.05
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-08T16:32Z",
+ "from": "2026-12-15T09:00Z",
+ "id": "L7546/26",
+ "loc": [
+  "EGSV"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome closed at EGSV.",
+ "summary_of": "6d0721cd2b1c",
+ "text": "AD CLSD",
+ "to": "2026-12-15T12:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4833,
+  -0.4667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-08T16:32Z",
+ "from": "2026-12-09T06:00Z",
+ "id": "A4873/26",
+ "loc": [
+  "EGLL"
+ ],
+ "lower": "",
+ "q": "FAXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "0600-2300",
+ "summary": "Flight numbers at EGLL Terminal 5 cut by 14 departures and 14 arrivals daily, 6am to 11pm, due to baggage system capacity.",
+ "summary_of": "1e78cd4077c2",
+ "text": "TERMINAL 5 SKED IS REQUIRED TO REDUCE DEP AIR TFC MOV BY 14 AND\nARR BY 14 AIR TFC MOV DUE BAGGAGE HANDLING SYSTEM CAPACITY.",
+ "to": "2026-12-09T23:00Z",
+ "type": "N",
+ "upper": ""
+}
