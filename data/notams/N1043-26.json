@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.3,
+  -4.2333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-09T14:41Z",
+ "from": "2026-12-09T10:24Z",
+ "id": "N1043/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Wind farm obstacle at Windy Standard Wind Farm, Carsphairn Forest, up to 591 ft high, within 2 nautical miles.",
+ "summary_of": "8d8f4d0a7957",
+ "text": "OBST - WIND FARM WI 2NM RADIUS OF 551757N 0041419W (WINDY \nSTANDARD WIND FARM, CARSPHAIRN FOREST) UP TO 591FT AGL/2071FT AMSL. \nON EXPIRY OF THIS NOTAM DETAILS WILL BE INCLUDED IN THE UK AIP ENR \n5.4 AR-2026-11494/01.",
+ "to": "2027-01-31T23:59Z",
+ "type": "N",
+ "upper": ""
+}

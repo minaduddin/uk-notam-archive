@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4,
+  -3.35
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-09T14:41Z",
+ "from": "2026-12-11T09:00Z",
+ "id": "A4886/26",
+ "loc": [
+  "EGFF"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Instrument training approaches not available at Cardiff.",
+ "summary_of": "cded7a170a54",
+ "text": "INSTR TRG APPROACHES NOT AVBL.",
+ "to": "2026-12-12T15:00Z",
+ "type": "N",
+ "upper": ""
+}

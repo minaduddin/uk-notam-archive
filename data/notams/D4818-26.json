@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.8,
+  -4.1333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-09T14:41Z",
+ "from": "2026-12-09T11:15Z",
+ "id": "D4818/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "RDCA",
+ "radius": 3,
+ "removed": null,
+ "sched": "09 1115-1600, 10 0800-0900 0945-1600, 11 0900-1600",
+ "summary": "Llanbedr danger area EGD217A activated up to 2,000 feet above sea level on the 9th to 11th, at set times.",
+ "summary_of": "1a83217bba10",
+ "text": "DANGER AREA EGD217A LLANBEDR ACTIVATED",
+ "to": "2026-12-11T16:00Z",
+ "type": "N",
+ "upper": "2000FT AMSL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.5833,
+  -4.1833
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-09T14:41Z",
+ "from": "2026-12-11T00:00Z",
+ "id": "N1044/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Crane operating 3 nautical miles south-east of Darvel, East Ayrshire, up to 443 ft high.",
+ "summary_of": "0774ec01b012",
+ "text": "CRANE OPR PSN 553515N 0041106W (3NM SE OF DARVEL, EAST AYRSHIRE) \nUP TO 443FT AGL/ 1449FT AMSL. FOR INFO CTC 07840 276314. ON EXPIRY \nOF THIS NOTAM DETAILS WILL BE INCLUDED IN THE UK AIP ENR 5.4.\nAR-2026-11623/01.",
+ "to": "2026-12-30T23:59Z",
+ "type": "N",
+ "upper": ""
+}

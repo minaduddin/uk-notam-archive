@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.4667,
+  -2.3833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-09T14:41Z",
+ "from": "2026-12-09T09:00Z",
+ "id": "L7664/26",
+ "loc": [
+  "EGCB"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway Bravo closed between B1 and B4 at EGCB due to surface conditions.",
+ "summary_of": "fd6755737451",
+ "text": "TWY BRAVO CLSD BETWEEN B1 AND B4 DUE SURFACE CONDITIONS",
+ "to": "2026-12-13T16:00Z",
+ "type": "N",
+ "upper": ""
+}

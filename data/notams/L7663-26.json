@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.1333,
+  -3.2167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-09T14:41Z",
+ "from": "2026-12-11T08:00Z",
+ "id": "L7663/26",
+ "loc": [
+  "EGNL"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Temporary crane operating at Barrow-in-Furness, 100 feet above ground level.",
+ "summary_of": "7b29c3e6a038",
+ "text": "TEMPO CRANE OPR PSN 540739.58N 0031312.22W (BARROW IN FURNESS)\nHEIGHT 100FT AGL/ 260FT AMSL.)",
+ "to": "2026-12-11T16:30Z",
+ "type": "N",
+ "upper": ""
+}

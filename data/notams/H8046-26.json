@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.1667,
+  1.6
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-09T14:41Z",
+ "from": "2026-12-11T08:06Z",
+ "id": "H8046/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WCLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Kite flying within 1 nautical mile of Aldeburgh Kite Flying Site, Suffolk, up to 3,000 feet above ground level.",
+ "summary_of": "40de097961fd",
+ "text": "KITE FLYING WI 1NM RADIUS OF 520953N 0013626E (ALDEBURGH KITE\nFLYING SITE, SUFFOLK). MAX HGT 3000FT AGL. FOR INFO 07710 512442\n/ 07411 390489. AR-2026-11603/01.",
+ "to": "2026-12-11T15:56Z",
+ "type": "N",
+ "upper": "3100FT AMSL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.4667,
+  -2.3667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-09T14:41Z",
+ "from": "2026-12-10T07:00Z",
+ "id": "L7667/26",
+ "loc": [
+  "EGCB"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "0700-1700",
+ "summary": "Temporary crane operating within 0.1 nautical miles of a point near Manchester, between 0700 and 1700, 115 feet above ground level.",
+ "summary_of": "d66801a6609c",
+ "text": "TEMPO CRANE OPR WI 0.1NM RADIUS OF 532823.30N 0022159.80W\n(MANCHESTER) ELEV 175FT AMSL (HGT 115FT AGL)",
+ "to": "2026-12-16T17:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.9667,
+  -2.15
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-09T14:41Z",
+ "from": "2026-12-09T09:30Z",
+ "id": "L7665/26",
+ "loc": [
+  "EGHA"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGHA closed to visiting traffic due to weather.",
+ "summary_of": "81fd32a08e45",
+ "text": "AD CLSD TO VISITING TFC DUE WX.",
+ "to": "2026-12-09T17:00Z",
+ "type": "N",
+ "upper": ""
+}

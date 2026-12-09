@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.0333,
+  -4.3833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-09T14:41Z",
+ "from": "2026-12-10T05:00Z",
+ "id": "D4812/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "RDCA",
+ "radius": 23,
+ "removed": null,
+ "sched": "",
+ "summary": "Plymouth danger area EGD008C activated, from ground level up to 22,000 feet above sea level.",
+ "summary_of": "7bfeb28de7f3",
+ "text": "DANGER AREA EGD008C PLYMOUTH ACTIVATED",
+ "to": "2026-12-10T07:00Z",
+ "type": "N",
+ "upper": "22000FT AMSL"
+}

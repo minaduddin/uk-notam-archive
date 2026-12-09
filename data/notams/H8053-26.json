@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.2,
+  1.4
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-09T14:41Z",
+ "from": "2026-12-13T07:50Z",
+ "id": "H8053/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WCLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Kite flying within 1 nautical mile of Deal, Kent, up to 3,000 feet above ground level, between sunrise and sunset.",
+ "summary_of": "3fc0d8248697",
+ "text": "KITE FLYING WI 1NM RADIUS OF 511206N 0012409E (DEAL, KENT). MAX\nHGT 3000FT AGL. FOR INFO 07448 972513. AR-2026-11615/01.",
+ "to": "2026-12-13T15:47Z",
+ "type": "N",
+ "upper": "3200FT AMSL"
+}

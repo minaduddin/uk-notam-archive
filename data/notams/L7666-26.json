@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.4667,
+  -2.3833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-09T14:41Z",
+ "from": "2026-12-09T09:00Z",
+ "id": "L7666/26",
+ "loc": [
+  "EGCB"
+ ],
+ "lower": "",
+ "q": "MRLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 02/20 closed at EGCB.",
+ "summary_of": "b1b638d8e95e",
+ "text": "RWY 02/20 CLSD.",
+ "to": "2026-12-13T16:00Z",
+ "type": "N",
+ "upper": ""
+}

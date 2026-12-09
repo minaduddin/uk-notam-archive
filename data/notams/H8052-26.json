@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.75,
+  -5.5667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-09T14:41Z",
+ "from": "2026-12-10T08:00Z",
+ "id": "H8052/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "SFC",
+ "q": "XXLW",
+ "radius": 4,
+ "removed": null,
+ "sched": "",
+ "summary": "Civil aircraft underslung load operations along a route near Londubh, Highland, up to 500 feet above ground level.",
+ "summary_of": "20c8cef03704",
+ "text": "CIVIL AIRCRAFT NOTIFICATION PROCEDURE - UNDERSLUNG LOADS OPR WI \n2NM EITHER SIDE OF TRACK AND 2NM RADIUS BTN PSN 574457N 0053635W - \n574539N 0053106W (LONDUBH, HIGHLAND) LOW FLYING AREA 14 AND NIGHT \nSECTOR 1BE. MAX HGT 500FT AGL. ACFT MAY BE RESTRICTED IN ABILITY TO \nMANOEUVRE AND UNABLE TO COMPLY WITH RAC. OPS CTC 01667 464404. \n26/12/059/LFC",
+ "to": "2026-12-10T18:00Z",
+ "type": "N",
+ "upper": "2452FT AMSL"
+}

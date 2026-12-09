@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4667,
+  -3.1333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-09T14:41Z",
+ "from": "2026-12-11T09:00Z",
+ "id": "E358/26",
+ "loc": [
+  "EGFC"
+ ],
+ "lower": "",
+ "q": "FPXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Increase in traffic expected at EGFC; traffic information on 120.655 megahertz; prior permission required for flights.",
+ "summary_of": "b774b2302f8a",
+ "text": "INCREASE IN TFC EXPECTED. HLP TFC INFO ON 120.655MHZ. CTC HLP OPS \nFOR PPR.",
+ "to": "2026-12-12T17:00Z",
+ "type": "N",
+ "upper": ""
+}

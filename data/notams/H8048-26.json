@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.1833,
+  -3.1333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-09T14:41Z",
+ "from": "2026-12-12T09:00Z",
+ "id": "H8048/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "0900-2100",
+ "summary": "Large model aircraft flying within 0.4 nautical miles of a point near Glenrothes, from ground level to 1,700 feet, between 0900 and 2100.",
+ "summary_of": "e6b92d67ab26",
+ "text": "FLYING OF LARGE MODEL ACFT WI 0.4NM RADIUS OF 561033N 0030748W\n(GLENROTHES).  FOR INFO 07801 270760. AR-2026-11517/01.",
+ "to": "2027-02-28T21:00Z",
+ "type": "N",
+ "upper": "1700FT AMSL"
+}

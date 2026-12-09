@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.95,
+  -3.3667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-09T14:41Z",
+ "from": "2026-12-11T00:01Z",
+ "id": "I8380/26",
+ "loc": [
+  "EGPH"
+ ],
+ "lower": "",
+ "q": "MPLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Stand 4A closed at Edinburgh Airport.",
+ "summary_of": "9b265af5c45e",
+ "text": "STAND 4A CLSD",
+ "to": "2027-03-10T23:59Z",
+ "type": "N",
+ "upper": ""
+}

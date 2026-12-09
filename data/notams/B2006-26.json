@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.7,
+  1.3333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-09T14:41Z",
+ "from": "2026-12-09T11:10Z",
+ "id": "B2006/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "SELT",
+ "radius": 95,
+ "removed": null,
+ "sched": "",
+ "summary": "Swanwick military east air traffic service reduced due to staffing levels.",
+ "summary_of": "a3b076a712d5",
+ "text": "SWANWICK (MIL) EAST WILL OPR A REDUCED ATS DUE TO STAFFING LEVELS.\nCTC MIL EAST SUPERVISOR IN ADVANCE OF YOUR SORTIE.",
+ "to": "2026-12-18T18:00Z",
+ "type": "N",
+ "upper": ""
+}

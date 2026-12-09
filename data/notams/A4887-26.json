@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.3833,
+  -3.1667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-09T14:41Z",
+ "from": "2026-12-11T09:00Z",
+ "id": "A4887/26",
+ "loc": [
+  "EGFF"
+ ],
+ "lower": "",
+ "q": "AEXX",
+ "radius": 22,
+ "removed": null,
+ "sched": "",
+ "summary": "Requests to cross Cardiff controlled airspace may be refused or delayed due to air traffic control staffing.",
+ "summary_of": "ba9fde1c0327",
+ "text": "REQUESTS TO CROSS THE CARDIFF CTA/CTR MAY BE REFUSED OR DELAYED \nDUE ATC STAFFING. PILOTS SHOULD PLAN TO REMAIN CLEAR OF CARDIFF\nCONTROLLED AIRSPACE AND USE THE LISTENING SSR CODE 3636",
+ "to": "2026-12-12T15:00Z",
+ "type": "N",
+ "upper": ""
+}

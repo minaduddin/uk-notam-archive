@@ -1,0 +1,26 @@
+{
+ "coord": [
+  54.8833,
+  0.6
+ ],
+ "est": false,
+ "fir": "EGXX",
+ "first_seen": "2026-12-09T14:41Z",
+ "from": "2026-12-09T12:14Z",
+ "id": "M8372/26",
+ "loc": [
+  "EGTT",
+  "EGPX"
+ ],
+ "lower": "FL050",
+ "q": "RDCA",
+ "radius": 62,
+ "removed": null,
+ "sched": "",
+ "summary": "Southern complex danger areas EGD323A, EGD323G, EGD323L and EGD323Q activated, with upper limits up to 66,000 ft, in the EGTT and EGPX areas.",
+ "summary_of": "5cd6eebe4a1e",
+ "text": "THE FOLLOWING SOUTHERN COMPLEX DANGER AREAS ARE ACTIVATED:\nEGD323A 1214-1300 FL050-FL660\nEGD323A 1500-1600 FL050-FL660\nEGD323G 1214-1300 FL150-FL660\nEGD323G 1500-1600 FL150-FL660\nEGD323L 1214-1300 FL100-FL300\nEGD323L 1500-1600 FL100-FL660\nEGD323Q 1214-1300 FL100-FL300\nEGD323Q 1500-1600 FL100-FL660",
+ "to": "2026-12-09T16:00Z",
+ "type": "R",
+ "upper": "FL660"
+}

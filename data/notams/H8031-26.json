@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.75,
+  -0.3333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-09T14:41Z",
+ "from": "2026-12-16T11:00Z",
+ "id": "H8031/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "1100-2359",
+ "summary": "Swarm of 400 drones operating near Saint Albans, up to 400 feet above ground level, between 1100 and 2359.",
+ "summary_of": "f8a918adb954",
+ "text": "UAS SWARM OPR WI AREA BOUNDED BY 514518N 0001933W - \n514517N 0001926W - 514515N 0001926W - 514512N 0001929W - \n514514N 0001935W - 514518N 0001933W (SAINT ALBANS). SWARM MADE UP \nOF 400 UAS. MAX HGT 400FT AGL. FOR INFO 07738 612566. \nAR-2026-11573/01.",
+ "to": "2026-12-17T23:59Z",
+ "type": "N",
+ "upper": "800FT AMSL"
+}

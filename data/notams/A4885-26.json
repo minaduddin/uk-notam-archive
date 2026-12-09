@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.2,
+  0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-09T14:41Z",
+ "from": "2026-12-09T08:01Z",
+ "id": "A4885/26",
+ "loc": [
+  "EGSC"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Grass taxiways Lima, Mike and November closed at EGSC.",
+ "summary_of": "8ed9d78a6c07",
+ "text": "GRASS TWY LIMA, MIKE, NOVEMBER CLOSED",
+ "to": "2026-12-31T18:00Z",
+ "type": "R",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.95,
+  -3.3667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-09T14:41Z",
+ "from": "2026-12-11T00:00Z",
+ "id": "I8381/26",
+ "loc": [
+  "EGPH"
+ ],
+ "lower": "",
+ "q": "MPXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Temporary pushback procedure at stand 4A, Edinburgh Airport, has been cancelled.",
+ "summary_of": "c3578fb6c504",
+ "text": "AIP SUP 064/2026 EDINBURGH AIRPORT (EGPH) - STAND 4A TEMPORARY\nPUSHBACK PROCEDURE - CANCELLED.",
+ "to": "2027-01-06T23:59Z",
+ "type": "N",
+ "upper": ""
+}

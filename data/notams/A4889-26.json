@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.3833,
+  -3.1667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-09T14:41Z",
+ "from": "2026-12-11T09:00Z",
+ "id": "A4889/26",
+ "loc": [
+  "EGFF"
+ ],
+ "lower": "",
+ "q": "SPLT",
+ "radius": 22,
+ "removed": null,
+ "sched": "",
+ "summary": "Basic, traffic and deconfliction services not available from Cardiff air traffic control; listening code 3636 suggested.",
+ "summary_of": "c4b821453a31",
+ "text": "BASIC SERVICE, TRAFFIC SERVICE AND DECONFLICTION SERVICE NOT AVBL \nFROM CARDIFF ATS. PILOTS ARE ENCOURAGED TO USE THE CARDIFF\nLISTENING SQUAWK 3636",
+ "to": "2026-12-12T15:00Z",
+ "type": "N",
+ "upper": ""
+}
