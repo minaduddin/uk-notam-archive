@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.2,
+  0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-09T02:04Z",
+ "from": "2026-12-08T16:46Z",
+ "id": "A4878/26",
+ "loc": [
+  "EGSC"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Training approaches at EGSC are available by booking on the day only.",
+ "summary_of": "8ed412f93ab8",
+ "text": "TRAINING APPROACHES BOOKING ON THE DAY ONLY",
+ "to": "2026-12-31T18:00Z",
+ "type": "R",
+ "upper": ""
+}

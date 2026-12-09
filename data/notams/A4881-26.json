@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.2,
+  0.1667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-09T02:04Z",
+ "from": "2026-12-12T07:00Z",
+ "id": "A4881/26",
+ "loc": [
+  "EGSC"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Unmanned aircraft activity up to 233 ft above sea level within 0.2 nautical miles, in Cambridge airspace near EGSC.",
+ "summary_of": "a815e4cfd667",
+ "text": "UAS OPR 0.2NM RAD CENTRED ON PSN 521153N 0000937E (WI CAMBRIDGE\nATZ) SFC TO 233FT AMSL/200FT AGL",
+ "to": "2026-12-12T08:30Z",
+ "type": "N",
+ "upper": "233FT AMSL"
+}

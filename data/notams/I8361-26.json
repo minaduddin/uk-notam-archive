@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.4333,
+  -5.6833
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-09T02:04Z",
+ "from": "2026-12-09T08:07Z",
+ "id": "I8361/26",
+ "loc": [
+  "EGEC"
+ ],
+ "lower": "SFC",
+ "q": "WLLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "09-11 14-18 SR MINUS30-SS PLUS30",
+ "summary": "Meteorological balloon releases within 1 nautical mile of Campbeltown aerodrome, which may extend beyond the notified area.",
+ "summary_of": "5c75e2154bd3",
+ "text": "MET BALLOON RELEASE/S WI 1NM RADIUS OF 552605N 0054115W\n(CAMPBELTOWN AD). THIS ACTIVITY WILL NOT BE WHOLLY CONTAINED WI\nLATERAL DIMENSION AS NOTIFIED. SUBJ AD APPROVAL. FOR INFO \n07983 888825 / 07783 973195 / 07930 164770. AR-2026-10532/01.",
+ "to": "2026-12-18T16:22Z",
+ "type": "N",
+ "upper": "UNL"
+}

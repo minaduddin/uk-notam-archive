@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.2833,
+  -1.55
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-09T02:04Z",
+ "from": "2026-12-15T08:00Z",
+ "id": "Q1332/26",
+ "loc": [
+  "EGXE"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Crane up to 164 ft above ground level at Leeming Bar, within the Leeming military airfield traffic zone.",
+ "summary_of": "964551c77c83",
+ "text": "CRANE OPR PSN 541727N 0013233W (LEEMING BAR, WI LEEMING MIL ATZ)\nHGT 164FT AGL / 170FT AMSL.",
+ "to": "2026-12-15T17:00Z",
+ "type": "N",
+ "upper": ""
+}

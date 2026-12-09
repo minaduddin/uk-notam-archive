@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-09T02:04Z",
+ "from": "2026-12-08T20:35Z",
+ "id": "Q1343/26",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "FAXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Caution: open trench in the infield at EGUL, near taxitrack Tango and protected aircraft shelter 6031.",
+ "summary_of": "f0576b35c30c",
+ "text": "CAUTION: OPEN TRENCH IN THE INFIELD NEAR TAXITRAK TANGO AND\nPROTECTED ACFT SHELTER 6031.",
+ "to": "2026-12-31T23:59Z",
+ "type": "R",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.7833,
+  -1.85
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-09T02:04Z",
+ "from": "2026-12-15T22:00Z",
+ "id": "C7804/26",
+ "loc": [
+  "EGHH"
+ ],
+ "lower": "",
+ "q": "ACCD",
+ "radius": 9,
+ "removed": null,
+ "sched": "",
+ "summary": "Bournemouth control zone deactivated and aerodrome closed.",
+ "summary_of": "2fac1ba5b120",
+ "text": "BOURNEMOUTH CTR, ATZ DEACTIVATED. AD CLSD.",
+ "to": "2026-12-16T01:00Z",
+ "type": "N",
+ "upper": ""
+}

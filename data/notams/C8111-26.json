@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.85,
+  -0.3333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-09T02:04Z",
+ "from": "2026-12-09T07:00Z",
+ "id": "C8111/26",
+ "loc": [
+  "EGKA"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "0700-1800",
+ "summary": "Crane up to 105 ft above ground near Sompting, EGKA, between 0700 and 1800 daily.",
+ "summary_of": "f05527ae6656",
+ "text": "CRANE OPR PSN 505050N 0001956W (SOMPTING).\nMAX HGT 105FT AGL / 148FT AMSL.",
+ "to": "2026-12-11T18:00Z",
+ "type": "N",
+ "upper": ""
+}

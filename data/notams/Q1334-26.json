@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.1667,
+  -0.5167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-09T02:04Z",
+ "from": "2026-12-09T00:00Z",
+ "id": "Q1334/26",
+ "loc": [
+  "EGXW"
+ ],
+ "lower": "",
+ "q": "CPAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Precision approach radar for runway 02 is unavailable at EGXW.",
+ "summary_of": "c1c6aeaaac33",
+ "text": "PAR RWY 02 U/S",
+ "to": "2026-12-18T23:59Z",
+ "type": "N",
+ "upper": ""
+}

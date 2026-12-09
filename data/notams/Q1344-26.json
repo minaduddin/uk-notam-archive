@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-09T02:04Z",
+ "from": "2026-12-08T19:56Z",
+ "id": "Q1344/26",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "FAXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Caution: open trench in the infield at EGUL, near taxiway Uniform and protected aircraft shelters 6015 and 6016.",
+ "summary_of": "27615889f48e",
+ "text": "CAUTION: OPEN TRENCH IN THE INFIELD NEAR TWY UNIFORM AND\nPROTECTED ACFT SHELTER 6015 AND 6016.",
+ "to": "2026-12-31T23:59Z",
+ "type": "R",
+ "upper": ""
+}
