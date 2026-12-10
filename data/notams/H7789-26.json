@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.7667,
+  -3.1167
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-17T09:00Z",
+ "id": "H7789/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "0900-2100",
+ "summary": "Swarm of 400 drones within 0.5 nautical miles of Moorfoot, up to 1,500 ft, 0900 to 2100 daily.",
+ "summary_of": "73dc7e24769e",
+ "text": "UAS SWARM OPR WI 0.5NM RADIUS OF 554547N 0030651W (MOORFOOT).\nSWARM MADE UP OF 400 UAS. MAX HGT 400FT AGL. \nFOR INFO 07380 808999. AR-2026-11204/01.",
+ "to": "2027-02-27T21:00Z",
+ "type": "N",
+ "upper": "1500FT AMSL"
+}

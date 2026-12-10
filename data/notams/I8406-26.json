@@ -1,0 +1,25 @@
+{
+ "coord": [
+  59.8833,
+  -1.3
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-15T07:30Z",
+ "id": "I8406/26",
+ "loc": [
+  "EGPB"
+ ],
+ "lower": "",
+ "q": "STXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Published airport and air traffic telephone numbers at EGPB may be out of service due to maintenance; alternative numbers are given.",
+ "summary_of": "d5b84c4792b8",
+ "text": "PUBLISHED HIAL AND ATS TELEPHONE NUMBERS MAY BE OUT OF SERVICE \nDUE MAINT. THE FOLLOWING ALTERNATIVE NUMBERS WILL BE AVBL.\nHIAL : 01950 213135\nATS : 01950 213140",
+ "to": "2026-12-15T15:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6167,
+  -1.1
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-10T19:47Z",
+ "id": "Q1414/26",
+ "loc": [
+  "EGUB"
+ ],
+ "lower": "",
+ "q": "MPLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Parking slots 16 and 21 to 25 closed at EGUB due to work in progress.",
+ "summary_of": "219cc4a4c50d",
+ "text": "PARKING SLOTS 16 AND 21-25 CLSD DUE WIP",
+ "to": "2026-12-31T23:59Z",
+ "type": "N",
+ "upper": ""
+}

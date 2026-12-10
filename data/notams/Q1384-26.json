@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.3667,
+  0.4833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-10T09:12Z",
+ "id": "Q1384/26",
+ "loc": [
+  "EGUN"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "EGUN open for official business only; aircraft needing maintenance or overnight stays not authorised to land, and it is not a suitable alternate.",
+ "summary_of": "ee404c8bbfe7",
+ "text": "AD OPN FOR OFFICIAL BUSINESS ONLY. ACFT REQUIRING MAINT OR REMAIN\nOVER NIGHT ARE NOT AUTHORIZED TO LAND. AD IS NOT A SUITABLE ALTN.",
+ "to": "2026-12-23T18:00Z",
+ "type": "R",
+ "upper": ""
+}

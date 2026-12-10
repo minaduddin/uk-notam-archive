@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.1,
+  -0.1667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-14T08:00Z",
+ "id": "Q1395/26",
+ "loc": [
+  "EGXC"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "EGXC opening hours: Monday 0900 to 1800, Tuesday 0900 to 1715, Wednesday and Thursday 0900 to 1700; other times by prior agreement.",
+ "summary_of": "d4432e11d423",
+ "text": "AD OPENING HR:\nMON-0900-1800\nTUE-0900-1715\nWED-0900-1700\nTHU-0900-1700\nAIRCRAFT MAY OPERATE OUTSIDE THE PUBLISHED \nTIMING BY PRIOR AGREEMENT",
+ "to": "2026-12-17T17:30Z",
+ "type": "N",
+ "upper": ""
+}

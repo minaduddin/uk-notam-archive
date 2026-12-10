@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.0167,
+  -3.1
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-11T08:10Z",
+ "id": "H8067/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WGLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Paragliders operating within 2 nautical miles of Hay Bluff, Powys, up to 4,400 ft, sunrise to sunset daily.",
+ "summary_of": "7818be4400dc",
+ "text": "CIVIL AIRCRAFT NOTIFICATION PROCEDURE - MULTIPLE PARAGLIDERS OPR \nWI 2NM RADIUS OF PSN 520118N 0030606W (HAY BLUFF,POWYS). LOW FLYING \nAREAS 4 AND 7. 2000FT AGL. CTC 07553 209626. 26/12/069/LFC",
+ "to": "2026-12-11T16:01Z",
+ "type": "N",
+ "upper": "4400FT AMSL"
+}

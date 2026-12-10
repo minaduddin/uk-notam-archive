@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.0833,
+  0.1333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-10T09:13Z",
+ "id": "L7684/26",
+ "loc": [
+  "EGSU"
+ ],
+ "lower": "",
+ "q": "FUAU",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aviation jet fuel (Jet A1) not available at EGSU.",
+ "summary_of": "9f56472c1589",
+ "text": "JET A1 FUEL NOT AVAILABLE",
+ "to": "2026-12-18T16:00Z",
+ "type": "N",
+ "upper": ""
+}

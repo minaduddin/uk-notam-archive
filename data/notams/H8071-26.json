@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.1667,
+  -3.9667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-11T08:14Z",
+ "id": "H8071/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WGLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Paragliders operating within 2 nautical miles of Llanddewi Brefi, Ceredigion, up to 3,500 ft, sunrise to sunset daily.",
+ "summary_of": "4a66265dee9f",
+ "text": "CIVIL AIRCRAFT NOTIFICATION PROCEDURE - MULTIPLE PARAGLIDERS\nOPR WI 2NM RADIUS OF PSN 521007N 0035816W \n(LLANDDEWI BREFI, CEREDIGION). LOW FLYING AREA 7. 2000FT AGL. CTC \n07866 849284 . 26/12/071/LFC",
+ "to": "2026-12-11T16:03Z",
+ "type": "N",
+ "upper": "3500FT AMSL"
+}

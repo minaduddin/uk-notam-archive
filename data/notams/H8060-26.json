@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.85,
+  -3.05
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-14T08:12Z",
+ "id": "H8060/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 2,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Drones within 1.5 nautical miles of a point 1.05 nautical miles south-west of Bettws, up to 2,400 ft, sunrise to sunset daily.",
+ "summary_of": "44e9888bf5da",
+ "text": "UAS OPR WI 1.5NM RADIUS OF 515127N 0030245W (1.05NM SW OF \nBETTWS). MAX HGT 400FT AGL. FOR INFO 07990 850163. AR-2026-11636/01.",
+ "to": "2026-12-14T16:01Z",
+ "type": "N",
+ "upper": "2400FT AMSL"
+}

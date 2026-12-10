@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.1333,
+  -1.7333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-17T10:30Z",
+ "id": "I8405/26",
+ "loc": [
+  "EGNT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 2,
+ "removed": null,
+ "sched": "1030-2200",
+ "summary": "Flying of large model aircraft within 1 nautical mile of Morpeth, surface to 1,400 ft, between 10:30 and 22:00.",
+ "summary_of": "2a206f3aa9d5",
+ "text": "FLYING OF LARGE MODEL ACFT WI 1NM RADIUS OF 550745N 0014406W\n(MORPETH).  FOR INFO 07595 033089. AR-2026-11652/01.",
+ "to": "2027-03-09T22:00Z",
+ "type": "N",
+ "upper": "1400FT AMSL"
+}

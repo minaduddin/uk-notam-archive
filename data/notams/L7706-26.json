@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.65,
+  -0.3333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-11T13:00Z",
+ "id": "L7706/26",
+ "loc": [
+  "EGTR"
+ ],
+ "lower": "",
+ "q": "AZCD",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Elstree aerodrome traffic zone deactivated; flight information service not available.",
+ "summary_of": "980d5e5802a6",
+ "text": "ELSTREE ATZ DEACTIVATED, AFIS NOT AVBL",
+ "to": "2026-12-11T20:00Z",
+ "type": "N",
+ "upper": ""
+}

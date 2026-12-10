@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.4667,
+  -2.95
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-17T09:00Z",
+ "id": "H7660/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "0900-2300",
+ "summary": "Swarm of 710 drones within 0.2 nautical miles of Aintree, Liverpool, up to 600 ft, 0900 to 2300 daily.",
+ "summary_of": "0604a472fb1f",
+ "text": "UAS SWARM OPR WI 0.2NM RADIUS OF 532827N 0025701W (AINTREE,\nLIVERPOOL). SWARM MADE UP OF 710 UAS. MAX HGT 400FT AGL. FOR INFO\n07525 916291 / 07738 612566. AR-2026-11016/01.",
+ "to": "2026-12-24T23:00Z",
+ "type": "N",
+ "upper": "600FT AMSL"
+}

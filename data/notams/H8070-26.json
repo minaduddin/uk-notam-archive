@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  -4.0833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-11T08:16Z",
+ "id": "H8070/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WGLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Paragliders operating within 2 nautical miles of Constitution Hill, Ceredigion, up to 2,600 ft, sunrise to sunset daily.",
+ "summary_of": "8859c6c747a9",
+ "text": "CIVIL AIRCRAFT NOTIFICATION PROCEDURE - MULTIPLE PARAGLIDERS\nOPR WI 2NM RADIUS OF PSN 522529N 0040502W \n(CONSTITUTION HILL,CEREDIGION) LOW FLYING AREA 7. 2000FT AGL.\nCTC 07866 849284. 26/12/070/LFC",
+ "to": "2026-12-11T16:03Z",
+ "type": "N",
+ "upper": "2600FT AMSL"
+}

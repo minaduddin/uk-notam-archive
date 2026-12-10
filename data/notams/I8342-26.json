@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.45,
+  -3.3667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-17T09:30Z",
+ "id": "I8342/26",
+ "loc": [
+  "EGPF"
+ ],
+ "lower": "",
+ "q": "NVAS",
+ "radius": 25,
+ "removed": null,
+ "sched": "",
+ "summary": "Perth navigation beacon, a radio aid operating on 110.40 MHz, is out of service; location EGPF.",
+ "summary_of": "360dca21c8d3",
+ "text": "VOR PTH/PERTH 110.40MHZ VOR U/S",
+ "to": "2026-12-17T16:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.1667,
+  1.2833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-11T10:00Z",
+ "id": "M8394/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "FL050",
+ "q": "RDCA",
+ "radius": 63,
+ "removed": null,
+ "sched": "",
+ "summary": "Southern complex danger areas activated within 63 nautical miles of EGTT, 10:00-12:00 and 13:00-14:00, up to flight level 660.",
+ "summary_of": "55267542afc6",
+ "text": "THE FOLLOWING SOUTHERN COMPLEX DANGER AREAS ARE ACTIVATED:\nEGD323D 1000-1200 FL050-FL660\nEGD323D 1300-1400 FL050-FL660\nEGD323K 1000-1200 FL150-FL660\nEGD323K 1300-1400 FL150-FL660\nEGD323P 1000-1200 FL100-FL300\nEGD323P 1300-1400 FL100-FL300",
+ "to": "2026-12-11T14:00Z",
+ "type": "N",
+ "upper": "FL660"
+}

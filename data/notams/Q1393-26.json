@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.9667,
+  -0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-11T08:00Z",
+ "id": "Q1393/26",
+ "loc": [
+  "EGYE"
+ ],
+ "lower": "",
+ "q": "PILT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Surveillance radar approaches not available for training approaches at EGYE.",
+ "summary_of": "cf653aafcd10",
+ "text": "SRA NOT AVBL FOR TRAINING APPROACHES",
+ "to": "2026-12-11T17:00Z",
+ "type": "N",
+ "upper": ""
+}

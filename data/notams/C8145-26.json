@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.8667,
+  -1.6667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-14T07:00Z",
+ "id": "C8145/26",
+ "loc": [
+  "EGNM"
+ ],
+ "lower": "",
+ "q": "POCH",
+ "radius": 5,
+ "removed": null,
+ "sched": "0700-1900",
+ "summary": "Instrument approach for runway 14 at EGNM has raised minimum heights due to mobile crane activity, daily from 0700 to 1900.",
+ "summary_of": "9de4658ce3a8",
+ "text": "INSTRUMENT APPROACH CHART-ILS/DME Y RWY 14 (CAT A/B).\nPROCEDURE OCA(H) INCREASED DUE MOBILE CRANE ACTIVITY. \nCAT A:OCA(H) 926 (252) CAT B: OCA(H) 939 (265)",
+ "to": "2026-12-16T19:00Z",
+ "type": "N",
+ "upper": ""
+}

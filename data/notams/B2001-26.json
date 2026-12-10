@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.8167,
+  -0.6833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-17T14:00Z",
+ "id": "B2001/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "CACF",
+ "radius": 136,
+ "removed": null,
+ "sched": "17 22 1400-1500",
+ "summary": "London Control frequency 130.925MHz unavailable due to work in progress; freecall traffic asked to use 133.975MHz or 128.480MHz.",
+ "summary_of": "24498c8a0ed4",
+ "text": "LONDON CONTROL FREQ 130.925MHZ (WELIN W) NOT AVBL DUE WIP. \nFREECALL TFC SHOULD TRY ALTN FREQ 133.975MHZ OR 128.480MHZ. SKED TFC \nWILL BE TACTICALLY MANAGED.",
+ "to": "2026-12-22T15:00Z",
+ "type": "N",
+ "upper": ""
+}

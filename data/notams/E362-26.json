@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4667,
+  -3.1333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-11T09:00Z",
+ "id": "E362/26",
+ "loc": [
+  "EGFC"
+ ],
+ "lower": "",
+ "q": "FPLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Heliport at location code EGFC is closed.",
+ "summary_of": "72c46550c05c",
+ "text": "HELIPORT CLOSED",
+ "to": "2026-12-11T12:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4833,
+  -0.1333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-11T08:00Z",
+ "id": "L7686/26",
+ "loc": [
+  "EGLW"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "0800-1800",
+ "summary": "Unmanned aircraft operations within 0.1 nautical miles of Kennington, London, up to 600 ft above ground, between 08:00 and 18:00.",
+ "summary_of": "bcd3c58ab31b",
+ "text": "UAS OPR WI 0.1NM RADIUS OF 512854N 0000734W (KENNINGTON, LONDON).\nMAX HGT 600FT AGL. FOR INFO 07874 256383. AR-2026-11637/01.",
+ "to": "2026-12-13T18:00Z",
+ "type": "N",
+ "upper": "700FT AMSL"
+}

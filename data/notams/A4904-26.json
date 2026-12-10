@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.6833,
+  1.2833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-14T13:00Z",
+ "id": "A4904/26",
+ "loc": [
+  "EGSH"
+ ],
+ "lower": "",
+ "q": "STXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Air traffic operational telephone network out of service at EGSH; pilots asked to contact air traffic control on 01603 420641.",
+ "summary_of": "4dc27a2fd166",
+ "text": "AIR TRAFFIC OPERATIONAL TELEPHONE NETWORK (ATOTN) U/S. CTC ATC ON \n01603 420641",
+ "to": "2026-12-14T15:00Z",
+ "type": "N",
+ "upper": ""
+}

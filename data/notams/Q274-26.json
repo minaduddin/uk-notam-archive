@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6167,
+  -1.1
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-17T08:45Z",
+ "id": "Q274/26",
+ "loc": [
+  "EGUB"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGUB closed due to an organised run; air ambulance and police air service flights are not affected.",
+ "summary_of": "5e47e339e212",
+ "text": "AD CLSD DUE ORGANISED RUN. THAMES VALLEY AIR AMBULANCE OR \nNATIONAL POLICE AIR SER NOT AFFECTED. ATZ REMAINS ACTIVE.",
+ "to": "2026-12-17T10:30Z",
+ "type": "N",
+ "upper": ""
+}

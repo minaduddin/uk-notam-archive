@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.95,
+  -1.35
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-10T10:30Z",
+ "id": "C8138/26",
+ "loc": [
+  "EGHI"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway Alpha closed north of Alpha 6 at EGHI.",
+ "summary_of": "0a047db69ae6",
+ "text": "TWY ALPHA CLSD NORTH OF ALPHA 6.",
+ "to": "2026-12-11T13:00Z",
+ "type": "N",
+ "upper": ""
+}

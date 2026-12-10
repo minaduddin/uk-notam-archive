@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6833,
+  -1.8
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-14T07:30Z",
+ "id": "Q1401/26",
+ "loc": [
+  "EGVA"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "0730-1700",
+ "summary": "Crane operating at Fairford aerodrome, 98 ft high, daily 0730 to 1700.",
+ "summary_of": "1468264edd9d",
+ "text": "CRANE OPR PSN 514046.08N 0014808.32W (FAIRFORD AD, 1,337 FT SOUTH \nOF RWY 09/27 CL). HGT 98.4FT AGL/372.4FT AMSL",
+ "to": "2026-12-18T17:00Z",
+ "type": "N",
+ "upper": ""
+}

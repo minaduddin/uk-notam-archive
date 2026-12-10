@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.95,
+  -3.0667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-14T14:00Z",
+ "id": "H8064/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 2,
+ "removed": null,
+ "sched": "14 1400-1700, 15 SR-SS",
+ "summary": "Drones within 1 nautical mile of Staple Fitzpaine, up to 1,500 ft, at scheduled times on certain days.",
+ "summary_of": "8c32fa14b416",
+ "text": "UAS OPR WI 1NM RADIUS OF 505722N 0030354W (STAPLE FITZPAINE). MAX\nHGT 400FT AGL. FOR INFO 07502 107645. AR-2026-11650/01.",
+ "to": "2026-12-15T16:06Z",
+ "type": "N",
+ "upper": "1500FT AMSL"
+}

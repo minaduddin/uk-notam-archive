@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.8833,
+  -2.2833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-11T08:02Z",
+ "id": "H8066/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WGLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Paragliders operating within 2 nautical miles of Bell Hill, Dorset, up to 3,000 ft, sunrise to sunset daily.",
+ "summary_of": "f6ae8f0d8eef",
+ "text": "CIVIL AIRCRAFT NOTIFICATION PROCEDURE - MULTIPLE PARAGLIDERS OPR \nWI 2NM RADIUS OF PSN 505237N 0021709W (BELL HILL, DORSET) LOW FLYING \nAREA 2. 2000FT AGL. CTC 07553 209626. 26/12/068/LFC",
+ "to": "2026-12-11T16:03Z",
+ "type": "N",
+ "upper": "3000FT AMSL"
+}

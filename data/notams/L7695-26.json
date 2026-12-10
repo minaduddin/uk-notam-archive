@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.1167,
+  -3.2333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-14T07:00Z",
+ "id": "L7695/26",
+ "loc": [
+  "EGNL"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "0700-1730",
+ "summary": "Temporary crane near Barrow-in-Furness, 170 ft high, 250 ft above sea level, operating between 07:00 and 17:30.",
+ "summary_of": "e85ca7d32001",
+ "text": "TEMPORARY CRANE OPR WI 0.1NM RADIUS OF 540652.27N 0031421.70W\n(BARROW-IN-FURNESS) ELEVATION 250FT AMSL (HEIGHT 170FT AGL)",
+ "to": "2026-12-18T17:30Z",
+ "type": "N",
+ "upper": ""
+}

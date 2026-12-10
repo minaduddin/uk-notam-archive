@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.05,
+  -0.2167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-15T06:00Z",
+ "id": "A4906/26",
+ "loc": [
+  "EGKK"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone operations within 0.5 nautical miles of Handcross near EGKK, up to 400ft above ground.",
+ "summary_of": "7f489e4102aa",
+ "text": "UAS OPR WI 0.5NM RADIUS OF 510329N 0001258W (HANDCROSS). MAX HGT\n400FT AGL. FOR INFO 07723 661171. AR-2026-11651/01.",
+ "to": "2026-12-15T17:00Z",
+ "type": "N",
+ "upper": "900FT AMSL"
+}

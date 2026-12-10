@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-10T17:23Z",
+ "id": "Q1407/26",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "MXLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway lights unserviceable at EGUL; operations limited to daytime with visibility greater than one mile.",
+ "summary_of": "2e6dd4d5bb42",
+ "text": "TAXITRAK TANGO LTD TO DAYTIME OPERATIONS/VISIBLITY GREATER THAN\n1 MILE DUE ALL TWY LIGHTS U/S.",
+ "to": "2026-12-31T23:59Z",
+ "type": "N",
+ "upper": ""
+}

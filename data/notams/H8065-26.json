@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.0333,
+  -4.2667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T22:24Z",
+ "from": "2026-12-11T08:10Z",
+ "id": "H8065/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WGLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Paragliders operating within 2 nautical miles of Cornborough, Devon, up to 2,600 ft, sunrise to sunset daily.",
+ "summary_of": "3ae01b3fddac",
+ "text": "CIVIL AIRCRAFT NOTIFICATION PROCEDURE - MULTIPLE PARAGLIDERS\nOPR WI 2NM RADIUS OF PSN 510212N 0041533W (CORNBOROUGH,DEVON) \nLOW FLYING AREA 2. 2000FT AGL. CTC 07588051478. 26/12/067/LFC",
+ "to": "2026-12-11T16:10Z",
+ "type": "N",
+ "upper": "2600FT AMSL"
+}
