@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.8333,
+  -0.3
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T05:38Z",
+ "from": "2026-12-10T08:00Z",
+ "id": "C8120/26",
+ "loc": [
+  "EGKA"
+ ],
+ "lower": "",
+ "q": "PIAU",
+ "radius": 5,
+ "removed": null,
+ "sched": "0800-1800",
+ "summary": "Instrument approach procedure not available at EGKA, 0800 to 1800 daily.",
+ "summary_of": "9ebc65fb00dc",
+ "text": "IAP NOT AVBL.",
+ "to": "2026-12-11T18:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.75,
+  -1.5833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T05:38Z",
+ "from": "2026-12-09T14:08Z",
+ "id": "Q1361/26",
+ "loc": [
+  "EGVN"
+ ],
+ "lower": "",
+ "q": "LTAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 25 threshold lights at EGVN 50 percent out of service.",
+ "summary_of": "f06ec887ebdf",
+ "text": "RWY 25 THRESHOLD LIGHTS 50 PERCENT U/S",
+ "to": "2026-12-11T14:02Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.15,
+  -0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T05:38Z",
+ "from": "2026-12-10T00:00Z",
+ "id": "A4902/26",
+ "loc": [
+  "EGKK"
+ ],
+ "lower": "",
+ "q": "MPTT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "New stands 691 to 698 and a pier 6 extension at London Gatwick Airport.",
+ "summary_of": "20c1488af7f7",
+ "text": "TRIGGER NOTAM - AIP SUP 147/2026 WEF 10 DEC 2026. LONDON GATWICK \nAIRPORT (EGKK) - PROVISION OF NEW STANDS 691 TO 698 AND PIER 6 \nEXTENSION.",
+ "to": "2026-12-23T23:59Z",
+ "type": "N",
+ "upper": ""
+}

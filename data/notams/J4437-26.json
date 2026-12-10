@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4833,
+  -0.1333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T05:38Z",
+ "from": "2026-12-10T00:00Z",
+ "id": "J4437/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "RDTT",
+ "radius": 7,
+ "removed": null,
+ "sched": "",
+ "summary": "Temporary danger area EGD180 over London for drone operations, up to 650 ft above sea level.",
+ "summary_of": "7ed843319a38",
+ "text": "TRIGGER NOTAM - AIP SUP 141/2026 WEF 10 DEC 2026 UNTIL 15 APR \n2027. TEMPORARY DANGER AREA (EGD180), LONDON, BVLOS UAS OPERATIONS, \nREPLACES SUP 119/2026.",
+ "to": "2026-12-23T23:59Z",
+ "type": "N",
+ "upper": "650FT AMSL"
+}

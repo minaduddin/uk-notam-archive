@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.75,
+  -1.5833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T05:38Z",
+ "from": "2026-12-10T08:00Z",
+ "id": "Q1365/26",
+ "loc": [
+  "EGVN"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Crane operating for 24 Squadron at RAF Brize Norton, up to 66 ft above ground level, or 352 ft above sea level.",
+ "summary_of": "b6a7c6a7d872",
+ "text": "CRANE OPR PSN 514526N 0013502W (24 SQN, RAF BRIZE NORTON)\nMAX HGT 66FT AGL, 352FT AMSL",
+ "to": "2026-12-10T10:00Z",
+ "type": "N",
+ "upper": ""
+}

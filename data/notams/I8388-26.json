@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.95,
+  -3.3667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-10T05:38Z",
+ "from": "2026-12-09T15:24Z",
+ "id": "I8388/26",
+ "loc": [
+  "EGPH"
+ ],
+ "lower": "",
+ "q": "MXXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Holding point E2 not available at EGPH.",
+ "summary_of": "660eeff4bcd7",
+ "text": "HOLDING POINT E2 NOT AVBL",
+ "to": "2027-02-11T23:59Z",
+ "type": "N",
+ "upper": ""
+}

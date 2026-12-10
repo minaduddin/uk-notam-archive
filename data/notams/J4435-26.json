@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.75,
+  1.1667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T05:38Z",
+ "from": "2026-12-10T00:00Z",
+ "id": "J4435/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "RDTT",
+ "radius": 17,
+ "removed": null,
+ "sched": "",
+ "summary": "Temporary danger area EGD297 at Felthorpe, Norfolk, for a drone operations trial up to 750 ft above sea level.",
+ "summary_of": "9fd435ec13bc",
+ "text": "TRIGGER NOTAM - AIP SUP 142/2026 WEF 10 DEC 2026 UNTIL 03 JUN \n2027. TEMPORARY DANGER AREA (EGD297) FELTHORPE, NORFOLK, BVLOS UAS \nOPERATIONS TRIAL, REPLACES SUP 043/2026.",
+ "to": "2026-12-23T23:59Z",
+ "type": "N",
+ "upper": "750FT AMSL"
+}

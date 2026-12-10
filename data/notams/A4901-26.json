@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.35,
+  -2.2833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T05:38Z",
+ "from": "2026-12-10T00:00Z",
+ "id": "A4901/26",
+ "loc": [
+  "EGCC"
+ ],
+ "lower": "",
+ "q": "MXTT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Pavement reconstruction works on taxiway Delta at Manchester Airport.",
+ "summary_of": "9031fcf60167",
+ "text": "TRIGGER NOTAM - AIP SUP 144/2026 WEF 10 DEC 2026 UNTIL 31 MAY \n2027. MANCHESTER AIRPORT (EGCC) TAXIWAY DELTA PAVEMENT \nRECONSTRUCTION WORKS.",
+ "to": "2026-12-23T23:59Z",
+ "type": "N",
+ "upper": ""
+}

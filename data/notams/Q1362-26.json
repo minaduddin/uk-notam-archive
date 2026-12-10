@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.3667,
+  0.4833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T05:38Z",
+ "from": "2026-12-09T15:23Z",
+ "id": "Q1362/26",
+ "loc": [
+  "EGUN"
+ ],
+ "lower": "",
+ "q": "MPLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Hardstands 57 and 58 at EGUN closed due to personnel and equipment.",
+ "summary_of": "352cb9dc1b71",
+ "text": "HARDSTAND 57 AND HARDSTAND 58 CLSD DUE TO PERSONNEL AND EQUIPMENT.",
+ "to": "2026-12-11T23:59Z",
+ "type": "N",
+ "upper": ""
+}

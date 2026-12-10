@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.9333,
+  -3.8333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-10T05:38Z",
+ "from": "2026-12-10T09:00Z",
+ "id": "D4825/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "SFC",
+ "q": "RDCA",
+ "radius": 14,
+ "removed": null,
+ "sched": "",
+ "summary": "Danger area EGD703 at Tain activated, from surface up to 22,000 feet above sea level.",
+ "summary_of": "611d74c25c72",
+ "text": "DANGER AREA EGD703 TAIN ACTIVATED",
+ "to": "2026-12-10T22:00Z",
+ "type": "N",
+ "upper": "22000FT AMSL"
+}

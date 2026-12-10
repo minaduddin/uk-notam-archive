@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T05:38Z",
+ "from": "2026-12-10T05:00Z",
+ "id": "Q1360/26",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway Sierra closed between taxiways Victor and Tango at EGUL.",
+ "summary_of": "5233011fc04f",
+ "text": "TWY SIERRA CLOSED FROM TWY VICTOR TO TWY TANGO",
+ "to": "2026-12-10T22:00Z",
+ "type": "N",
+ "upper": ""
+}

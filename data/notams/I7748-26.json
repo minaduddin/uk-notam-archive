@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.95,
+  -3.3667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-10T05:38Z",
+ "from": "2026-12-17T00:00Z",
+ "id": "I7748/26",
+ "loc": [
+  "EGPH"
+ ],
+ "lower": "",
+ "q": "FAXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Signature Aviation handling operating hours at EGPH are 0600 to 2200.",
+ "summary_of": "a6d2ce55e1b3",
+ "text": "OPERATING HOURS FOR SIGNATURE AVIATION HANDLING ARE 0600-2200\n(0500-2100).\nUK AIP EGPH AD 2.3, UK AIP DATASET REFER.",
+ "to": "PERM",
+ "type": "N",
+ "upper": ""
+}

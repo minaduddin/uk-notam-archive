@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.8667,
+  0.1667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T05:38Z",
+ "from": "2026-12-10T00:00Z",
+ "id": "J4434/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "RDTT",
+ "radius": 8,
+ "removed": null,
+ "sched": "",
+ "summary": "Temporary danger area EGD290 at Holbeach Air Weapons Range, from ground level up to flight level 195.",
+ "summary_of": "8347809d3e0f",
+ "text": "TRIGGER NOTAM - AIP SUP 140/2026 WEF 10 DEC 2026 UNTIL 30 APR \n2027. TEMPORARY DANGER AREA (EGD290) HOLBEACH AIR WEAPONS RANGE - \nREPLACES BFS 134/2026.",
+ "to": "2026-12-23T23:59Z",
+ "type": "N",
+ "upper": "FL195"
+}

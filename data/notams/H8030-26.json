@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.2,
+  -2.5
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T05:38Z",
+ "from": "2026-12-16T14:00Z",
+ "id": "H8030/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "XXLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "16 19-20 1400-2100",
+ "summary": "Searchlight display within 1 nautical mile of Winsford, from ground level upwards.",
+ "summary_of": "f663b049e702",
+ "text": "SEARCHLIGHT DISPLAY WI 1NM RADIUS OF 531135N 0023010W (WINSFORD).\n FOR INFO 07831 963766 / 07942 724799. AR-2026-11580/01.",
+ "to": "2026-12-20T21:00Z",
+ "type": "N",
+ "upper": "UNL"
+}

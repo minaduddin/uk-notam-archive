@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.1,
+  -4.65
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-10T05:38Z",
+ "from": "2026-12-11T07:30Z",
+ "id": "C8124/26",
+ "loc": [
+  "EGNS"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "0730-1730",
+ "summary": "Crane operating within 1 nautical mile of Isle of Man aerodrome, jib up to 65.6 feet above ground, 0730 to 1730 daily.",
+ "summary_of": "e913df3f1b8f",
+ "text": "CRANE OPR 540612N 0043836W (VCY ISLE OF MAN AD). MAX JIB HEIGHT\n65.6FT AGL 233.6FT AMSL.",
+ "to": "2027-03-11T17:30Z",
+ "type": "N",
+ "upper": ""
+}

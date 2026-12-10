@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.95,
+  -3.3667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-10T05:38Z",
+ "from": "2026-12-10T00:00Z",
+ "id": "I8398/26",
+ "loc": [
+  "EGPH"
+ ],
+ "lower": "",
+ "q": "MPTT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Midfield stand closure at EGPH.",
+ "summary_of": "381762caaaba",
+ "text": "TRIGGER NOTAM - AIP SUP 146/2026 WEF 10 DEC 2026. EDINBURGH \nAIRPORT (EGPH) - MIDFIELD STAND CLOSURE.",
+ "to": "2026-12-23T23:59Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.95,
+  -3.3667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-10T05:38Z",
+ "from": "2026-12-17T00:00Z",
+ "id": "I7749/26",
+ "loc": [
+  "EGPH"
+ ],
+ "lower": "",
+ "q": "FUXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Fuelling at EGPH provided by Exolum and Signature Aviation by fuel bowser, with de-fuelling subject to arrangement.",
+ "summary_of": "85ab79f6a1c0",
+ "text": "AMEND HANDLING SERVICES AND FACILITIES, LINE 3: FUELLING\nFACILITIES/CAPACITY TO READ:\nEXOLUM AND SIGNATURE AVIATION BY FUEL BOWSER. DE-FUELLING\nFACILITIES SUBJECT TO ARRANGEMENT WITH FUEL COMPANY.\nUK AIP EGPH AD 2.4, UK AIP DATASET REFER.",
+ "to": "PERM",
+ "type": "N",
+ "upper": ""
+}
