@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.8,
+  -0.4333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-11T11:44Z",
+ "from": "2026-12-13T05:30Z",
+ "id": "H8080/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WCLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Kite flying within 1 nautical mile of Goring-by-Sea, up to 3,000 feet above ground level.",
+ "summary_of": "281d4086a0c1",
+ "text": "KITE FLYING WI 1NM RADIUS OF 504812N 0002608W (GORING-BY-SEA).\nMAX HGT 3000FT AGL. FOR INFO 07717 155066. AR-2026-11657/01.",
+ "to": "2026-12-13T17:00Z",
+ "type": "N",
+ "upper": "3100FT AMSL"
+}

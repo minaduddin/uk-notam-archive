@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.3667,
+  0.4833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-11T11:44Z",
+ "from": "2026-12-11T07:04Z",
+ "id": "Q1423/26",
+ "loc": [
+  "EGUN"
+ ],
+ "lower": "",
+ "q": "CAAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Airfield management radio communications at EGUN are out of service.",
+ "summary_of": "c42318c20f4c",
+ "text": "AIRFIELD MANGEMENT UHF AND VHF COMMS U/S. IF UNABLE TO REACH \nAIRFIELD MANGEMENT VIA MILDENHALL DISPATCHER 308.850 OR 131.975, \nPLEASE USE +441638 544 130 OR RELAY THROUGH TOWER.",
+ "to": "2026-12-23T23:59Z",
+ "type": "R",
+ "upper": ""
+}

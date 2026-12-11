@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.9333,
+  -3.0167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-11T11:44Z",
+ "from": "2026-12-14T08:23Z",
+ "id": "H8083/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WCLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Kite flying within 1 nautical mile of the Fleetwood kite flying site, Lancashire, between sunrise and sunset, up to 3,000 feet above ground level.",
+ "summary_of": "d9186873efda",
+ "text": "KITE FLYING WI 1NM RADIUS OF 535544N 0030031W (FLEETWOOD KITE \nFLYING SITE, LANCASHIRE). MAX HGT 3000FT AGL. FOR INFO 07515 705300. \nAR-2026-11631/01.",
+ "to": "2026-12-14T15:50Z",
+ "type": "N",
+ "upper": "3100FT AMSL"
+}

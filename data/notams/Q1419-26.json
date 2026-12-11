@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.75,
+  -1.5833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-11T11:44Z",
+ "from": "2026-12-11T06:01Z",
+ "id": "Q1419/26",
+ "loc": [
+  "EGVN"
+ ],
+ "lower": "",
+ "q": "ICAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Instrument landing system for runway 07/25 at EGVN is out of service.",
+ "summary_of": "808bc3a5ec8b",
+ "text": "ILS RWY 07/25 U/S",
+ "to": "2026-12-31T23:59Z",
+ "type": "N",
+ "upper": ""
+}

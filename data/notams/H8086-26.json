@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.3667,
+  -4.1333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-11T11:44Z",
+ "from": "2026-12-14T10:00Z",
+ "id": "H8086/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "1000FT AMSL",
+ "q": "WELW",
+ "radius": 6,
+ "removed": null,
+ "sched": "1000-1530",
+ "summary": "Air exercise involving one aircraft performing high energy manoeuvres within 5 nautical miles of Plymouth, Devon, between 1000 and 1530.",
+ "summary_of": "48a676d8d8f3",
+ "text": "AIR EXER. ONE DA42 WILL CONDUCT HIGH ENERGY MANOEUVRES IN SUPPORT\nOF GROUND OPS WI 5NM RADIUS OF 502153N 0040814W (PLYMOUTH, DEVON). \nACFT MAY BE UNABLE TO COMPLY WITH RAC. FOR FURTHER INFO \nAIC Y007/2023 REFERS. OPS CTC FREQ 240.475MHZ OR FREQ 242.725MHZ.\nFOR INFO 07588 659295. AR-2026-11647/01.",
+ "to": "2026-12-17T15:30Z",
+ "type": "N",
+ "upper": "6000FT AMSL"
+}

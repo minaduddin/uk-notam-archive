@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.6167,
+  -0.4833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-11T11:44Z",
+ "from": "2026-12-18T08:30Z",
+ "id": "Q1388/26",
+ "loc": [
+  "EGXT"
+ ],
+ "lower": "",
+ "q": "NNAS",
+ "radius": 25,
+ "removed": null,
+ "sched": "",
+ "summary": "Wittering TACAN navigation aid is out of service for maintenance.",
+ "summary_of": "597daf7e516f",
+ "text": "TACAN WIT/WITTERING 117.6MHZ CH123X U/S DUE MAINT",
+ "to": "2026-12-18T16:30Z",
+ "type": "N",
+ "upper": ""
+}

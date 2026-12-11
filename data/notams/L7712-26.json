@@ -1,0 +1,25 @@
+{
+ "coord": [
+  49.95,
+  -6.3333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-11T11:44Z",
+ "from": "2026-12-11T08:32Z",
+ "id": "L7712/26",
+ "loc": [
+  "EGHT"
+ ],
+ "lower": "",
+ "q": "FPLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Heliport EGHT is closed.",
+ "summary_of": "831afd8a8f86",
+ "text": "HELIPORT CLSD",
+ "to": "2026-12-14T08:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.4667,
+  -2.3833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-11T11:44Z",
+ "from": "2026-12-11T08:30Z",
+ "id": "L7710/26",
+ "loc": [
+  "EGCB"
+ ],
+ "lower": "",
+ "q": "MXXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Bravo 4 holding point at EGCB closed due to surface conditions.",
+ "summary_of": "3ff44f6c8492",
+ "text": "BRAVO 4 HOLDING POINT CLSD DUE SFC COND",
+ "to": "2026-12-11T16:00Z",
+ "type": "N",
+ "upper": ""
+}

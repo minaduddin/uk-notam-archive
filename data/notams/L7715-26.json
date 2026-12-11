@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.2167,
+  -0.1333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-11T11:44Z",
+ "from": "2026-12-12T12:00Z",
+ "id": "L7715/26",
+ "loc": [
+  "EGKR"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome and control tower at EGKR closed, though emergency helicopters may operate during the closure.",
+ "summary_of": "4fcc97cec227",
+ "text": "AD/TWR CLSD. EMERG SER HEL MAY OPR DURING CLOSURE",
+ "to": "2026-12-12T13:00Z",
+ "type": "N",
+ "upper": ""
+}

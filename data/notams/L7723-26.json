@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.3833,
+  1.1333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-11T11:44Z",
+ "from": "2026-12-17T13:00Z",
+ "id": "L7723/26",
+ "loc": [
+  "EGSV"
+ ],
+ "lower": "3000FT AMSL",
+ "q": "WFLW",
+ "radius": 24,
+ "removed": null,
+ "sched": "",
+ "summary": "Military air-to-air refuelling by multiple aircraft over an area near Rendlesham, 3000 to 10000 ft above sea level.",
+ "summary_of": "fe045c3a12d5",
+ "text": "MULTIPLE MIL ACFT WILL CONDUCT AIR TO AIR REFUELING WI AREA \nBOUNDED BY 520442N 0013054E - 520737N 0013539E - 524037N 0004515E\n- 523755N 0004024E - 520442N 0013054E (RENDLESHAM). ACFT MAY BE\nUNABLE TO COMPLY WITH RAC. FOR INFO 01638 544807 / 01638 542073.\nAR-2026-11545/01.",
+ "to": "2026-12-17T20:30Z",
+ "type": "N",
+ "upper": "10000FT AMSL"
+}

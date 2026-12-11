@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.8333,
+  -0.3
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-11T11:44Z",
+ "from": "2026-12-11T09:51Z",
+ "id": "C8160/26",
+ "loc": [
+  "EGKA"
+ ],
+ "lower": "",
+ "q": "PIAU",
+ "radius": 5,
+ "removed": null,
+ "sched": "0800-1800",
+ "summary": "Instrument approach procedures not available at aerodrome EGKA daily between 0800 and 1800.",
+ "summary_of": "20c4b69943e7",
+ "text": "IAP NOT AVBL",
+ "to": "2026-12-12T18:00Z",
+ "type": "N",
+ "upper": ""
+}

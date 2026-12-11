@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.85,
+  0.7667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-11T11:44Z",
+ "from": "2026-12-14T08:00Z",
+ "id": "H8085/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "300FT AMSL",
+ "q": "WPLW",
+ "radius": 6,
+ "removed": null,
+ "sched": "0800-2200",
+ "summary": "Dropping of articles within 5 nautical miles of Sculthorpe disused airfield, 300 to 3,500 feet above sea level, daily from 0800 to 2200.",
+ "summary_of": "e2a6963f3dc9",
+ "text": "DROPPING OF ARTICLES WI 5NM RADIUS OF 525053N 0004545E \n(SCULTHORPE DISUSED AIRFIELD). FOR INFO 01638 545012 / 01638 545013. \nAR-2026-11648/01.",
+ "to": "2026-12-17T22:00Z",
+ "type": "N",
+ "upper": "3500FT AMSL"
+}

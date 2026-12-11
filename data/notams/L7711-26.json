@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.8333,
+  -1.2
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-11T11:44Z",
+ "from": "2026-12-12T08:00Z",
+ "id": "L7711/26",
+ "loc": [
+  "EGCM"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiways Alpha, Bravo and Echo closed at EGCM, with runway 24/06 accessible only via F1 and A1.",
+ "summary_of": "1c82c35bd7ae",
+ "text": "TWY ALPHA FROM CTL TOWER TO ALPHA 3, TWY BRAVO, TWY ECHO CLSD. \nNORTH SIDE DISSUSED RWY NOT AVBL FOR TAXI. RWY 24/06 ENTRY/EXIT VIA \nF1 AND A1 ONLY.",
+ "to": "2026-12-12T17:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.9333,
+  0.9
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-11T11:44Z",
+ "from": "2026-12-18T08:00Z",
+ "id": "C7856/26",
+ "loc": [
+  "EGMD"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone activity within 250 metres of a point at Lydd, up to 393 feet above ground level.",
+ "summary_of": "8a5c27511731",
+ "text": "UAS OPR WI 250M RADIUS OF PSN 505629.3N 0005425.9E (LYDD)\nMAX HGT 393FT AGL/400FT AMSL.",
+ "to": "2026-12-18T09:30Z",
+ "type": "N",
+ "upper": "400FT AMSL"
+}

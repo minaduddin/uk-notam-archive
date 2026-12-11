@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.25,
+  0.3333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-11T11:44Z",
+ "from": "2026-12-13T08:00Z",
+ "id": "H8081/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WCLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Kite flying within 1 nautical mile of Chapel St Leonards, Lincolnshire, up to 3,000 feet above ground level.",
+ "summary_of": "1ac3b29eb044",
+ "text": "KITE FLYING WI 1NM RADIUS OF 531455N 0001951E (CHAPEL ST \nLEONARDS, LINCOLNSHIRE). MAX HGT 3000FT AGL. FOR INFO 07867 520530 / \n07872 935741. AR-2026-11634/01.",
+ "to": "2026-12-13T16:00Z",
+ "type": "N",
+ "upper": "3100FT AMSL"
+}
