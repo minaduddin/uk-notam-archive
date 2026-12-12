@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.7667,
+  -0.3
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-12T05:44Z",
+ "from": "2026-12-18T12:00Z",
+ "id": "H8009/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "1200-2200",
+ "summary": "Swarm of 250 drones within 0.1 nautical miles of East Park, Kingston upon Hull, 1200 to 2200 daily, up to 400 feet above ground.",
+ "summary_of": "cabdc4578773",
+ "text": "UAS SWARM OPR WI 0.1NM RADIUS OF 534556N 0001823W (EAST PARK,\nKINGSTON UPON HULL). SWARM MADE UP OF 250 UAS. MAX HGT 400FT AGL.\nFOR INFO 07481 557474. AR-2026-11568/01.",
+ "to": "2026-12-20T22:00Z",
+ "type": "N",
+ "upper": "500FT AMSL"
+}

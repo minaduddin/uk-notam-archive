@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.65,
+  -6.2167
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-12T05:44Z",
+ "from": "2026-12-14T11:00Z",
+ "id": "I8433/26",
+ "loc": [
+  "EGAA"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "East apron taxilane closed at EGAA.",
+ "summary_of": "77bea17b661b",
+ "text": "EAST APRON TAXILANE CLSD.",
+ "to": "2026-12-14T16:00Z",
+ "type": "N",
+ "upper": ""
+}

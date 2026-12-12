@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.45,
+  -3.0333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-12T05:44Z",
+ "from": "2026-12-12T08:45Z",
+ "id": "I8429/26",
+ "loc": [
+  "EGPN"
+ ],
+ "lower": "",
+ "q": "AZCD",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Dundee aerodrome closed and its aerodrome traffic zone deactivated.",
+ "summary_of": "5393e5e47b25",
+ "text": "DUNDEE ATZ DEACTIVATED. AD CLSD.",
+ "to": "2026-12-12T09:45Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.8167,
+  1.2667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-12T05:44Z",
+ "from": "2026-12-14T09:00Z",
+ "id": "H8091/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Beyond visual line of sight drone operations near Aylsham, within 2 nautical miles, up to 400 feet above ground.",
+ "summary_of": "bb6453357b09",
+ "text": "UAS OPR BEYOND VISUAL LINE OF SIGHT (BVLOS) UTILISING VISUAL\nOBSERVERS (EXTENDED LINE OF SIGHT) WI AREA BOUNDED BY:\n524933N 0011617E - 524805N 0011712E - 524736N 0011618E - \n524838N 0011544E - 524933N 0011617E (AYLSHAM). MAX HGT 400FT AGL. \nFOR INFO 07399 828318. AR-2026-11421/02.",
+ "to": "2026-12-14T16:00Z",
+ "type": "N",
+ "upper": "600FT AMSL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-12T05:44Z",
+ "from": "2026-12-11T15:13Z",
+ "id": "Q1449/26",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGUL is open for official business only during operating hours; aircraft needing maintenance or overnight stays may not land.",
+ "summary_of": "8b5f5bf4ce4d",
+ "text": "AD IS OFFICIAL BUSINESS ONLY DURING HR OF OPR. ACFT REQUIRING \nMAINT OR REMAIN OVER NIGHT NOT AUTHORIZED TO LAND. AD NOT A SUITABLE \nALTN.",
+ "to": "2026-12-31T22:00Z",
+ "type": "R",
+ "upper": ""
+}

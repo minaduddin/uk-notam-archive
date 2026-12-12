@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-12T05:44Z",
+ "from": "2026-12-14T00:00Z",
+ "id": "Q1447/26",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Revised aerodrome operating hours at EGUL: Monday to Thursday 0800 to 2200, Friday 0800 to 1800.",
+ "summary_of": "c7e3334ceff5",
+ "text": "REVISED AD OPR HR:\nMON-THU 0800-2200\nFRI 0800-1800\nCTC AD MANAGEMENT OR 48 FIGHTER WING COMMAND POST FOR ASSISTANCE.",
+ "to": "2026-12-31T23:59Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  58.6167,
+  -2.0667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-12T05:44Z",
+ "from": "2026-12-14T10:30Z",
+ "id": "M8420/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "SFC",
+ "q": "RDCA",
+ "radius": 49,
+ "removed": null,
+ "sched": "",
+ "summary": "Moray Firth danger areas EGD809 activated from surface to 55,000 ft, near EGPX.",
+ "summary_of": "c895ba44cb2a",
+ "text": "THE FOLLOWING MORAY FIRTH DANGER AREAS ARE ACTIVATED:\nEGD809C 1030-1200 SFC-55000FT AMSL\nEGD809C 1200-1330 SFC-55000FT AMSL\nEGD809C 1530-1800 SFC-55000FT AMSL\nEGD809N 1030-1200 SFC-55000FT AMSL\nEGD809N 1200-1330 SFC-55000FT AMSL\nEGD809N 1530-1800 SFC-55000FT AMSL\nEGD809S 1030-1200 SFC-55000FT AMSL\nEGD809S 1200-1330 SFC-55000FT AMSL\nEGD809S 1530-1800 SFC-55000FT AMSL",
+ "to": "2026-12-14T18:00Z",
+ "type": "N",
+ "upper": "55000FT AMSL"
+}

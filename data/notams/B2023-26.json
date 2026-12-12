@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.0333,
+  -1.05
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-12T05:44Z",
+ "from": "2026-12-17T14:15Z",
+ "id": "B2023/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "AECS",
+ "radius": 13,
+ "removed": null,
+ "sched": "",
+ "summary": "Temporary controlled airspace in an area controlled by London Area Control and Cranwell, with limits of 4000 feet and flight level 180.",
+ "summary_of": "a8dcb7c978ac",
+ "text": "TEMPO CTA (CTA 1) CLASS D INSTALLED AREA BOUNDED BY: \n530854N 0011918W - 530522N 0004811W - 525600N 0004636W - \n525910N 0010918W - 530854N 0011918W. 4000FT AMSL/FL180. CONTROLLING \nAUTHORITY: LONDON AREA CONTROL/CRANWELL ATC. AR-2026-11619/02.",
+ "to": "2026-12-17T15:00Z",
+ "type": "N",
+ "upper": ""
+}

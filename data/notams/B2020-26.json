@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.0333,
+  -0.5
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-12T05:44Z",
+ "from": "2026-12-17T11:30Z",
+ "id": "B2020/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "ACCS",
+ "radius": 13,
+ "removed": null,
+ "sched": "",
+ "summary": "Temporary controlled airspace around Cranwell Aerodrome, from the surface to flight level 65, controlled by Cranwell ATC.",
+ "summary_of": "e07e59d17ef2",
+ "text": "TEMPO CTR CLASS D INSTALLED AREA BOUNDED BY: \n530748N 0001235W - 525829N 0001040W - 525600N 0004636W - \n530522N 0004811W - 530748N 0001235W. (CRANWELL AD). SFC/FL065. \nCONTROLLING AUTHORITY CRANWELL ATC. AR-2026-11618/01.",
+ "to": "2026-12-17T12:20Z",
+ "type": "N",
+ "upper": ""
+}

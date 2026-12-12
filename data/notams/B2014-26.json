@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6833,
+  -1.8
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-12T05:44Z",
+ "from": "2026-12-14T16:26Z",
+ "id": "B2014/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "AECS",
+ "radius": 14,
+ "removed": null,
+ "sched": "",
+ "summary": "Temporary controlled airspace in an area controlled by London Area Control and Brize Norton, with limits of 4000 feet and flight level 105.",
+ "summary_of": "10de3ca4dbbe",
+ "text": "TEMPO CTA (CTA 2) CLASS D INSTALLED WI AREA BOUNDED BY: \n515242N 0015604W - 514951N 0013158W - 513945N 0012646W - \n514412N 0014010W - 514454N 0014947W - 513928N 0015338W - \n514028N 0020214W - 514117N 0020916W - 514707N 0020509W - \n515242N 0015604W. 4000FT AMSL/FL105. CONTROLLING AUTHORITIES: LONDON \nAREA CONTROL/BRIZE NORTON ATC. AR-2026-11659/02.",
+ "to": "2026-12-14T17:30Z",
+ "type": "N",
+ "upper": ""
+}

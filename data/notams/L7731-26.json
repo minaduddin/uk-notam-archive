@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.9,
+  -2.1667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-12T05:44Z",
+ "from": "2026-12-12T09:30Z",
+ "id": "L7731/26",
+ "loc": [
+  "EGBJ"
+ ],
+ "lower": "",
+ "q": "SPLC",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Gloucestershire approach control service and instrument approach procedures unavailable at EGBJ.",
+ "summary_of": "9d31893f9ac4",
+ "text": "GLOUCESTERSHIRE APCH CTL SER NOT AVBL. IAP NOT AVBL.",
+ "to": "2026-12-12T10:00Z",
+ "type": "N",
+ "upper": ""
+}

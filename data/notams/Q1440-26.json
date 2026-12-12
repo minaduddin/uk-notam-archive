@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.65,
+  0.55
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-12T05:44Z",
+ "from": "2026-12-14T00:00Z",
+ "id": "Q1440/26",
+ "loc": [
+  "EGYM"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Marham aerodrome operating hours for December vary daily, with closures on several days, at EGYM.",
+ "summary_of": "2fd3fcc23d0d",
+ "text": "MARHAM AD OPR HOURS\n14 DEC 0745-1230\n15 DEC 1030-1745\n16 DEC 1115-1745\n17 DEC 1115-1745\n18 DEC 0845-1230\n19 DEC CLOSED\n20 DEC 1015-1145\n21 DEC 1045-1215\n22-26 DEC CLOSED\n27 DEC 0855-1025\n28 DEC CLOSED\n29 DEC 1430-1600\n30-31 DEC CLOSED",
+ "to": "2026-12-31T23:59Z",
+ "type": "N",
+ "upper": ""
+}

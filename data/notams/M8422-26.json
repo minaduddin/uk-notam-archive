@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.6667,
+  0.1
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-12T05:44Z",
+ "from": "2026-12-14T12:00Z",
+ "id": "M8422/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "FL100",
+ "q": "RDCA",
+ "radius": 72,
+ "removed": null,
+ "sched": "",
+ "summary": "Central Complex danger areas EGD613 activated from 10,000 ft to 66,000 ft, near EGPX.",
+ "summary_of": "857581a670a1",
+ "text": "THE FOLLOWING CENTRAL COMPLEX DANGER AREAS ARE ACTIVATED:\nEGD613A 1200-1330 FL100-FL660\nEGD613A 1530-1830 FL100-FL660\nEGD613B 1200-1330 FL100-FL660\nEGD613B 1530-1830 FL100-FL660\nEGD613C 1200-1330 FL100-FL660\nEGD613C 1530-1830 FL100-FL660\nEGD613D 1200-1330 FL100-FL660\nEGD613D 1530-1830 FL100-FL660",
+ "to": "2026-12-14T18:30Z",
+ "type": "N",
+ "upper": "FL660"
+}

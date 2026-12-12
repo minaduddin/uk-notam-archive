@@ -1,0 +1,25 @@
+{
+ "coord": [
+  58.2167,
+  -6.3333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-12T05:44Z",
+ "from": "2026-12-14T09:45Z",
+ "id": "I8426/26",
+ "loc": [
+  "EGPO"
+ ],
+ "lower": "",
+ "q": "STXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Air traffic control phone numbers at EGPO are unavailable due to maintenance, and alternative numbers are in use.",
+ "summary_of": "8e4fb94eefd4",
+ "text": "ATC PHONE NUMBERS NOT AVBL DUE MAINT. ALTERNATE NUMBERS IN USE: \n01851 281134 (AIRPORT SWITCHBOARD)\n01851 281138 (ATIS)\n01851 281136 (ATC ASSISTANT)\n01851 281137 (ATC ATCO)",
+ "to": "2026-12-14T13:45Z",
+ "type": "N",
+ "upper": ""
+}

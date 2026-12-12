@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6333,
+  -2.0667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-12T05:44Z",
+ "from": "2026-12-14T16:32Z",
+ "id": "L7733/26",
+ "loc": [
+  "EGBP"
+ ],
+ "lower": "",
+ "q": "ACCS",
+ "radius": 12,
+ "removed": null,
+ "sched": "",
+ "summary": "Temporary Class D control zone (CTR 2) at EGBP, surface to 5,000 ft above sea level, controlled by Brize Norton and Kemble.",
+ "summary_of": "e7ba5a8ba96f",
+ "text": "TEMPO CTR (CTR 2) CLASS D INSTALLED WI AREA BOUNDED BY: \n514117N 0020916W - 514028N 0020214W - 513928N 0015338W - \n513840N 0014648W - 513519N 0014558W - 513208N 0021806W - \n513217N 0021925W - 514016N 0022132W - 514117N 0020916W. \nSFC/5000FT AMSL. CONTROLLING AUTHORITIES: BRIZE NORTON ATC/KEMBLE \nAFIS. AR-2026-11659/07.",
+ "to": "2026-12-14T17:30Z",
+ "type": "N",
+ "upper": ""
+}

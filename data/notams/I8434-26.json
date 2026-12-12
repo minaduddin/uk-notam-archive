@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.65,
+  -6.2167
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-12T05:44Z",
+ "from": "2026-12-18T09:30Z",
+ "id": "I8434/26",
+ "loc": [
+  "EGAA"
+ ],
+ "lower": "",
+ "q": "MRLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 07/25 unavailable for landings at EGAA; runway 25 available for departures via Bravo taxiway.",
+ "summary_of": "c06871c4403a",
+ "text": "RWY 07/25 NOT AVBL FOR LANDING TFC. RWY 25 AVBL FOR DEPARTURES \nVIA BRAVO TWY.",
+ "to": "2026-12-18T12:30Z",
+ "type": "N",
+ "upper": ""
+}

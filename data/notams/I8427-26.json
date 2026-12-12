@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.4667,
+  -5.4
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-12T05:44Z",
+ "from": "2026-12-12T15:00Z",
+ "id": "I8427/26",
+ "loc": [
+  "EGEO"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGEO closed to fixed-wing aircraft due to an event; runway 01/19 unavailable, emergency helicopter operations permitted.",
+ "summary_of": "c712eb9f7838",
+ "text": "AD CLSD TO ALL FIXED WING ACFT DUE EVENT, OUT OF HOURS PERMITS \nSUSPENDED EXC EMERG SERVICES HEL OPS. RWY 01/19 NOT AVBL. EMERG SER \nHEL OPS PERMITTED TO/FM H3/H4 VIA WEST ONLY. PRIOR COORDINATION WITH \nAD OPR REQUIRED",
+ "to": "2026-12-12T23:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4667,
+  -2.55
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-12T05:44Z",
+ "from": "2026-12-14T10:00Z",
+ "id": "H8093/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Swarm of 25 drones within 0.06 nautical miles of Speedwell, Bristol, up to 165 feet above ground.",
+ "summary_of": "90dd17f84b55",
+ "text": "UAS SWARM OPR WI 0.06NM RADIUS OF 512803N 0023254W (SPEEDWELL, \nBRISTOL). SWARM MADE UP OF 25 UAS. MAX HGT 165FT AGL. FOR INFO\n07400 661129 / 07752 050515. AR-2026-11660/01.",
+ "to": "2026-12-14T16:15Z",
+ "type": "N",
+ "upper": "400FT AMSL"
+}

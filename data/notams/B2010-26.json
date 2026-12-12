@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.8,
+  -2.6667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-12T05:44Z",
+ "from": "2026-12-18T08:45Z",
+ "id": "B2010/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "SELC",
+ "radius": 40,
+ "removed": null,
+ "sched": "",
+ "summary": "Shawbury lower airspace radar service closed.",
+ "summary_of": "f5558c3d8461",
+ "text": "SHAWBURY LOWER AIRSPACE RADAR SERVICE CLSD",
+ "to": "2027-01-04T10:30Z",
+ "type": "N",
+ "upper": ""
+}

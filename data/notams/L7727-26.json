@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.9,
+  -2.1167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-12T05:44Z",
+ "from": "2026-12-15T08:00Z",
+ "id": "L7727/26",
+ "loc": [
+  "EGBJ"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "0800-1800",
+ "summary": "Crane up to 89 ft above ground at EGBJ, daily from 0800 to 1800.",
+ "summary_of": "c5e37e52bda6",
+ "text": "CRANE OPR PSN 515357N 0020719W (CHELTENHMAM) MAX HGT 89FT AGL / \n190FT\nAMSL",
+ "to": "2026-12-19T18:00Z",
+ "type": "N",
+ "upper": ""
+}

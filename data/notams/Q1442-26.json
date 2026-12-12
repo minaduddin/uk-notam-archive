@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-12T05:44Z",
+ "from": "2026-12-14T09:00Z",
+ "id": "Q1442/26",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Caution: hazardous cargo on Papa, and parking spot Golf South and fire training pit closed, at EGUL.",
+ "summary_of": "ce8b8f1aa70a",
+ "text": "CAUTION: HAZARDOUS CARGO ON PAPA, PARKING SPOT GOLF SOUTH AND \nFIRE DEPARTMENT TRAINING PIT CLSD.",
+ "to": "2026-12-14T15:00Z",
+ "type": "N",
+ "upper": ""
+}

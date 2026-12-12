@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.5833,
+  -2.7833
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-12T05:44Z",
+ "from": "2026-12-11T16:17Z",
+ "id": "B2024/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "",
+ "q": "AFXX",
+ "radius": 999,
+ "removed": null,
+ "sched": "",
+ "summary": "Visual reporting point Lussa Loch has been removed.",
+ "summary_of": "90cf3ae3774a",
+ "text": "VISUAL REPORTING POINT LUSSA LOCH REMOVED.\nUK VISUAL REPORTING POINTS DATASET REFERS.",
+ "to": "PERM",
+ "type": "N",
+ "upper": ""
+}

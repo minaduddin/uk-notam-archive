@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.0333,
+  -1.6833
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-12T05:44Z",
+ "from": "2026-12-11T23:30Z",
+ "id": "I8424/26",
+ "loc": [
+  "EGNT"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "2330-0530",
+ "summary": "Newcastle aerodrome closed to non-scheduled traffic overnight, with air traffic control managing planned movements.",
+ "summary_of": "2dda9ca9daa6",
+ "text": "AD CLSD TO NON-SCHEDULED TFC. ATS SHALL BE TACTICALLY MANAGED TO \nACCOMMODATE PLANNED MOVEMENTS. BASED TFC OFF SCHEDULE WILL BE \nACCEPTED. NEWCASTLE CTA/CTR/ATZ REMAINS ACTIVE. OVERFLYING ACFT \nREQUIRING A CROSSING CLEARANCE SHOULD FILE A FLIGHTPLAN.",
+ "to": "2026-12-13T05:30Z",
+ "type": "N",
+ "upper": ""
+}

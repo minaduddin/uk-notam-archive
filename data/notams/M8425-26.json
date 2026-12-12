@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.8,
+  0.6
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-12T05:44Z",
+ "from": "2026-12-14T13:30Z",
+ "id": "M8425/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "FL245",
+ "q": "RMCA",
+ "radius": 44,
+ "removed": null,
+ "sched": "",
+ "summary": "East Anglian military training areas activated between 24,500 ft and 66,000 ft, near EGTT.",
+ "summary_of": "8a177bcea7b6",
+ "text": "THE FOLLOWING EAST ANGLIAN MILITARY TRAINING AREAS ACTIVATED:\nEAMTA (LOW) 1330-1445 FL245-FL285\nEAMTA (HIGH) 1330-1445 FL285-FL660",
+ "to": "2026-12-14T14:45Z",
+ "type": "N",
+ "upper": "FL660"
+}

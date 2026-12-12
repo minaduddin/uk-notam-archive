@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.4833,
+  -4.55
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-12T05:44Z",
+ "from": "2026-12-18T22:00Z",
+ "id": "I7796/26",
+ "loc": [
+  "EGPK"
+ ],
+ "lower": "",
+ "q": "SPLT",
+ "radius": 16,
+ "removed": null,
+ "sched": "2200-0700",
+ "summary": "Overnight reduced flow rate at Prestwick Airport radar due to a single controller, so alternate-airport users may face delays.",
+ "summary_of": "7a81b93d4548",
+ "text": "PRESTWICK RADAR OPR REDUCED FLOW RATE DUE TO SINGLE ATC \nCONTROLLER. ACFT WISHING TO USE PRESTWICK AS AN ALTN COULD \nEXPERIENCE DELAYS. ALL ACFT INBD TO PRESTWICK ARE TO MONITOR 121.5 \nAS MANDATED",
+ "to": "2026-12-28T07:00Z",
+ "type": "N",
+ "upper": ""
+}
