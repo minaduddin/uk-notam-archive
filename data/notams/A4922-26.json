@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.3333,
+  -2.85
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-12T21:57Z",
+ "from": "2026-12-12T23:59Z",
+ "id": "A4922/26",
+ "loc": [
+  "EGGP"
+ ],
+ "lower": "",
+ "q": "PILT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Instrument training and circuit flying unavailable at EGGP due to staff shortage.",
+ "summary_of": "8fd067f2177b",
+ "text": "IFR TRAINING AND CIRCUITS NOT AVBL DUE STAFF SHORTAGE.",
+ "to": "2026-12-13T23:59Z",
+ "type": "N",
+ "upper": ""
+}

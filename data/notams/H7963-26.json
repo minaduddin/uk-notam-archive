@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4833,
+  -2.5833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-12T21:57Z",
+ "from": "2026-12-19T16:00Z",
+ "id": "H7963/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "1600-2100",
+ "summary": "Drone swarm of 800 drones within 0.1 nautical miles of Ashley Down, Bristol, up to 400 ft above ground level, 4pm to 9pm.",
+ "summary_of": "d0f9bd375526",
+ "text": "UAS SWARM OPR WI 0.1NM RADIUS OF 512838N 0023503W (ASHLEY DOWN,\nBRISTOL). SWARM MADE UP OF 800 UAS. MAX HGT 400FT AGL. FOR INFO\n07915 311799. AR-2026-11470/01.",
+ "to": "2026-12-20T21:00Z",
+ "type": "N",
+ "upper": "600FT AMSL"
+}

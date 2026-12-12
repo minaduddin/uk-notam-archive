@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.9,
+  -2.1333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-12T21:57Z",
+ "from": "2026-12-19T08:00Z",
+ "id": "L7627/26",
+ "loc": [
+  "EGBJ"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "0800-1800",
+ "summary": "Crane operating within 1 nautical mile of Cheltenham, up to 98 ft above ground level, 8am to 6pm.",
+ "summary_of": "7731ccbe5266",
+ "text": "CRANE OPR 515404N 0020751W (CHELTENHAM). MAX HGT 98FT AGL/199FT \nAMSL",
+ "to": "2027-03-19T18:00Z",
+ "type": "N",
+ "upper": ""
+}

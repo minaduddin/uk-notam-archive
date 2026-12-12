@@ -1,0 +1,25 @@
+{
+ "coord": [
+  58.95,
+  -2.9
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-12T21:57Z",
+ "from": "2026-12-12T20:41Z",
+ "id": "I8460/26",
+ "loc": [
+  "EGPA"
+ ],
+ "lower": "",
+ "q": "AZCA",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Kirkwall aerodrome traffic zone active with an extra hour of operation; prior permission still required.",
+ "summary_of": "d3c71595b018",
+ "text": "KIRKWALL ATZ ACTIVE. AFIS/AD/ATIS/MET/FIRE AND RESCUE CAT 3/\nADDITIONAL HR OF OPR. AD REMAINS STRICTLY PPR.",
+ "to": "2026-12-12T23:30Z",
+ "type": "N",
+ "upper": ""
+}

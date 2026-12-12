@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.4333,
+  -2.9667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-12T21:57Z",
+ "from": "2026-12-19T11:30Z",
+ "id": "A4810/26",
+ "loc": [
+  "EGGP"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone operation within 0.2 nautical miles of Anfield, Liverpool, up to 500 ft above ground level.",
+ "summary_of": "a604fbe6f9a5",
+ "text": "UAS OPR WI 0.2NM RADIUS OF 532557N 0025733W (ANFIELD, LIVERPOOL).\nMAX HGT 500FT AGL. FOR INFO 01992 924779. AR-2026-11360/01.",
+ "to": "2026-12-19T21:30Z",
+ "type": "N",
+ "upper": "700FT AMSL"
+}

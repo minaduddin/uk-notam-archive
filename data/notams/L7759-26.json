@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.0667,
+  -0.6167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-12T21:57Z",
+ "from": "2026-12-13T09:00Z",
+ "id": "L7759/26",
+ "loc": [
+  "EGTC"
+ ],
+ "lower": "",
+ "q": "FFCG",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome fire cover at EGTC downgraded to category 2.",
+ "summary_of": "2bf901129082",
+ "text": "RFFS DOWNGRADED TO CAT 2.",
+ "to": "2026-12-13T16:45Z",
+ "type": "N",
+ "upper": ""
+}

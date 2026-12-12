@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.7667,
+  -0.3
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-12T21:57Z",
+ "from": "2026-12-19T14:00Z",
+ "id": "H7683/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone swarm of 250 drones within 0.1 nautical miles of Stoneferry, Kingston upon Hull, up to 400 ft above ground level.",
+ "summary_of": "20911b8e3444",
+ "text": "UAS SWARM OPR WI 0.1NM RADIUS OF 534555N 0001822W (STONEFERRY, \nKINGSTON UPON HULL). SWARM MADE UP OF 250 UAS. MAX HGT 400FT AGL.\nFOR INFO 07481 557474. AR-2026-11041/01.",
+ "to": "2026-12-19T22:00Z",
+ "type": "N",
+ "upper": "500FT AMSL"
+}

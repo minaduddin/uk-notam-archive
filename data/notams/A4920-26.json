@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.35,
+  -2.2833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-12T21:57Z",
+ "from": "2026-12-13T09:00Z",
+ "id": "A4920/26",
+ "loc": [
+  "EGCC"
+ ],
+ "lower": "",
+ "q": "MRLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 05R/23L at EGCC unavailable and not in use due to a planned event.",
+ "summary_of": "8712817c4a1f",
+ "text": "RWY 05R/23L NOT AVBL AND NOT IN USE DUE PLANNED EVENT.",
+ "to": "2026-12-13T15:00Z",
+ "type": "N",
+ "upper": ""
+}

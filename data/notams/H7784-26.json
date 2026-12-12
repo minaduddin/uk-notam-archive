@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.1333,
+  -1.55
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-12T21:57Z",
+ "from": "2026-12-19T15:00Z",
+ "id": "H7784/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WOLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "1500-1830",
+ "summary": "Laser display within 1 nautical mile of Matlock, unlimited height, 3pm to 6.30pm.",
+ "summary_of": "a6bb08fa08d9",
+ "text": "LASER DISPLAY WI 1NM RADIUS OF 530812N 0013318W (MATLOCK). FOR \nINFO 07593 930383. AR-2026-11171/01.",
+ "to": "2026-12-20T18:30Z",
+ "type": "N",
+ "upper": "UNL"
+}

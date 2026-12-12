@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.6167,
+  -5.8667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-12T21:57Z",
+ "from": "2026-12-12T08:35Z",
+ "id": "I8441/26",
+ "loc": [
+  "EGAC"
+ ],
+ "lower": "",
+ "q": "MXXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Lead-off lights at A1 out of service at EGAC.",
+ "summary_of": "661f304341e0",
+ "text": "LEAD OFF LIGHTS AT A1 U/S",
+ "to": "2026-12-15T21:30Z",
+ "type": "N",
+ "upper": ""
+}

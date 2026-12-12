@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.8333,
+  -2.7667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-12T21:57Z",
+ "from": "2026-12-18T14:30Z",
+ "id": "L7761/26",
+ "loc": [
+  "EGCV"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGCV is not available to aircraft that need a licensed aerodrome, as rescue and firefighting cover is unavailable; the office is closed, but fuel is available.",
+ "summary_of": "9a28a4468675",
+ "text": "AD NOT AVBL FOR ACFT REQUIRING USE OF LICENSED AD DUE NO RFFS. \nOFFICE CLSD. FUEL AVBL.",
+ "to": "2026-12-18T16:30Z",
+ "type": "N",
+ "upper": ""
+}
