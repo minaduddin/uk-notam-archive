@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.8667,
+  -0.0833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-13T09:34Z",
+ "from": "2026-12-20T08:00Z",
+ "id": "H7895/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone activity within 0.3 nautical miles of Falmer, up to 500 ft above ground level.",
+ "summary_of": "0e3a6ef4db57",
+ "text": "UAS OPR WI 0.3NM RADIUS OF 505134N 0000450W (FALMER). MAX HGT \n500FT AGL. FOR INFO 01992 924779. AR-2026-11361/01.",
+ "to": "2026-12-20T18:00Z",
+ "type": "N",
+ "upper": "1000FT AMSL"
+}
