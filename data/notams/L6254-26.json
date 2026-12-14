@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.3167,
+  -0.85
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-14T01:19Z",
+ "from": "2026-12-20T17:00Z",
+ "id": "L6254/26",
+ "loc": [
+  "EGLK"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGLK closed; no out-of-hours flights permitted.",
+ "summary_of": "3e9a0b2ed83e",
+ "text": "AD CLSD. NO OUT OF HOURS FLIGHTS PERMITTED",
+ "to": "2026-12-20T22:00Z",
+ "type": "N",
+ "upper": ""
+}

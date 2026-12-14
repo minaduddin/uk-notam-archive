@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.2,
+  -1.6167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-14T01:19Z",
+ "from": "2026-12-13T16:26Z",
+ "id": "L7770/26",
+ "loc": [
+  "EGBW"
+ ],
+ "lower": "",
+ "q": "MRLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 05/23 closed at EGBW.",
+ "summary_of": "96b5811aa6e1",
+ "text": "RWY 05/23 CLSD",
+ "to": "2027-01-02T09:00Z",
+ "type": "N",
+ "upper": ""
+}

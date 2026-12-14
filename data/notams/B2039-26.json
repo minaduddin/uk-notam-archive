@@ -1,0 +1,26 @@
+{
+ "coord": [
+  56.55,
+  3.2167
+ ],
+ "est": false,
+ "fir": "ENXX",
+ "first_seen": "2026-12-14T01:19Z",
+ "from": "2026-12-13T10:14Z",
+ "id": "B2039/26",
+ "loc": [
+  "ENOR",
+  "EGPX"
+ ],
+ "lower": "",
+ "q": "NDAS",
+ "radius": 25,
+ "removed": null,
+ "sched": "",
+ "summary": "Ekofisk distance measuring equipment navigation aid out of service for maintenance.",
+ "summary_of": "1747bdbbddc5",
+ "text": "DME EKO/EKOFISK-L CH100X U/S, DUE MAINT",
+ "to": "2026-12-14T16:00Z",
+ "type": "N",
+ "upper": ""
+}

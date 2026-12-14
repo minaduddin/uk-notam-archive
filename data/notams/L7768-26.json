@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4,
+  -3.4333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-14T01:19Z",
+ "from": "2026-12-13T13:17Z",
+ "id": "L7768/26",
+ "loc": [
+  "EGSY"
+ ],
+ "lower": "",
+ "q": "IGAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Instrument landing system glidepath for runway 25 at EGSY unavailable.",
+ "summary_of": "1b3dbf465a95",
+ "text": "GLIDEPATH ILS RWY 25 U/S",
+ "to": "2026-12-20T17:00Z",
+ "type": "N",
+ "upper": ""
+}

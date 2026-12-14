@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.95,
+  0.9333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-14T01:19Z",
+ "from": "2026-12-13T15:54Z",
+ "id": "C8190/26",
+ "loc": [
+  "EGMD"
+ ],
+ "lower": "",
+ "q": "ICAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Instrument landing system for runway 21 unavailable at EGMD.",
+ "summary_of": "79fa6436f5e6",
+ "text": "ILS RWY 21 NOT AVBL",
+ "to": "2027-02-13T19:00Z",
+ "type": "R",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.1167,
+  -3.0167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-14T01:19Z",
+ "from": "2026-12-15T07:25Z",
+ "id": "L7773/26",
+ "loc": [
+  "EGNR"
+ ],
+ "lower": "",
+ "q": "AZCA",
+ "radius": 9,
+ "removed": null,
+ "sched": "",
+ "summary": "Hawarden aerodrome traffic zone and radio mandatory zones activated; aerodrome and services available for pre-booked traffic only.",
+ "summary_of": "3435ccb2b7dd",
+ "text": "HAWARDEN ATZ AND RADIO MANDATORY ZONES 1-3 ACTIVATED. AD AND ATS \nSER AVBL FOR PRE BOOKED TFC ONLY.",
+ "to": "2026-12-15T08:00Z",
+ "type": "N",
+ "upper": ""
+}

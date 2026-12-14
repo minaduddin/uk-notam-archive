@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.8333,
+  -0.3
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-14T01:19Z",
+ "from": "2026-12-14T08:00Z",
+ "id": "C8191/26",
+ "loc": [
+  "EGKA"
+ ],
+ "lower": "",
+ "q": "SPLT",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Shoreham air traffic control downgraded to air-to-ground radio only; tower available on request 1000-1800, pre-booked circuits only.",
+ "summary_of": "9bfba829077c",
+ "text": "SHOREHAM ATS DOWNGRADED TO A/G COM SER. TWR AVBL ON REQUEST BTN \n1000-1800. PRE BOOKED CIRCUITS ONLY.",
+ "to": "2026-12-14T18:00Z",
+ "type": "N",
+ "upper": ""
+}

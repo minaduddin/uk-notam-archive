@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6667,
+  -2.05
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-14T01:19Z",
+ "from": "2026-12-14T07:30Z",
+ "id": "L7765/26",
+ "loc": [
+  "EGBP"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGBP open.",
+ "summary_of": "9340ec5bd0df",
+ "text": "AD OPEN",
+ "to": "2026-12-14T09:00Z",
+ "type": "N",
+ "upper": ""
+}

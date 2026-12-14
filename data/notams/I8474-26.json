@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.4833,
+  -4.55
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-14T01:19Z",
+ "from": "2026-12-15T02:00Z",
+ "id": "I8474/26",
+ "loc": [
+  "EGPK"
+ ],
+ "lower": "",
+ "q": "AECD",
+ "radius": 16,
+ "removed": null,
+ "sched": "",
+ "summary": "Prestwick controlled airspace and airport traffic zone deactivated; air traffic services unavailable due to controller breaks.",
+ "summary_of": "13a622d5a8bf",
+ "text": "PRESTWICK CTA/CTR/ATZ DEACTIVATED.  ATS NOT AVBL DUE TO CONTROLLER\nBREAKS. PILOTS TRANSITTING THE AREA ARE ADVISED TO MONITOR \nCH129.455.",
+ "to": "2026-12-15T03:00Z",
+ "type": "N",
+ "upper": ""
+}
