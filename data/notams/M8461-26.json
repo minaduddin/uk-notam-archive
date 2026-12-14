@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.2667,
+  -5.8167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-15T18:45Z",
+ "id": "M8461/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "FL195",
+ "q": "RMCA",
+ "radius": 124,
+ "removed": null,
+ "sched": "",
+ "summary": "Temporary reserved area TRA 001 activated, flight level 195 to 245.",
+ "summary_of": "e473c2f6eedc",
+ "text": "TRA 001 ACTIVATED",
+ "to": "2026-12-15T19:45Z",
+ "type": "N",
+ "upper": "FL245"
+}

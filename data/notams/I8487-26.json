@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.5167,
+  -4.6
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-15T01:30Z",
+ "id": "I8487/26",
+ "loc": [
+  "EGPK"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "TUE 0130-0900 1700-2359, WED 0000-0900 1700-2359, THU 0000-0330 \n1430-2200, FRI 0200- 0330, SAT 0200-0330, SUN 0230-0330",
+ "summary": "EGPK stands available for refuelling and departure to diverted passenger flights at set times, but no passenger handling or terminal services.",
+ "summary_of": "a651c2959fbb",
+ "text": "COMMERCIAL PASSENGER AIRCRAFT DIVERSION: AIRCRAFT STANDS AVBL FOR\nFUEL AND GO. HOWEVER, NO PASSENGER HANDLING OR TERMINAL BUILDING \nSERVICE AVBL",
+ "to": "2026-12-20T03:30Z",
+ "type": "N",
+ "upper": ""
+}

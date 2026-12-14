@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6667,
+  -2.05
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-14T16:00Z",
+ "id": "L7784/26",
+ "loc": [
+  "EGBP"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGBP open for scheduled movements only.",
+ "summary_of": "48c0102655dc",
+ "text": "AD OPEN FOR SCHEDULED MOVEMENTS ONLY",
+ "to": "2026-12-14T18:45Z",
+ "type": "N",
+ "upper": ""
+}

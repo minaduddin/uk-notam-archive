@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.3667,
+  0.4833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-14T05:27Z",
+ "id": "Q1468/26",
+ "loc": [
+  "EGUN"
+ ],
+ "lower": "",
+ "q": "MHXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aircrew caution: arresting gear marker unserviceable on runway 10/28 at EGUN.",
+ "summary_of": "07970b280509",
+ "text": "AIRCREW CAUTION: RWY 10/28 ARRESTING GEAR MARKER U/S AT THE \nFOLLOWING COORDINATES: \n522150.73N 0002829.51E AND 522147.44N 0002828.18E.",
+ "to": "2026-12-15T23:59Z",
+ "type": "N",
+ "upper": ""
+}

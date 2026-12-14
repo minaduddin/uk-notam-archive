@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.0333,
+  -0.5167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-17T12:05Z",
+ "id": "Q1483/26",
+ "loc": [
+  "EGYD"
+ ],
+ "lower": "SFC",
+ "q": "WALW",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Military aircraft flypasts within 1 nautical mile of RAF Cranwell, up to 250ft above ground level, at EGYD.",
+ "summary_of": "6703d8e3875f",
+ "text": "MIL ACFT FLYPAST WITHIN 1NM RADIUS OF 530213N 0003038W \n(RAF CRANWELL). MAX HGT 250FT AGL/1000FT AMSL. \nFOR INFO CTC 01400 267377.",
+ "to": "2026-12-17T12:25Z",
+ "type": "N",
+ "upper": "1000FT AMSL"
+}

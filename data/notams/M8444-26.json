@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.6667,
+  0.1
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-14T15:30Z",
+ "id": "M8444/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "FL100",
+ "q": "RDCA",
+ "radius": 72,
+ "removed": null,
+ "sched": "",
+ "summary": "Central Complex danger areas EGD613A to EGD613D activated, from flight level 100 to flight level 660.",
+ "summary_of": "00aca240417c",
+ "text": "THE FOLLOWING CENTRAL COMPLEX DANGER AREAS ARE ACTIVATED:\nEGD613A 1530-1830 FL100-FL660\nEGD613B 1530-1830 FL100-FL660\nEGD613C 1530-1830 FL100-FL660\nEGD613D 1530-1830 FL100-FL660",
+ "to": "2026-12-14T18:30Z",
+ "type": "N",
+ "upper": "FL660"
+}

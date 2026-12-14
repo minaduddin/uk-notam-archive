@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.4667,
+  -2.3833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-14T08:25Z",
+ "id": "L7778/26",
+ "loc": [
+  "EGCB"
+ ],
+ "lower": "",
+ "q": "FULT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Jet A1 aviation fuel bowser on airport side at EGCB unserviceable; fuel still available at the heliport.",
+ "summary_of": "389ea12110b5",
+ "text": "JET A1 BOWSER (AIRPORT SIDE) U/S. JET A1 STILL AVBL AT HELIPORT.",
+ "to": "2026-12-18T16:00Z",
+ "type": "R",
+ "upper": ""
+}

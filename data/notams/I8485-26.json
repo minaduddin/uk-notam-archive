@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.0167,
+  -7.45
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-14T10:30Z",
+ "id": "I8485/26",
+ "loc": [
+  "EGPR"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome at EGPR has revised opening hours: Monday to Friday 1300 to 1530, Saturday 0915 to 1200.",
+ "summary_of": "ba13c5cdb730",
+ "text": "AD REVISED OPENING HOURS\nMON - FRI 1300-1530\nSAT - 0915 - 1200",
+ "to": "2026-12-19T15:30Z",
+ "type": "N",
+ "upper": ""
+}

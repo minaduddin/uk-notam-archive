@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.7833,
+  -1.2167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-14T10:54Z",
+ "id": "L7781/26",
+ "loc": [
+  "EGCJ"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway L1 closed at aerodrome EGCJ.",
+ "summary_of": "1240081f8f3d",
+ "text": "TWY L1 CLSD",
+ "to": "2027-02-14T17:00Z",
+ "type": "N",
+ "upper": ""
+}

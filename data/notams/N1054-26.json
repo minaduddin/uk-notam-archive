@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5,
+  -0.1
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-18T00:00Z",
+ "id": "N1054/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Lit crane up to 288ft above ground level at Bankside, Borough of London, within the Thames Valley avoidance area, day and night.",
+ "summary_of": "081d4152d107",
+ "text": "LIT CRANE AT PSN 512957N 0000547W (BANKSIDE, BOROUGH OF LONDON)\nIN LOW FLYING AREA THAMES VALLEY AVOIDANCE AREA DAY AND NIGHT\nHGT 288FT AGL 388FT AMSL. 26/12/086/LFC",
+ "to": "2027-03-13T23:59Z",
+ "type": "N",
+ "upper": ""
+}

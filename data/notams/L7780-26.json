@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.5167,
+  -2.2667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-17T17:00Z",
+ "id": "L7780/26",
+ "loc": [
+  "EGBO"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGBO closed, and night flying is not available.",
+ "summary_of": "9876d67d98ae",
+ "text": "AD CLSD. NIGHT FLYING NOT AVBL",
+ "to": "2026-12-17T21:00Z",
+ "type": "N",
+ "upper": ""
+}

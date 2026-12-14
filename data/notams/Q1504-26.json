@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.3,
+  -1.5333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-14T15:12Z",
+ "id": "Q1504/26",
+ "loc": [
+  "EGXE"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGXE closed, with a 5 nautical mile radius affected.",
+ "summary_of": "70b650e5a977",
+ "text": "AD CLSD",
+ "to": "2026-12-14T18:00Z",
+ "type": "N",
+ "upper": ""
+}

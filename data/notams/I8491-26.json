@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.4833,
+  -3.0667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-15T07:00Z",
+ "id": "I8491/26",
+ "loc": [
+  "EGPN"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "0700-2000",
+ "summary": "Lit mobile crane up to 115 feet above ground near Dundee Airport, from 0700 to 2000.",
+ "summary_of": "4e2aca94f023",
+ "text": "LIT MOBILE CRANE PSN 562839N 0030407W (318 DEG MAG 3841M FM \nDUNDEE ARP) MAX HGT 115FT AGL/268FT AMSL",
+ "to": "2027-03-14T20:00Z",
+ "type": "N",
+ "upper": ""
+}

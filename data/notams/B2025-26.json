@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.45,
+  -3.2833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-15T11:30Z",
+ "id": "B2025/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "SELC",
+ "radius": 80,
+ "removed": null,
+ "sched": "",
+ "summary": "Plymouth Military lower airspace radar services east and west closed, with crossing service provided by Swanwick Military.",
+ "summary_of": "d42ab4570b70",
+ "text": "PLYMOUTH MIL LOWER AIRSPACE RADAR SER EAST AND WEST CLSD.\nSPECIAL USE AIRSPACE CROSSING SER PROVIDED BY SWANWICK MIL.",
+ "to": "2026-12-15T17:00Z",
+ "type": "N",
+ "upper": ""
+}

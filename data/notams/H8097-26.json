@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.25,
+  0.3333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-15T08:00Z",
+ "id": "H8097/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WCLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "0800-1600",
+ "summary": "Kite flying within 1 nautical mile of Chapel St Leonards, up to 3,000 feet above ground.",
+ "summary_of": "98e336cfad4c",
+ "text": "KITE FLYING WI 1NM RADIUS OF 531455N 0001951E (CHAPEL ST\nLEONARDS). MAX HGT 3000FT AGL. FOR INFO 07867 520530 / 07872\n935741. AR-2026-11662/01.",
+ "to": "2026-12-16T16:00Z",
+ "type": "N",
+ "upper": "3100FT AMSL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  58.4667,
+  -3.1
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-14T11:30Z",
+ "id": "I8489/26",
+ "loc": [
+  "EGPC"
+ ],
+ "lower": "",
+ "q": "POCH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Minimum altitude for the runway 13 VOR/DME instrument approach at EGPC rises from 480 to 490 feet.",
+ "summary_of": "7dd09194f56f",
+ "text": "INSTRUMENT APPROACH CHART VOR/DME RWY 13 INCREASE OCA(OCH)\nWITH DME CAT A-D FROM 480(366) TO 490(376). \nUK AIP AD 2.EGPC-8-2 REFERS.",
+ "to": "PERM",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.5,
+  -0.5833
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-15T10:00Z",
+ "id": "M8478/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "SFC",
+ "q": "RDCA",
+ "radius": 32,
+ "removed": null,
+ "sched": "",
+ "summary": "Druridge Bay danger areas EGD513A, EGD513B and EGD513C activated, up to 23,000ft, near EGPX.",
+ "summary_of": "28074e19b652",
+ "text": "THE FOLLOWING DRURIDGE BAY DANGER AREAS ARE ACTIVATED:\nEGD513A 1000-1130 SFC-FL230\nEGD513A 1130-1300 SFC-FL230\nEGD513A 1300-1430 SFC-FL230\nEGD513B 1000-1130 SFC-FL230\nEGD513B 1130-1300 SFC-FL230\nEGD513B 1300-1430 SFC-FL230\nEGD513C 1000-1130 SFC-FL100\nEGD513C 1130-1300 SFC-FL100\nEGD513C 1300-1430 SFC-FL100",
+ "to": "2026-12-15T14:30Z",
+ "type": "N",
+ "upper": "FL230"
+}

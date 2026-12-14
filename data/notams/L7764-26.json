@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.5,
+  1.05
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-21T09:00Z",
+ "id": "L7764/26",
+ "loc": [
+  "EGSV"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "EGSV not available to aircraft needing a licensed aerodrome, as rescue and firefighting cover and Buckenham radio are not always available.",
+ "summary_of": "0638d3d19a1f",
+ "text": "AD NOT AVBL TO ACFT REQUIRING THE USE OF A LICENSED AD DUE RFFS \nNOT\nALWAYS AVBL. BUCKENHAM RADIO NOT ALWAYS AVBL.",
+ "to": "2027-01-02T16:30Z",
+ "type": "N",
+ "upper": ""
+}

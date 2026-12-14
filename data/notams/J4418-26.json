@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5,
+  -0.1
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-21T09:00Z",
+ "id": "J4418/26",
+ "loc": [
+  "EGLC"
+ ],
+ "lower": "SFC",
+ "q": "RDCA",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Temporary danger area EGD196A activated up to 450 feet above sea level at EGLC, with drone operations confined within it.",
+ "summary_of": "8ccc106c2263",
+ "text": "TEMPO DANGER AREA (TDA) EGD196A ACTIVATED. AIP SUP 134/2026\nREFERS. BEYOND VISUAL LINE OF SIGHT UAS OPS CONTAINED WHOLLY WI\nTHE TDA. EMERG SVC AND MIL OPS REQUIRING IMMEDIATE ACCESS TO THE\nTDA SHOULD CONTACT HEATHROW RADAR ON FREQ 125.625MHZ. FOR OTHER\nCREWED ACFT OR VISUAL LINE OF SIGHT OPS ACCESS, CONTACT THE\nOPERATOR 72 HOURS PRIOR TO OPS COMMENCING ON 01332 319137 OR VIA\nEMAIL FLIGHTOPS.UK(AT)MATTERNET.COM. AR-2026-4899/67.",
+ "to": "2026-12-21T16:00Z",
+ "type": "N",
+ "upper": "450FT AMSL"
+}

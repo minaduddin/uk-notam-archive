@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.25,
+  -4.5333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-14T08:03Z",
+ "id": "Q1471/26",
+ "loc": [
+  "EGOV"
+ ],
+ "lower": "",
+ "q": "NNAS",
+ "radius": 25,
+ "removed": null,
+ "sched": "",
+ "summary": "Valley tactical air navigation beacon, channel 21X, frequency 108.4 MHz, unserviceable at EGOV.",
+ "summary_of": "140b326a5c79",
+ "text": "TACAN VLY/VALLEY CH21X FREQ 108.4MHZ U/S",
+ "to": "2027-01-14T23:59Z",
+ "type": "N",
+ "upper": ""
+}

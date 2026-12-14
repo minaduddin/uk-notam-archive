@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.3667,
+  -2.8667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-14T08:03Z",
+ "id": "Q1469/26",
+ "loc": [
+  "EGQL"
+ ],
+ "lower": "",
+ "q": "MRLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 08 not available for landings or take-offs after sunset at EGQL, as lighting is below required standard.",
+ "summary_of": "d2af09fe5245",
+ "text": "RWY 08 NOT AVBL FOR ARR AND DEPS POST SUNSET DUE ALL LANDING AREA\nLGT BELOW STD REQUIRED FOR REGULATORY COMPLIANCE FOR NIGHT TIME\nUSAGE.",
+ "to": "2027-02-07T19:00Z",
+ "type": "R",
+ "upper": ""
+}

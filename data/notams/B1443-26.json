@@ -1,0 +1,26 @@
+{
+ "coord": [
+  54.3167,
+  2.9333
+ ],
+ "est": false,
+ "fir": "EHXX",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-14T11:56Z",
+ "id": "B1443/26",
+ "loc": [
+  "EHAA",
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "XXLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Helideck closed on offshore installation EHDV (D15-FA-1), referenced to EHAA and EGTT.",
+ "summary_of": "f20af290603e",
+ "text": "HELIDECK CLSD ON OFFSHORE INSTALLATION EHDV(D15-FA-1).\nREF AIP ENR 2.2 PARA 6.2.3.",
+ "to": "2027-03-13T23:59Z",
+ "type": "N",
+ "upper": ""
+}

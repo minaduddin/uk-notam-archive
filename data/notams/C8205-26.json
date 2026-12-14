@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.7833,
+  -1.85
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-18T22:00Z",
+ "id": "C8205/26",
+ "loc": [
+  "EGHH"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome closed at EGHH.",
+ "summary_of": "8c736398327b",
+ "text": "AD CLOSED",
+ "to": "2026-12-19T01:00Z",
+ "type": "N",
+ "upper": ""
+}

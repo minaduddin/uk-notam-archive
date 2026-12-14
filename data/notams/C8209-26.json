@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4667,
+  0.15
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-16T16:15Z",
+ "id": "C8209/26",
+ "loc": [
+  "EGLC"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 2,
+ "removed": null,
+ "sched": "1615-1630",
+ "summary": "Model rocket firing within 1 nautical mile of Bexleyheath, surface to 700 feet above sea level, subject to air traffic control clearance.",
+ "summary_of": "dca63afbb840",
+ "text": "MODEL ROCKET FIRING WI 1NM RADIUS OF 512739N 0000837E \n(BEXLEYHEATH). LAUNCH SUBJ ATC CLR. FOR INFO 07908 803999. \nAR-2026-11353/01.",
+ "to": "2026-12-17T16:30Z",
+ "type": "N",
+ "upper": "700FT AMSL"
+}

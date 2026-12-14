@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.3667,
+  0.4667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-14T11:54Z",
+ "id": "Q1495/26",
+ "loc": [
+  "EGUN"
+ ],
+ "lower": "",
+ "q": "OLAS",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Obstacle light unserviceable on runway 28/10 north-west and south-west barrier shacks at Mildenhall Aerodrome.",
+ "summary_of": "e7db2a7bd597",
+ "text": "OBST LGT U/S RWY 28/10 NW AND SW BARRIER SHACKS (MILDENHALL AD) \nPSN 522146.4N 0002827.8E (9.06 FT AGL, 34.02 FT AMSL)  \n522151.8N 0002829.8E (10.83 FT AGL, 32.78 FT AMSL)",
+ "to": "2026-12-28T23:59Z",
+ "type": "N",
+ "upper": ""
+}

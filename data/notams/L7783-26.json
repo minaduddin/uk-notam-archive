@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.9333,
+  -2.6667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-16T07:30Z",
+ "id": "L7783/26",
+ "loc": [
+  "EGHG"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "0730-1730",
+ "summary": "Crane operating near Yeovil Westland, maximum height 140 ft above ground (300 ft above sea level), daily 0730-1730.",
+ "summary_of": "fb3ae53f8c13",
+ "text": "CRANE OPR 505603N 0024006W (226 DEG MAG / 0.5NM FM YEOVIL WESTLAND\nARP) MAX HGT 140FT AGL / 300FT AMSL",
+ "to": "2026-12-17T17:30Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.65,
+  -6.35
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-15T18:45Z",
+ "id": "H8098/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "FL180",
+ "q": "WFLW",
+ "radius": 62,
+ "removed": null,
+ "sched": "",
+ "summary": "Air-to-air refuelling in area 12 at EGTT, between flight level 180 and flight level 210.",
+ "summary_of": "d579f0620e85",
+ "text": "AAR WILL TAKE PLACE IN AREA 12",
+ "to": "2026-12-15T19:45Z",
+ "type": "N",
+ "upper": "FL210"
+}

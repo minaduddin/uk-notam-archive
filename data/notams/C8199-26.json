@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.45,
+  -1.75
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-14T09:45Z",
+ "id": "C8199/26",
+ "loc": [
+  "EGBB"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway Echo (E7) closed at EGBB.",
+ "summary_of": "c2f5aad257b3",
+ "text": "TWY ECHO (E7) CLOSURE - BFS 146/2026 REFERS",
+ "to": "2027-01-07T00:01Z",
+ "type": "N",
+ "upper": ""
+}

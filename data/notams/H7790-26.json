@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.65,
+  -2.6333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-21T12:00Z",
+ "id": "H7790/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "1200-2200",
+ "summary": "Swarm of 300 drones within 0.1 nautical miles of Chorley, up to 800 feet above sea level and 400 feet above ground.",
+ "summary_of": "7a678f35e05d",
+ "text": "UAS SWARM OPR WI 0.1NM RADIUS OF 533844N 0023745W (CHORLEY).\nSWARM MADE UP OF 300 UAS. MAX HGT 400FT AGL. \nFOR INFO 07418 557474. AR-2026-11201/01.",
+ "to": "2026-12-23T22:00Z",
+ "type": "N",
+ "upper": "800FT AMSL"
+}

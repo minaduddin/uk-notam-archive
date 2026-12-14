@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.7,
+  0.5833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-15T13:00Z",
+ "id": "M8460/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "FL245",
+ "q": "RMCA",
+ "radius": 46,
+ "removed": null,
+ "sched": "",
+ "summary": "East Anglian military training areas EAMTA low and high activated, flight level 245 to 660.",
+ "summary_of": "ddeed509e7ea",
+ "text": "THE FOLLOWING EAST ANGLIAN MILITARY TRAINING AREAS ACTIVATED:\nEAMTA (LOW) 1300-1400 FL245-FL285\nEAMTA (HIGH) 1300-1400 FL285-FL660",
+ "to": "2026-12-15T14:00Z",
+ "type": "N",
+ "upper": "FL660"
+}

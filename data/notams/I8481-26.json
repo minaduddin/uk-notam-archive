@@ -1,0 +1,25 @@
+{
+ "coord": [
+  58.2,
+  -6.35
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-14T16:18Z",
+ "from": "2026-12-14T08:35Z",
+ "id": "I8481/26",
+ "loc": [
+  "EGPO"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Crane up to 66 feet above ground south-west of Stornoway Airport, at EGPO.",
+ "summary_of": "8fc8e80c98f8",
+ "text": "CRANE OPR APRX PSN 581214N 0062032W (SW OF STORNOWAY ARP). MAX\nHGT 130FT AMSL, 66FT AGL.",
+ "to": "2026-12-14T17:30Z",
+ "type": "N",
+ "upper": ""
+}
