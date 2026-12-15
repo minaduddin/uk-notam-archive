@@ -1,0 +1,26 @@
+{
+ "coord": [
+  56.1833,
+  -2.3333
+ ],
+ "est": false,
+ "fir": "EGXX",
+ "first_seen": "2026-12-15T12:58Z",
+ "from": "2026-12-22T00:00Z",
+ "id": "B1996/26",
+ "loc": [
+  "EGPX",
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "CACF",
+ "radius": 89,
+ "removed": null,
+ "sched": "",
+ "summary": "Scottish Flight Information Service frequency 124.500 megahertz for Area H unavailable for maintenance; pilots asked to use 133.875 megahertz.",
+ "summary_of": "0ba7c0caf83b",
+ "text": "SCOTTISH FIS FREQ 124.500MHZ (AREA H) NOT AVBL DUE MAINT.\nPILOTS ARE REQ TO USE ALTN FREQ 133.875MHZ",
+ "to": "2026-12-22T01:00Z",
+ "type": "N",
+ "upper": ""
+}

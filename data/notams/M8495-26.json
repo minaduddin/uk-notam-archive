@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.9667,
+  0.9167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-15T12:58Z",
+ "from": "2026-12-16T18:00Z",
+ "id": "M8495/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "FL195",
+ "q": "RMCA",
+ "radius": 77,
+ "removed": null,
+ "sched": "",
+ "summary": "Training area TRA 003 activated, from 19,500 ft to 24,500 ft, near EGTT.",
+ "summary_of": "1baddb59866e",
+ "text": "TRA 003 ACTIVATED",
+ "to": "2026-12-16T18:30Z",
+ "type": "N",
+ "upper": "FL245"
+}

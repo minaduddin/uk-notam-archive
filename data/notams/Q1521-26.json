@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.3,
+  -1.5333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-15T12:58Z",
+ "from": "2026-12-18T09:00Z",
+ "id": "Q1521/26",
+ "loc": [
+  "EGXE"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGXE closed, within 5 nautical miles.",
+ "summary_of": "9945d5d289cc",
+ "text": "AD CLOSED",
+ "to": "2026-12-31T23:59Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-15T12:58Z",
+ "from": "2026-12-15T09:10Z",
+ "id": "Q1519/26",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway Sierra at EGUL closed from Romeo south to south of Foxtrot.",
+ "summary_of": "4fa83ed70882",
+ "text": "TAXITRAK SIERRA CLSD FROM TWY ROMEO SOUTH TO THE SOUTH OF TWY\nFOXTROT.",
+ "to": "2026-12-31T22:00Z",
+ "type": "R",
+ "upper": ""
+}

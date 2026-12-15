@@ -1,0 +1,25 @@
+{
+ "coord": [
+  58.4667,
+  -3.1
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-15T12:58Z",
+ "from": "2026-12-18T09:45Z",
+ "id": "I8511/26",
+ "loc": [
+  "EGPC"
+ ],
+ "lower": "",
+ "q": "STXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Wick telephone lines are out of service for maintenance, with temporary numbers in use.",
+ "summary_of": "bd93350af704",
+ "text": "THE FOLLOWING WICK TELEPHONE LINES U/S DUE MAINTENANCE\n01955 602215 (ADMINISTRATION)\n01955 607583 (ATC)\n01955 607579 (SATCO)\n01955 607596 (ATIS)\n01955 605946 (ADMINISTRATION)\nTEMPORARY NUMBERS\n01955 983131 (ADMINISTRATION)\n01955 983134/01955 983133 (ATC)\n01955 983130 (ATIS)",
+ "to": "2026-12-18T13:45Z",
+ "type": "N",
+ "upper": ""
+}

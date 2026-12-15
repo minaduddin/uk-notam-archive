@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.85,
+  0.7667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-15T12:58Z",
+ "from": "2026-12-16T08:00Z",
+ "id": "H8106/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WPLW",
+ "radius": 6,
+ "removed": null,
+ "sched": "0800-1600",
+ "summary": "Military exercise dropping articles within 5 nautical miles of Sculthorpe, up to 2,400 feet, daily from 0800 to 1600.",
+ "summary_of": "9904fdf70395",
+ "text": "MIL EXER DROPPING OF ARTICLES WI 5NM RADIUS OF 525053N 0004545E\n(SCULTHORPE). FOR INFO 07387 237054. AR-2026-11671/01.",
+ "to": "2026-12-17T16:00Z",
+ "type": "N",
+ "upper": "2400FT AMSL"
+}

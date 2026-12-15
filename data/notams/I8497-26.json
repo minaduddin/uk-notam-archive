@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.65,
+  -6.2167
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-15T12:58Z",
+ "from": "2026-12-18T00:00Z",
+ "id": "I8497/26",
+ "loc": [
+  "EGAA"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGAA is closed to aircraft movements while new ground lighting systems are commissioned and tested.",
+ "summary_of": "afbb21a206dd",
+ "text": "AD CLSD TO ACFT MOVEMENTS DUE COMMISSIONING AND TESTING OF NEW \nAERODROME GROUND LIGHTING SYSTEMS",
+ "to": "2026-12-18T00:30Z",
+ "type": "N",
+ "upper": ""
+}

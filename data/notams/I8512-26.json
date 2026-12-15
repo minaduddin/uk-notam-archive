@@ -1,0 +1,25 @@
+{
+ "coord": [
+  58.95,
+  -2.9
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-15T12:58Z",
+ "from": "2026-12-15T10:06Z",
+ "id": "I8512/26",
+ "loc": [
+  "EGPA"
+ ],
+ "lower": "",
+ "q": "MOXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "All stop bar lights at EGPA are out of service.",
+ "summary_of": "86d426ff5110",
+ "text": "ALL STOPBAR LIGHTS U/S",
+ "to": "2026-12-15T17:00Z",
+ "type": "N",
+ "upper": ""
+}

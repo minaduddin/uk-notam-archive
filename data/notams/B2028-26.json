@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.25,
+  -4.5333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-15T12:58Z",
+ "from": "2026-12-15T15:15Z",
+ "id": "B2028/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "SEAU",
+ "radius": 40,
+ "removed": null,
+ "sched": "",
+ "summary": "Valley lower airspace radar services unavailable at EGTT, within 40 nautical miles.",
+ "summary_of": "5f26a05c95a5",
+ "text": "VALLEY LOWER AIRSPACE RADAR SERVICES NOT AVBL",
+ "to": "2026-12-15T16:00Z",
+ "type": "N",
+ "upper": ""
+}

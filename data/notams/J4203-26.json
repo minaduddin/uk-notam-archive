@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.1833,
+  -1.8333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-15T12:58Z",
+ "from": "2026-12-21T23:00Z",
+ "id": "J4203/26",
+ "loc": [
+  "EGDM"
+ ],
+ "lower": "SFC",
+ "q": "RTCS",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Temporary restricted area within 1.5 nautical miles of Stonehenge, Wiltshire, up to 2,500 feet, applying to all aircraft including drones and balloons.",
+ "summary_of": "4ca1995abe94",
+ "text": "RESTRICTED AREA (TEMPORARY) INSTALLED (STONE HENGE, WILTSHIRE) WI \n1.5NM RADIUS OF 511044N 0014934W. APPLIES TO ALL ACFT INCLUDING ANY \nSMALL BALLOON, ANY KITE, ANY UAS AND ANY PARACHUTE INCLUDING A \nPARASCENDING PARACHUTE OR PARAMOTOR. DOES NOT APPLY TO ANY ACFT \nFLYING IN ACCORDANCE WITH EXCEPTIONS STATED IN THE BRIEFING SHEET. \nBFS 143/2026 WITH CHART, REFERS. FURTHER DETAILS WWW.NATS.AERO/AIS. \nRESTRICTION OF FLYING REGULATIONS MADE UNDER ARTICLE 239 OF THE AIR \nNAV ORDER 2016. AR-2026-10972/01.",
+ "to": "2026-12-22T11:00Z",
+ "type": "N",
+ "upper": "2500FT AMSL"
+}

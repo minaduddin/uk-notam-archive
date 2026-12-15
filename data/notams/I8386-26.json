@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.4667,
+  -5.4
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-15T12:58Z",
+ "from": "2026-12-21T16:00Z",
+ "id": "I8386/26",
+ "loc": [
+  "EGEO"
+ ],
+ "lower": "",
+ "q": "CAAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Fire and rescue radio frequency 121.6 megahertz is out of service at EGEO.",
+ "summary_of": "15a97dab6f2a",
+ "text": "RFFS FREQ 121.6 U/S",
+ "to": "2027-01-31T16:00Z",
+ "type": "N",
+ "upper": ""
+}

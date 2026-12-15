@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.15,
+  -0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-15T12:58Z",
+ "from": "2026-12-15T23:00Z",
+ "id": "A4940/26",
+ "loc": [
+  "EGKK"
+ ],
+ "lower": "",
+ "q": "MRLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 08L/26R closed between taxiway Tango and rapid exit taxiway Echo Romeo at EGKK.",
+ "summary_of": "1c87b931002e",
+ "text": "RWY 08L/26R CLSD BTN TWY TANGO AND RAPID EXIT TWY ECHO ROMEO.",
+ "to": "2026-12-16T05:00Z",
+ "type": "N",
+ "upper": ""
+}

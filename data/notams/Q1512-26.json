@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.1,
+  -0.1667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-15T12:58Z",
+ "from": "2026-12-17T13:00Z",
+ "id": "Q1512/26",
+ "loc": [
+  "EGXC"
+ ],
+ "lower": "SFC",
+ "q": "WALW",
+ "radius": 6,
+ "removed": null,
+ "sched": "",
+ "summary": "Four fast jets conducting a flypast within 5 nautical miles of Coningsby, below 524 ft above sea level.",
+ "summary_of": "d47b19d87d3c",
+ "text": "FLY PAST. FOUR FAST JET CONDUCTING FLYPAST WI 5NM RADIUS OF\n530535N 0001000W (CONINGSBY AD). ACFT MAY NOT BE ABLE TO COMPLY WITH \nRAC. PILOTS IN THE AREA REQUIRING AN UPDATE ON CURRENT ACTIVITY AND \nSTATUS SHOULD CONTACT CONINGSBY ON CH119.205 OR CTC 01526 347716 / \n01526 347443.",
+ "to": "2026-12-17T14:00Z",
+ "type": "N",
+ "upper": "524FT AMSL"
+}

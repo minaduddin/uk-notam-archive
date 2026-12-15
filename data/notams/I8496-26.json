@@ -1,0 +1,25 @@
+{
+ "coord": [
+  58.2167,
+  -6.3333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-15T12:58Z",
+ "from": "2026-12-14T16:08Z",
+ "id": "I8496/26",
+ "loc": [
+  "EGPO"
+ ],
+ "lower": "",
+ "q": "FFLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Category 6 fire and rescue cover at EGPO is not available on request.",
+ "summary_of": "91e7c142acfa",
+ "text": "RFFS CAT 6 ON REQUEST NOT AVBL.",
+ "to": "2026-12-21T19:45Z",
+ "type": "R",
+ "upper": ""
+}

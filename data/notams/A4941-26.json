@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.3333,
+  -2.85
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-15T12:58Z",
+ "from": "2026-12-15T07:44Z",
+ "id": "A4941/26",
+ "loc": [
+  "EGGP"
+ ],
+ "lower": "",
+ "q": "FMLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Wind speed sensor at runway 27 threshold out of service at EGGP; an upwind sensor is in use.",
+ "summary_of": "bf825a268dcc",
+ "text": "ANEMOMETER RWY 27 THR U/S. UPWIND ANEMOMETER IN USE.",
+ "to": "2026-12-15T21:00Z",
+ "type": "N",
+ "upper": ""
+}

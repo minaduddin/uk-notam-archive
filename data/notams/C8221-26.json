@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.7833,
+  -1.85
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-15T12:58Z",
+ "from": "2026-12-17T07:00Z",
+ "id": "C8221/26",
+ "loc": [
+  "EGHH"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "0700-0730 1850-1930 2100-2130",
+ "summary": "Aerodrome EGHH closed daily during 0700-0730, 1850-1930 and 2100-2130.",
+ "summary_of": "c4ec1450f810",
+ "text": "AD CLSD",
+ "to": "2026-12-17T21:30Z",
+ "type": "N",
+ "upper": ""
+}

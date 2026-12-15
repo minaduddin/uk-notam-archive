@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-15T12:58Z",
+ "from": "2026-12-15T11:20Z",
+ "id": "Q1527/26",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "MKLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Parking spot Golf South and fire training pit at EGUL closed due to hazardous cargo on parking spot Papa Bubble.",
+ "summary_of": "b76cf27ff14e",
+ "text": "CAUTION:PARKING SPOT GOLF SOUTH AND FIRE DEPARTMENT TRAINING\nPIT CLOSED DUE TO HAZARDOUS CARGO ON PARKING SPOT PAPA BUBBLE,",
+ "to": "2026-12-15T21:00Z",
+ "type": "N",
+ "upper": ""
+}

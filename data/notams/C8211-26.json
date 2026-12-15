@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.85,
+  -0.2833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-15T12:58Z",
+ "from": "2026-12-15T08:00Z",
+ "id": "C8211/26",
+ "loc": [
+  "EGKA"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "0800-1700",
+ "summary": "Crane up to 115 feet above ground at Shoreham-by-Sea, daily from 0800 to 1700.",
+ "summary_of": "537a0edc9175",
+ "text": "CRANE OPR PSN 505055N 0001652W (SHOREHAM-BY-SEA) MAX HGT 115FT \nAGL / 144FT AMSL",
+ "to": "2026-12-18T17:00Z",
+ "type": "N",
+ "upper": ""
+}

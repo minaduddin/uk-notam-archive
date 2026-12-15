@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.9667,
+  -2.9333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-15T12:58Z",
+ "from": "2026-12-15T10:45Z",
+ "id": "Q1525/26",
+ "loc": [
+  "EGDI"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGDI closed, within 5 nautical miles.",
+ "summary_of": "ef8a9b3136cb",
+ "text": "AD CLSD",
+ "to": "2026-12-31T23:59Z",
+ "type": "N",
+ "upper": ""
+}

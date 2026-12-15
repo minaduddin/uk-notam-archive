@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.4667,
+  -2.3833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-15T12:58Z",
+ "from": "2026-12-15T09:02Z",
+ "id": "L7802/26",
+ "loc": [
+  "EGCB"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway Bravo at EGCB is closed due to surface conditions.",
+ "summary_of": "19688fddc7d9",
+ "text": "TWY BRAVO CLSD DUE SFC COND",
+ "to": "2026-12-15T16:00Z",
+ "type": "N",
+ "upper": ""
+}

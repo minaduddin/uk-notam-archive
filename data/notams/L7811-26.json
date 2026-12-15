@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4833,
+  -0.2
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-15T12:58Z",
+ "from": "2026-12-21T14:00Z",
+ "id": "L7811/26",
+ "loc": [
+  "EGLW"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone activity within 0.2 nautical miles of Fulham, up to 500 ft above ground and 600 ft above sea level.",
+ "summary_of": "f23fdc763d10",
+ "text": "UAS OPR WI 0.2NM RADIUS OF 512855N 0001140W (FULHAM). MAX HGT\n500FT AGL. FOR INFO 01992 924779. AR-2026-11672/01.",
+ "to": "2026-12-21T23:30Z",
+ "type": "N",
+ "upper": "600FT AMSL"
+}

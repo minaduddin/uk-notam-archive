@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.4667,
+  -5.4
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-15T12:58Z",
+ "from": "2026-12-15T09:00Z",
+ "id": "I8510/26",
+ "loc": [
+  "EGEO"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "All helicopter landings and refuelling at EGEO are restricted to pads H3 and H4 due to ongoing work.",
+ "summary_of": "451b842997e7",
+ "text": "ALL HEL LANDINGS AND REFUELLING RESTRICTED TO H3/H4 DUE WIP",
+ "to": "2026-12-15T16:00Z",
+ "type": "N",
+ "upper": ""
+}

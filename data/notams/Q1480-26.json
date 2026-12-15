@@ -16,6 +16,8 @@
  "radius": 5,
  "removed": null,
  "sched": "",
+ "summary": "Runway not available at aerodrome EGYD, within 5 nautical miles.",
+ "summary_of": "940ed650d1af",
  "text": "RWY CARAVAN NOT AVBL",
  "to": "2026-12-18T17:00Z",
  "type": "N",

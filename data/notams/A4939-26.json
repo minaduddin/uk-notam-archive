@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.15,
+  -0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-15T12:58Z",
+ "from": "2026-12-15T11:00Z",
+ "id": "A4939/26",
+ "loc": [
+  "EGKK"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway Zulu closed between taxiways November and Mike at EGKK.",
+ "summary_of": "679d89016ca1",
+ "text": "TWY ZULU CLSD BTN TWY NOVEMBER AND TWY MIKE.",
+ "to": "2026-12-15T16:00Z",
+ "type": "N",
+ "upper": ""
+}

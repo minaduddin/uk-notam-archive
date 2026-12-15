@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.1667,
+  0.15
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-15T12:58Z",
+ "from": "2026-12-16T09:00Z",
+ "id": "A4935/26",
+ "loc": [
+  "EGSC"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Crane up to 102 feet above ground near Great Shelford.",
+ "summary_of": "167b30e58e05",
+ "text": "CRANE OPR PSN 520937N 0000923E (GREAT SHELFORD), MAX JIB HGT \n102FT AGL/129FT AMSL.",
+ "to": "2026-12-16T15:00Z",
+ "type": "N",
+ "upper": ""
+}
