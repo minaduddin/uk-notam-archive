@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.55,
+  -4.05
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-16T23:31Z",
+ "from": "2026-12-16T22:20Z",
+ "id": "I8552/26",
+ "loc": [
+  "EGPE"
+ ],
+ "lower": "",
+ "q": "AZCA",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Inverness airspace restriction activated with extended opening hours; prior permission strictly required.",
+ "summary_of": "c9cae14e5a62",
+ "text": "INVERNESS ATZ ACTIVATED. AD/ATS/MET/RFFS HR OPR EXTD.\nAIRPORT REMAINS STRICTLY PPR",
+ "to": "2026-12-16T23:45Z",
+ "type": "N",
+ "upper": ""
+}

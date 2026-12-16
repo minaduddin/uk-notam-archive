@@ -1,0 +1,27 @@
+{
+ "coord": [
+  52.3,
+  -14.85
+ ],
+ "est": false,
+ "fir": "EGXX",
+ "first_seen": "2026-12-16T23:31Z",
+ "from": "2026-12-16T17:40Z",
+ "id": "V39/26",
+ "loc": [
+  "EGPX",
+  "EGTT",
+  "EGGX"
+ ],
+ "lower": "SFC",
+ "q": "ROXX",
+ "radius": 999,
+ "removed": null,
+ "sched": "",
+ "summary": "UK operators advised to consider risk when overflying Tigray, Afar and Amhara regions of Ethiopia due to heightened military activity.",
+ "summary_of": "dc8aa002ce4e",
+ "text": "SECURITY - HAZARDOUS SITUATION IN ETHIOPIA. UK REGISTERED AIR\nOPERATORS ARE ADVISED TO TAKE POTENTIAL RISK INTO ACCOUNT WHEN\nOPERATING IN FIR ADDIS ABABA (HAAA) WHEN OVERFLYING TIGRAY, AFAR\nAND AMHARA REGIONS WITHIN THE AREA BOUNDED BY STRAIGHT LINES\nJOINING: 145300N 0362700E - 143000N 0390000E - 141200N 0404800E -\n132400N 0414200E - 111200N 0415100E - 090000N 0400600E - \n084500N 0380600E - 091200N 0361200E - 111200N 0355400E -\n132400N 0360600E - 145300N 0362700E. DUE TO HEIGHTENED MILITARY \nACTIVITY. AR-2026-8985/03.",
+ "to": "2027-03-15T17:40Z",
+ "type": "R",
+ "upper": "UNL"
+}

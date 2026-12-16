@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.8333,
+  -1.3333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-16T23:31Z",
+ "from": "2026-12-16T19:48Z",
+ "id": "C8261/26",
+ "loc": [
+  "EGNX"
+ ],
+ "lower": "",
+ "q": "SAAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Airport information broadcast frequency 122.680 MHz out of service at EGNX.",
+ "summary_of": "27b9990a78bc",
+ "text": "ATIS FREQ 122.680MHZ U/S",
+ "to": "2026-12-31T12:00Z",
+ "type": "N",
+ "upper": ""
+}

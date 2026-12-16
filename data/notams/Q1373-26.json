@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.3667,
+  0.4833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-16T23:31Z",
+ "from": "2026-12-23T18:00Z",
+ "id": "Q1373/26",
+ "loc": [
+  "EGUN"
+ ],
+ "lower": "",
+ "q": "FMLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "During the EGUN closure, weather observations are automated, may be inaccurate, and no forecasts will be published.",
+ "summary_of": "6ccc3a49385e",
+ "text": "DURING AD CLSD HR ALL OBS WILL BE AUTOMATED AND MAY NOT\nACCURATELY REFLECT CURRENT COND, TAF WILL NOT BE PUBLISHED \nOR UPDATED AND PILOT TO MET SER VIA LAND MOBILE RADIO MAY \nNOT BE AVBL. FOR ANY UPDATES TO THE OBS OR FCST AND FOR \nPILOT TO MET SER (CTC BASE COMMAND POST) AND ASK TO BE \nFORWARDED TO THE STANDBY FORECASTER.",
+ "to": "2026-12-28T06:00Z",
+ "type": "N",
+ "upper": ""
+}
