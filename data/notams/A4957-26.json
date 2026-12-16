@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.3333,
+  -2.85
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-16T06:27Z",
+ "from": "2026-12-16T05:39Z",
+ "id": "A4957/26",
+ "loc": [
+  "EGGP"
+ ],
+ "lower": "",
+ "q": "SAAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Airport weather and information broadcast on 124.330 out of service at EGGP.",
+ "summary_of": "4bb885dc0e59",
+ "text": "ATIS INFORMATION 124.330 U/S",
+ "to": "2026-12-16T23:59Z",
+ "type": "N",
+ "upper": ""
+}

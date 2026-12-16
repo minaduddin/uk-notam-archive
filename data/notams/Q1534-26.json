@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.65,
+  0.55
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-16T06:27Z",
+ "from": "2026-12-15T14:30Z",
+ "id": "Q1534/26",
+ "loc": [
+  "EGYM"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Revised aerodrome operating hours at EGYM, with the aerodrome closed on several listed days.",
+ "summary_of": "70d82f686af5",
+ "text": "AD REVISED OPR HR:\n15     1030-1745\n16     1000-1745\n17     1115-1745\n18     0845-1230\n19     CLSD\n20     1015-1145\n21     1045-1215\n22-26  CLSD\n27     0855-1025\n28     CLSD\n29     1430-1600\n30-31  CLSD",
+ "to": "2026-12-31T23:59Z",
+ "type": "R",
+ "upper": ""
+}

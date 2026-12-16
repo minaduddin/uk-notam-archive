@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.8667,
+  -1.6667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-16T06:27Z",
+ "from": "2026-12-16T10:00Z",
+ "id": "C8233/26",
+ "loc": [
+  "EGNM"
+ ],
+ "lower": "",
+ "q": "STXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Air traffic control contact telephone 0113 391 3282 out of service at EGNM; emergency number 0113 250 0492.",
+ "summary_of": "340fd40dd90d",
+ "text": "ATC CONTACT TELEPHONE 0113 391 3282 U/S. EMERGENCY CONTACT CAN BE \nMADE ON 0113 250 0492",
+ "to": "2026-12-16T15:00Z",
+ "type": "N",
+ "upper": ""
+}

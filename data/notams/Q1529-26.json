@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.25,
+  -4.5333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-16T06:27Z",
+ "from": "2026-12-15T13:06Z",
+ "id": "Q1529/26",
+ "loc": [
+  "EGOV"
+ ],
+ "lower": "",
+ "q": "SPAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Revised air traffic service and aerodrome hours at Valley: Tuesday 1306-1315, Wednesday 0840-1900, Thursday 0840-1600, closed Friday to Sunday (EGOV).",
+ "summary_of": "30e9f34af5da",
+ "text": "REVISED VALLEY ATS AND AD OPR HR:\nTUE - 1306-1315\nWED - 0840-1900\nTHU - 0840-1600\nFRI-SUN - CLSD",
+ "to": "2026-12-20T23:59Z",
+ "type": "R",
+ "upper": ""
+}

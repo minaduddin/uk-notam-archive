@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.3333,
+  -2.85
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-16T06:27Z",
+ "from": "2026-12-16T04:49Z",
+ "id": "A4956/26",
+ "loc": [
+  "EGGP"
+ ],
+ "lower": "",
+ "q": "IDAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Distance measuring equipment linked to the runway 27/09 landing system out of service at EGGP.",
+ "summary_of": "800a1bf0efd3",
+ "text": "DME ASSOCIATED WITH ILS RWY 27/09 U/S",
+ "to": "2026-12-16T23:59Z",
+ "type": "N",
+ "upper": ""
+}

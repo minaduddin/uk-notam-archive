@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.9333,
+  0.6833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-16T06:27Z",
+ "from": "2026-12-16T09:30Z",
+ "id": "L7815/26",
+ "loc": [
+  "EGSR"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone operations within 0.1 nautical miles of Earls Colne, up to 400 feet above ground.",
+ "summary_of": "05b3797dd101",
+ "text": "UAS OPR WI 0.1NM RADIUS OF 515549N 0004057E (EARLS COLNE). MAX\nHGT 400FT AGL. FOR INFO 07880 197908. AR-2026-11683/01.",
+ "to": "2026-12-16T12:30Z",
+ "type": "N",
+ "upper": "600FT AMSL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5,
+  -2.7
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-16T06:27Z",
+ "from": "2026-12-18T09:00Z",
+ "id": "H8109/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone operations within 0.2 nautical miles of Avonmouth, up to 400 feet above ground.",
+ "summary_of": "13b968d90717",
+ "text": "UAS OPR WI 0.2NM RADIUS OF 513019N 0024214W (AVONMOUTH). MAX HGT\n400FT AGL. FOR INFO 07870 806611. AR-2026-11684/01.",
+ "to": "2026-12-18T16:00Z",
+ "type": "N",
+ "upper": "500FT AMSL"
+}

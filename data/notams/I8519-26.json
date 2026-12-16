@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.5,
+  -6.8667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-16T06:27Z",
+ "from": "2026-12-15T15:00Z",
+ "id": "I8519/26",
+ "loc": [
+  "EGPU"
+ ],
+ "lower": "",
+ "q": "FWAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 23 wind speed sensor out of service at EGPU; readings taken from runway 05.",
+ "summary_of": "f4dd2e94c2a8",
+ "text": "RWY 23 ANEMOMETER U/S. ALL READINGS TAKEN FROM RWY 05 ANEMOMETER.",
+ "to": "2027-01-31T18:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.0333,
+  -1.6833
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-16T06:27Z",
+ "from": "2026-12-15T23:00Z",
+ "id": "I8516/26",
+ "loc": [
+  "EGNT"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "2300-0530",
+ "summary": "Newcastle airport not available to non-scheduled traffic from 2300 to 0530 daily; controlled airspace remains active.",
+ "summary_of": "ca7f70f6e7ec",
+ "text": "AD NOT AVBL TO NON-SCHEDULED TRAFFIC. ATS SHALL BE TACTICALLY \nMANAGED\nTO ACCOMMODATE PLANNED MOVEMENTS. BASED TRAFFIC OFF SCHEDULE WILL BE \nACCEPTED. NEWCASTLE CTA/CTR/ATZ REMAINS ACTIVE. OVERFLYING AIRCRAFT \nREQUIRING A CROSSING CLEARANCE SHOULD FILE A FLIGHTPLAN.",
+ "to": "2026-12-17T05:30Z",
+ "type": "N",
+ "upper": ""
+}
