@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.1667,
+  -0.5167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-16T17:30Z",
+ "from": "2026-12-18T12:00Z",
+ "id": "Q1573/26",
+ "loc": [
+  "EGXW"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Diversions and practice diversions not permitted at EGXW.",
+ "summary_of": "85a33547808b",
+ "text": "NO DIVERSIONS OR PRACTICE DIVERSIONS",
+ "to": "2026-12-18T18:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.0667,
+  -0.6167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-16T17:30Z",
+ "from": "2026-12-17T08:00Z",
+ "id": "L7837/26",
+ "loc": [
+  "EGTC"
+ ],
+ "lower": "",
+ "q": "FFCG",
+ "radius": 5,
+ "removed": null,
+ "sched": "17-18 0800-1830, 19 0900-1800",
+ "summary": "Rescue and firefighting service downgraded to category 2 at EGTC on specified days and hours.",
+ "summary_of": "87ec337c99bc",
+ "text": "RFFS DOWNGRADED TO CAT 2",
+ "to": "2026-12-19T18:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.9,
+  -2.1333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-16T17:30Z",
+ "from": "2026-12-16T07:49Z",
+ "id": "L7826/26",
+ "loc": [
+  "EGBJ"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "0700-0830",
+ "summary": "Drone operations within 0.4 nautical miles of Cheltenham, up to 192ft above sea level, between 0700 and 0830 daily.",
+ "summary_of": "a4e39c2c154c",
+ "text": "UAS OPR WI 0.4NM RADIUS OF 515406N 0020750W (CHELTENHAM).\nMAX HGT 91FT AGL / 192FT AMSL.",
+ "to": "2026-12-22T08:30Z",
+ "type": "N",
+ "upper": "192FT AMSL"
+}

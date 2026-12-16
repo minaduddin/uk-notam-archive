@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.2667,
+  -2.15
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-16T17:30Z",
+ "from": "2026-12-17T07:00Z",
+ "id": "H8114/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WGLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Notification required for multiple paragliders within 2 nautical miles of Bratton, Wiltshire, up to 2,000 ft above ground level.",
+ "summary_of": "01348bb4e5fc",
+ "text": "CIVIL AIRCRAFT NOTIFICATION PROCEDURE - MULTIPLE PARAGLIDERS\nOPR  WI 2NM RADIUS OF PSN 511545N 0020851W (BRATTON, WILTSHIRE). \nLOW FLYING AREA 1A AND NIGHT ROTORY REGION 1. 2000FT AGL. \nCTC 07553 209626. 26/12/092/LFC",
+ "to": "2026-12-17T16:00Z",
+ "type": "N",
+ "upper": "2800FT AMSL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.2167,
+  0.0667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-16T17:30Z",
+ "from": "2026-12-23T15:00Z",
+ "id": "B2000/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "CACF",
+ "radius": 128,
+ "removed": null,
+ "sched": "",
+ "summary": "London control radio frequency 135.425 MHz is unavailable due to work; standby frequency 133.975 MHz is to be used instead.",
+ "summary_of": "f454bab7ab7e",
+ "text": "LONDON CTL FREQ 135.425MHZ (JACKO) NOT AVBL DUE WIP. USE STANDBY \nFREQ 133.975MHZ. TFC WILL BE TRANSITIONED TO ALTN FREQ PRIOR TO WORK\nCOMMENCING.",
+ "to": "2026-12-23T16:00Z",
+ "type": "N",
+ "upper": ""
+}

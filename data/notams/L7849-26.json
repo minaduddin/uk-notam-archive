@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.0667,
+  -0.6
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-16T17:30Z",
+ "from": "2026-12-16T16:30Z",
+ "id": "L7849/26",
+ "loc": [
+  "EGTC"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Crane up to 364ft above ground near Cranfield, within 1 nautical mile of EGTC.",
+ "summary_of": "39988f047fd3",
+ "text": "CRANE OPR PSN 520427N 0003613W (CRANFIELD) HGT 364FT AGL / 464FT \nAMSL",
+ "to": "2026-12-24T18:30Z",
+ "type": "N",
+ "upper": ""
+}

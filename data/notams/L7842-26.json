@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.3167,
+  -0.35
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-16T17:30Z",
+ "from": "2026-12-17T10:00Z",
+ "id": "L7842/26",
+ "loc": [
+  "EGNW"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome at EGNW not available to aircraft requiring a licensed aerodrome, because there is no fire cover.",
+ "summary_of": "92f02ac05b7e",
+ "text": "AD NOT AVBL TO ACFT REQUIRING THE USE OF A LICENSED AD DUE TO NO\nRFFS",
+ "to": "2026-12-23T16:00Z",
+ "type": "N",
+ "upper": ""
+}

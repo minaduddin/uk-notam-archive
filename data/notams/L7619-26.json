@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.65,
+  -0.3333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-16T17:30Z",
+ "from": "2026-12-23T09:00Z",
+ "id": "L7619/26",
+ "loc": [
+  "EGTR"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "DEC 23 24 25 26 31 0900-2000, JAN 01 0900-2000",
+ "summary": "Aerodrome at EGTR not available to aircraft requiring a licensed aerodrome, because there is no fire cover, on specified daily hours.",
+ "summary_of": "2a4c80000fd4",
+ "text": "AD NOT AVBL FOR ACFT REQUIRING USE OF A LICENSED AD DUE NO RFFS",
+ "to": "2027-01-01T20:00Z",
+ "type": "N",
+ "upper": ""
+}

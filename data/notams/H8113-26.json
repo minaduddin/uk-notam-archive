@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.6167,
+  -3.1167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-16T17:30Z",
+ "from": "2026-12-16T09:00Z",
+ "id": "H8113/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WGLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Notification required for multiple paragliders within 2 nautical miles of Latrigg, Cumbria, up to 2,000 ft above ground level.",
+ "summary_of": "f76a7b08db1c",
+ "text": "CIVIL AIRCRAFT NOTIFICATION PROCEDURE - MULTIPLE PARAGLIDERS\nOPR  WI 2NM RADIUS OF PSN 543645N 0030717W (LATRIGG, CUMBRIA). \nLOW FLYING AREA 17 AND NIGHT SECTOR 3BW. 2000FT AGL. \nCTC 07501 888303. 26/12/091/LFC",
+ "to": "2026-12-16T19:00Z",
+ "type": "N",
+ "upper": "4800FT AMSL"
+}

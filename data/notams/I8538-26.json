@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.0333,
+  -1.6833
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-16T17:30Z",
+ "from": "2026-12-16T15:15Z",
+ "id": "I8538/26",
+ "loc": [
+  "EGNT"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "1515-1545, 1745-1815, 2005-2035",
+ "summary": "Newcastle aerodrome closed during three daily breaks, 1515-1545, 1745-1815 and 2005-2035, for controller fatigue breaks.",
+ "summary_of": "dee481dc3f57",
+ "text": "AD CLSD TO FACILITATE ATCO FATIGUE MANAGEMENT BREAKS. ACFT SHALL \nLAND, TAXI IN AND SHUT DOWN IN SUFFICIENT TIME PRIOR TO CLOSURE, AND \nWILL NOT BE ABLE TO ARRIVE AT THE AD PRIOR TO REOPENING. ALL DEP \nSHALL ENSURE THEY ARE AIRBORNE AT LEAST 5 MIN PRIOR TO THE CLOSURE \nTO ALLOW SAFE EGRESS OF NEWCASTLE CONTROLLED AIRSPACE. ACFT CAN \nEXPECT TO PUSH BACK NO LATER THAN 15 MIN PRIOR TO CLOSURE.",
+ "to": "2026-12-16T20:35Z",
+ "type": "N",
+ "upper": ""
+}

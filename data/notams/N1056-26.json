@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.8667,
+  -4.2833
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-16T17:30Z",
+ "from": "2026-12-17T00:00Z",
+ "id": "N1056/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Unlit crane 128ft high at Woodside, Glasgow, within low flying area 16 and night sector 2B.",
+ "summary_of": "a7431dfaca19",
+ "text": "UNLIT CRANE AT PSN 555222N 0041646W (WOODSIDE, GLASGOW) IN LOW \nFLYING AREA 16 AND NIGHT SECTOR 2B. HGT 128FT AGL 200FT AMSL. \n26/12/093/LFC",
+ "to": "2027-03-16T23:59Z",
+ "type": "N",
+ "upper": ""
+}

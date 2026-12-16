@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.65,
+  -6.2167
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-16T17:30Z",
+ "from": "2026-12-17T00:00Z",
+ "id": "I8543/26",
+ "loc": [
+  "EGAA"
+ ],
+ "lower": "",
+ "q": "SPLT",
+ "radius": 9,
+ "removed": null,
+ "sched": "",
+ "summary": "Belfast Aldergrove air traffic service may not be available.",
+ "summary_of": "1cacdcf73ef5",
+ "text": "BELFAST ALDERGROVE ATS MAY NOT BE AVBL",
+ "to": "2026-12-17T05:30Z",
+ "type": "N",
+ "upper": ""
+}

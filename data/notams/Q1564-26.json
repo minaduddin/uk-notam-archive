@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.25,
+  -1.75
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-16T17:30Z",
+ "from": "2026-12-17T16:00Z",
+ "id": "Q1564/26",
+ "loc": [
+  "EGDN"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Netheravon aerodrome closed, and its aerodrome flight information service is not available.",
+ "summary_of": "dec0bfbe704b",
+ "text": "NETHERAVON AD CLSD. AFIS NOT AVBL",
+ "to": "2026-12-31T23:59Z",
+ "type": "N",
+ "upper": ""
+}

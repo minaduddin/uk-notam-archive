@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.0,
+  -2.65
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-16T17:30Z",
+ "from": "2026-12-16T09:08Z",
+ "id": "Q1556/26",
+ "loc": [
+  "EGDY"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "EGDY aerodrome open Wednesday 1000 to 1700 and 1800 to 2230, Thursday 1000 to 1700, and closed Friday.",
+ "summary_of": "638ea2c42dd6",
+ "text": "AD OPERATING HOURS\nWED   1000-1700 AND 1800-2230\nTHU   1000-1700\nFRI   CLSD",
+ "to": "2026-12-18T23:59Z",
+ "type": "R",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.4833,
+  -7.3667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-16T17:30Z",
+ "from": "2026-12-17T09:45Z",
+ "id": "I8540/26",
+ "loc": [
+  "EGPL"
+ ],
+ "lower": "",
+ "q": "STXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Air traffic phone numbers at EGPL are unavailable due to maintenance; alternative numbers are in use.",
+ "summary_of": "622ee4824939",
+ "text": "ATC PHONE NUMBERS NOT AVBL DUE MAINT, ALTN NUMBERS IN USE:\n01870 263122 (AIRPORT SWITCHBOARD)\n01870 263126 (ATIS)\n01870 263124 (ATC ADMIN)\n01870 263125 (ATC ATCO)",
+ "to": "2026-12-17T13:45Z",
+ "type": "N",
+ "upper": ""
+}

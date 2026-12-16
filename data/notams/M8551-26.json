@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.6167,
+  -4.4167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-16T17:30Z",
+ "from": "2026-12-16T16:08Z",
+ "id": "M8551/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "FL195",
+ "q": "RMCA",
+ "radius": 50,
+ "removed": null,
+ "sched": "",
+ "summary": "North Wales military training areas North Low and South Low activated from 1608 to 1900, between 19,500ft and 66,000ft, covering EGTT.",
+ "summary_of": "7618f08f6268",
+ "text": "THE FOLLOWING NORTH WALES MILITARY TRAINING AREAS ACTIVATED:\nNORTH LOW  1608-1900 FL195-FL260\nSOUTH LOW  1608-1900 FL195-FL260",
+ "to": "2026-12-16T19:00Z",
+ "type": "R",
+ "upper": "FL660"
+}

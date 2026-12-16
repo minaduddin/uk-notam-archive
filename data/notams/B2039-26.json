@@ -1,26 +1,25 @@
 {
  "coord": [
-  56.55,
-  3.2167
+  53.35,
+  -2.2667
  ],
  "est": false,
- "fir": "ENXX",
+ "fir": "EGTT",
  "first_seen": "2026-12-14T01:19Z",
- "from": "2026-12-13T10:14Z",
+ "from": "2026-12-17T00:01Z",
  "id": "B2039/26",
  "loc": [
-  "ENOR",
-  "EGPX"
+  "EGTT"
  ],
  "lower": "",
- "q": "NDAS",
- "radius": 25,
- "removed": "2026-12-14T16:18Z",
+ "q": "PTXX",
+ "radius": 100,
+ "removed": null,
  "sched": "",
- "summary": "Ekofisk distance measuring equipment navigation aid out of service for maintenance.",
- "summary_of": "1747bdbbddc5",
- "text": "DME EKO/EKOFISK-L CH100X U/S, DUE MAINT",
- "to": "2026-12-14T16:00Z",
+ "summary": "Caution advised as low air pressure is forecast over the Manchester and Midlands area, affecting aircraft altitude readings during climbs and descents.",
+ "summary_of": "36d51ac89619",
+ "text": "CAUTION - LOW ATMOSPHERIC PRESSURE IS FORECAST IN THE MANCHESTER\nAND MIDLANDS AREA OF THE UK. ALL PILOTS, ESPECIALLY THOSE INBD TO\nOR OUBD FM MANCHESTER, LIVERPOOL, HAWARDEN, LEEDS, BIRMINGHAM,\nOXFORD, EAST MIDLANDS, COVENTRY, ISLE OF MAN, HUMBERSIDE, BLACKPOOL,\nAND WARTON ARE TO EXER CTN WHEN DES OR CMB THROUGH THE TRL/ALT DUE\nTO THE SIG DIFFERENCE BTN THE AD QNH AND THE STD PRESSURE SETTING.",
+ "to": "2026-12-17T23:59Z",
  "type": "N",
  "upper": ""
 }

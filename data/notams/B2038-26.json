@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.0167,
+  -2.65
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-16T17:30Z",
+ "from": "2026-12-16T09:35Z",
+ "id": "B2038/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "SEAH",
+ "radius": 30,
+ "removed": null,
+ "sched": "",
+ "summary": "Yeovilton lower airspace radar service hours amended: Wednesday and Thursday 1000 to 1600, closed Friday.",
+ "summary_of": "1c8afc35309c",
+ "text": "YEOVILTON LOWER AIRSPACE RADAR SERVICE\nAMENDED OPR HR:\nWED-THU 1000-1600\nFRI     CLSD",
+ "to": "2026-12-18T13:00Z",
+ "type": "R",
+ "upper": ""
+}

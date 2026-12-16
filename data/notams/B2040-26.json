@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.0,
+  -3.8333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-16T17:30Z",
+ "from": "2026-12-17T00:01Z",
+ "id": "B2040/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "",
+ "q": "PTXX",
+ "radius": 120,
+ "removed": null,
+ "sched": "",
+ "summary": "Caution advised as low air pressure is forecast over the Scottish terminal area, affecting aircraft altitude readings near Glasgow, Edinburgh and Prestwick.",
+ "summary_of": "5eb83bf67830",
+ "text": "LOW ATMOSPHERIC PRESSURE IS FCST IN THE SCOTTISH TMA. ALL PILOTS, \nESPECIALLY THOSE INBD TO OR OUBD FM GLASGOW, EDINBURGH, PRESTWICK, \nABERDEEN, NEWCASTLE, BELFAST ALDERGROVE AND BELFAST CITY ARE TO EXER \nCTN WHEN DES OR CMB THROUGH THE TRL/ALT DUE TO THE SIG DIFFERENCE \nBTN THE AD QNH AND THE STD PRESSURE SETTING.",
+ "to": "2026-12-17T23:59Z",
+ "type": "N",
+ "upper": ""
+}

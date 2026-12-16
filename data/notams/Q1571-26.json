@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.55,
+  -0.4167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-16T17:30Z",
+ "from": "2026-12-17T10:55Z",
+ "id": "Q1571/26",
+ "loc": [
+  "EGWU"
+ ],
+ "lower": "",
+ "q": "MKXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Noise and movement embargo at EGWU's aircraft servicing platform ASP 1, with listed stands shut down and no vehicle movement on the road.",
+ "summary_of": "9766d2cfaa75",
+ "text": "LIMITED AIRCRAFT SERVICING PLATFORM (ASP 1) NOISE AND MOVEMENT \nEMBARGO. ALL AIR SYSTEMS ON ASP 1 PARKING STANDS: 2.1, 2.2\n3.1, 3.2, 3.3, 4.1, 4.2, 4.3, 4.4 ARE TO BE SHUT DOWN, HAVE THEIR \nPOWER UNITS TURNED OFF AND DOORS CLSD. NO VEHICLE MOVEMENT ON THE \nASP ROAD.",
+ "to": "2026-12-17T11:40Z",
+ "type": "N",
+ "upper": ""
+}

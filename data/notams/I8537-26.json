@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.0333,
+  -1.6833
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-16T17:30Z",
+ "from": "2026-12-16T15:15Z",
+ "id": "I8537/26",
+ "loc": [
+  "EGNT"
+ ],
+ "lower": "",
+ "q": "FAXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "1515-1545, 1745-1815, 2005-2035",
+ "summary": "Newcastle controlled airspace deactivated during three daily breaks, 1515-1545, 1745-1815 and 2005-2035, for air traffic controller fatigue breaks.",
+ "summary_of": "c44f577486d6",
+ "text": "NEWCASTLE CTA/CTR/ATZ DEACTIVATED AND ATS NOT AVBL TO FACILITATE\nATCO FATIGUE MANAGEMENT BREAKS. AIRSPACE REVERTS TO CLASS G. SUITABLY\nEQUIPPED ACFT WI NEWCASTLE AIRSPACE DURING THESE PERIODS SHOULD \nMONITOR NEWCASTLE TOWER ON CH 119.705 AND SQUAWK EITHER 3737, ANY \nDISCRETE TASK SPECIFIC CODE, OR ANY DISCRETE CODE ALLOCATED BY \nANOTHER UNIT",
+ "to": "2026-12-16T20:35Z",
+ "type": "N",
+ "upper": ""
+}

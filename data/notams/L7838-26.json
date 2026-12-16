@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.0667,
+  -0.6167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-16T17:30Z",
+ "from": "2026-12-20T09:00Z",
+ "id": "L7838/26",
+ "loc": [
+  "EGTC"
+ ],
+ "lower": "",
+ "q": "FFCG",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Rescue and firefighting service downgraded to category 3 at EGTC.",
+ "summary_of": "cb9c41e10711",
+ "text": "RFFS DOWNGRADED TO CAT 3",
+ "to": "2026-12-20T18:00Z",
+ "type": "N",
+ "upper": ""
+}

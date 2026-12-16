@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5,
+  -0.55
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-16T17:30Z",
+ "from": "2026-12-21T00:00Z",
+ "id": "N1059/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Lit crane 180ft high at Langley, Slough, within the Thames Valley avoidance area.",
+ "summary_of": "8503c3a8794a",
+ "text": "LIT CRANE AT PSN 512938N 0003246W (LANGLEY, SLOUGH) \nIN LOW FLYING AREA THAMES VALLEY AVOIDANCE AREA DAY AND NIGHT \nHGT 180FT AGL/280FT AMSL. 26/12/094/LFC",
+ "to": "2026-12-21T23:59Z",
+ "type": "N",
+ "upper": ""
+}

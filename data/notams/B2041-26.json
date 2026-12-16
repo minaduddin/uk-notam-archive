@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.3167,
+  -0.4667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-16T17:30Z",
+ "from": "2026-12-17T18:00Z",
+ "id": "B2041/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "PTXX",
+ "radius": 100,
+ "removed": null,
+ "sched": "",
+ "summary": "Caution advised as low air pressure is forecast over the London area, affecting aircraft altitude readings near Heathrow, Gatwick, Luton and Stansted.",
+ "summary_of": "4f0047138b27",
+ "text": "LOW ATMOSPHERIC PRESSURE IS FCST IN THE LONDON AREA OF THE UK. \nALL PILOTS, ESPECIALLY THOSE INBD TO OR OUBD FM HEATHROW, GATWICK, \nLUTON, STANSTED, LONDON CITY, BIRMINGHAM, BIGGIN HILL, SOUTHEND , \nOXFORD, FARNBOROUGH AND SOUTHAMPTON ARE TO EXER EXTREME CTN WHEN \nCLIMBING OR DESCENDING THROUGH THE TRL DUE TO SIG DIFFERENCE BTN THE \nAD QNH AND THE STD ATMOSPHERIC PRESSURE SETTING.",
+ "to": "2026-12-21T00:00Z",
+ "type": "N",
+ "upper": ""
+}

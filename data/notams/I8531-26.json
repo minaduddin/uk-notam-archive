@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.6167,
+  -5.8667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-16T17:30Z",
+ "from": "2026-12-16T11:05Z",
+ "id": "I8531/26",
+ "loc": [
+  "EGAC"
+ ],
+ "lower": "",
+ "q": "MXXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Holding point Tango lefthand guard light is out of service at EGAC.",
+ "summary_of": "5cac27dbb792",
+ "text": "HOLDING POINT TANGO LEFTHAND GUARD LIGHT U/S.",
+ "to": "2026-12-18T21:30Z",
+ "type": "N",
+ "upper": ""
+}

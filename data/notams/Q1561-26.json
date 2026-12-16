@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.9667,
+  -0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-16T17:30Z",
+ "from": "2026-12-17T08:00Z",
+ "id": "Q1561/26",
+ "loc": [
+  "EGYE"
+ ],
+ "lower": "",
+ "q": "PIAU",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Surveillance radar approach service unavailable at EGYE due to maintenance, within 5 nautical miles.",
+ "summary_of": "9ee4dad86556",
+ "text": "SRA NOT AVBL DUE MAINT",
+ "to": "2026-12-18T16:45Z",
+ "type": "N",
+ "upper": ""
+}

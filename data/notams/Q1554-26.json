@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.0167,
+  -0.9167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-16T17:30Z",
+ "from": "2026-12-21T08:30Z",
+ "id": "Q1554/26",
+ "loc": [
+  "EGXY"
+ ],
+ "lower": "",
+ "q": "AZCD",
+ "radius": 2,
+ "removed": null,
+ "sched": "0830-1700",
+ "summary": "Syerston aerodrome closed and its surrounding airspace zone deactivated, from 0830 to 1700.",
+ "summary_of": "09ab6c91be85",
+ "text": "SYERSTON ATZ DEACTIVATED. AD CLSD.",
+ "to": "2026-12-31T17:00Z",
+ "type": "N",
+ "upper": ""
+}
