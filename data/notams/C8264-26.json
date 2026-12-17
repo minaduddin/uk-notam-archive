@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.45,
+  -1.75
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T03:28Z",
+ "from": "2026-12-17T02:30Z",
+ "id": "C8264/26",
+ "loc": [
+  "EGBB"
+ ],
+ "lower": "",
+ "q": "IUCG",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Instrument landing system for runway 15/33 at EGBB downgraded from Category 3 to Category 1.",
+ "summary_of": "a0341645bc1a",
+ "text": "ILS RWY 15/33 CAT 3 DOWNGRADED TO CAT 1",
+ "to": "2026-12-17T14:00Z",
+ "type": "N",
+ "upper": ""
+}

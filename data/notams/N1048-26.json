@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6,
+  -0.1167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T03:28Z",
+ "from": "2026-12-24T00:00Z",
+ "id": "N1048/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Illuminated crane up to 263 ft above ground level, 603 ft above sea level, near Hornsey, Haringey, EGTT.",
+ "summary_of": "59fe93e655a6",
+ "text": "LIT CRANE OPR PSN 513554N 0000712W (HORNSEY, HARINGEY) IN LOW \nFLYING AREA THAMES VALLEY AVOIDANCE AREA DAY AND NIGHT.\nHGT 263FT AGL/603FT AMSL. 26/12/079/LFC",
+ "to": "2027-03-24T23:59Z",
+ "type": "N",
+ "upper": ""
+}
