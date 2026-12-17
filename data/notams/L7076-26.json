@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.2833,
+  -0.95
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T10:26Z",
+ "from": "2026-12-24T08:00Z",
+ "id": "L7076/26",
+ "loc": [
+  "EGNE"
+ ],
+ "lower": "",
+ "q": "FAXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "24 0800-1600, 25 0900-1800, 26 0800-1800, 31 0800-1800, JAN 01 \n0900-1800",
+ "summary": "Based operators with a valid permit may request prior permission for out-of-hours operations at EGNE.",
+ "summary_of": "e80ac3f63f81",
+ "text": "BASED OPERATORS WITH A VALID PERMIT MAY PPR FOR OUT OF HOURS\nOPERATIONS",
+ "to": "2027-01-01T18:00Z",
+ "type": "N",
+ "upper": ""
+}

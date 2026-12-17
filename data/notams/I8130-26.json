@@ -1,0 +1,25 @@
+{
+ "coord": [
+  58.2167,
+  -6.3333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-17T10:26Z",
+ "from": "2026-12-24T07:00Z",
+ "id": "I8130/26",
+ "loc": [
+  "EGPO"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Stornoway aerodrome revised hours, closed 25 December and 1 January; air ambulance and search and rescue call-out procedures apply.",
+ "summary_of": "0e29f3e69e52",
+ "text": "STORNOWAY AMENDED AD HR:\n24 DEC 0700-1400\n25 DEC CLSD\n26 DEC 1300-1500\n27 DEC 1500-1700\n31 DEC 0700-1400\n01 JAN CLSD\n02 JAN 1300-1500\nNORMAL CALL OUT PROC APPLY FOR AIR AMBULANCE AND SAR",
+ "to": "2027-01-02T15:30Z",
+ "type": "N",
+ "upper": ""
+}

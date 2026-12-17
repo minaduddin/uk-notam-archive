@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.6833,
+  -6.2667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-17T10:26Z",
+ "from": "2026-12-24T08:30Z",
+ "id": "I8466/26",
+ "loc": [
+  "EGPI"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Revised aerodrome operating hours at EGPI, closed 25 to 26 December and 1 to 2 January.",
+ "summary_of": "a431d63bc09b",
+ "text": "REVISED AD OPR HR:\n24 DEC       0830-1340\n25-26 DEC    CLSD\n27 DEC       1215-1655\n28-30 DEC    0830-1840\n31 DEC       0830-1340\n01-02 JAN    CLSD",
+ "to": "2027-01-02T16:55Z",
+ "type": "N",
+ "upper": ""
+}

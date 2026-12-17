@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.95,
+  -1.35
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T10:26Z",
+ "from": "2026-12-24T06:30Z",
+ "id": "C7143/26",
+ "loc": [
+  "EGHI"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome operating hours at EGHI revised over Christmas and New Year, closed on 25 December, with prior permission needed on listed dates.",
+ "summary_of": "d0ba2ec447d1",
+ "text": "CHRISTMAS AND NEW YEAR AD OPERATING HOURS\nTHU 24 0630 TO 1800\nFRI 25 CLOSED \nSAT 26 0630 TO 2030\nSUN 27 0730 TO 2200\nMON 28 0630 TO 2200\nTUE 29 0630 TO 2200\nWED 30 0630 TO 2200\nTHU 31 0630 TO 1800\nFRI 01 JAN 0630 TO 2200\nPPR ON ALL DATES ABOVE AVALIABLE UPON REQUEST UNTIL 2300 VIA \nTHE AIRPORT DUTY MANAGER ON 02380627113",
+ "to": "2027-01-01T22:00Z",
+ "type": "N",
+ "upper": ""
+}

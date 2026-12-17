@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.2833,
+  -0.95
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T10:26Z",
+ "from": "2026-12-17T08:02Z",
+ "id": "L7854/26",
+ "loc": [
+  "EGNE"
+ ],
+ "lower": "",
+ "q": "STLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Gamston Radio air-to-ground communication service at EGNE may have periods of reduced or no availability due to unit capacity.",
+ "summary_of": "cfcbbc7a8ccb",
+ "text": "GAMSTON RADIO A/G COMMUNICATION SERVICE MAY HAVE PERIODS OF \nREDUCED OR NO AVAILABILITY DUE TO UNIT CAPACITY",
+ "to": "2026-12-17T18:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.8667,
+  -0.7667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T10:26Z",
+ "from": "2026-12-24T08:04Z",
+ "id": "L6394/26",
+ "loc": [
+  "EGHR"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "No out-of-hours movements permitted at EGHR during the Christmas closure.",
+ "summary_of": "5f0eafe5d64f",
+ "text": "NO OUT OF HR MOVEMENTS PERMITTED OVER CHRISTMAS CLOSURE.",
+ "to": "2026-12-26T16:02Z",
+ "type": "N",
+ "upper": ""
+}

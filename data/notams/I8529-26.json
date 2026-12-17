@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.4833,
+  -7.3667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-17T10:26Z",
+ "from": "2026-12-24T08:30Z",
+ "id": "I8529/26",
+ "loc": [
+  "EGPL"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Benbecula aerodrome revised hours, closed 25 December and 1 January; air ambulance and search and rescue call-out procedures apply.",
+ "summary_of": "582b8b1bfdbd",
+ "text": "BENBECULA AMENDED AD HR:\n24 DEC 0830-1230\n25 DEC CLSD\n26 DEC 1015-1130\n31 DEC 0830-1230\n01 JAN CLSD\n02 JAN 1015-1130\nNORMAL CALL OUT PROC APPLY FOR AIR AMBULANCE AND SAR",
+ "to": "2027-01-02T12:45Z",
+ "type": "N",
+ "upper": ""
+}

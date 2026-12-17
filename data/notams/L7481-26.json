@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.0833,
+  0.1333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T10:26Z",
+ "from": "2026-12-24T07:00Z",
+ "id": "L7481/26",
+ "loc": [
+  "EGSU"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGSU is closed to all movements, including out-of-hours operators.",
+ "summary_of": "380b07fecac0",
+ "text": "AD CLSD TO ALL MOVEMENTS INCL OUT OF HOURS OPERATORS.",
+ "to": "2026-12-26T19:00Z",
+ "type": "N",
+ "upper": ""
+}

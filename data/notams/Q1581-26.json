@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.1667,
+  -0.5167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T10:26Z",
+ "from": "2026-12-18T12:00Z",
+ "id": "Q1581/26",
+ "loc": [
+  "EGXW"
+ ],
+ "lower": "",
+ "q": "MHAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Rotary hydraulic arrestor gear on runway 02/20 at EGXW is unserviceable.",
+ "summary_of": "88becc493db8",
+ "text": "ROTARY HYDRAULIC ARRESTOR GEAR U/S ON RWY 02/20",
+ "to": "2026-12-31T23:59Z",
+ "type": "N",
+ "upper": ""
+}

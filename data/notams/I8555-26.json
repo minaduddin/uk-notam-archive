@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.4667,
+  -5.4
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-17T10:26Z",
+ "from": "2026-12-17T08:39Z",
+ "id": "I8555/26",
+ "loc": [
+  "EGEO"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Helicopter landings and refuelling restricted to specified helipads at EGEO within 5 nautical miles due to work in progress.",
+ "summary_of": "3c52e43fd353",
+ "text": "ALL HEL LDG AND REFUELLING RESTRICTED TO H3/H4 DUE WIP",
+ "to": "2026-12-17T16:15Z",
+ "type": "N",
+ "upper": ""
+}

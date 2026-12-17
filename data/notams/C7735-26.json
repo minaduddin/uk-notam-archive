@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.95,
+  0.9333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T10:26Z",
+ "from": "2026-12-24T08:30Z",
+ "id": "C7735/26",
+ "loc": [
+  "EGMD"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Revised aerodrome operating hours at EGMD over Christmas and New Year, closed on 25 and 26 December and 1 January.",
+ "summary_of": "af606aecc0fb",
+ "text": "REVISED AD HR OF OPR:\n24 DEC 0830-1700\n25 DEC CLOSED\n26 DEC CLOSED\n27 DEC 0830-1100, 1200-1400, 1500-1700\n31 DEC 0830-1700\n01 JAN CLOSED",
+ "to": "2027-01-01T19:00Z",
+ "type": "N",
+ "upper": ""
+}

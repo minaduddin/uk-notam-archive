@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.55,
+  -4.05
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-17T10:26Z",
+ "from": "2026-12-24T06:15Z",
+ "id": "I8057/26",
+ "loc": [
+  "EGPE"
+ ],
+ "lower": "",
+ "q": "AZAH",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Revised operating hours for the Inverness air traffic zone and aerodrome at EGPE, including reduced hours on 25 December.",
+ "summary_of": "9b46e530cfe7",
+ "text": "REVISED INVERNESS ATZ AND AD OPR HR:\n24  0645-2145\n25  1230-1400\n26  0900-2145",
+ "to": "2026-12-26T21:45Z",
+ "type": "N",
+ "upper": ""
+}

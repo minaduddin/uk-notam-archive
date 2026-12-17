@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.15,
+  -0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T10:26Z",
+ "from": "2026-12-17T08:00Z",
+ "id": "A4972/26",
+ "loc": [
+  "EGKK"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway Uniform closed north of stand 233 at EGKK.",
+ "summary_of": "2b3622d289d9",
+ "text": "TWY UNIFORM CLSD NORTH OF STAND 233",
+ "to": "2026-12-17T15:30Z",
+ "type": "N",
+ "upper": ""
+}

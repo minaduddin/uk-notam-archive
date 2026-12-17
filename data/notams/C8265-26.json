@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.3333,
+  0.0333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T10:26Z",
+ "from": "2026-12-17T06:30Z",
+ "id": "C8265/26",
+ "loc": [
+  "EGKB"
+ ],
+ "lower": "",
+ "q": "LYAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Edge lights on taxiways F and J out of service at EGKB.",
+ "summary_of": "10b5fbbf9dea",
+ "text": "TWY F AND J EDGE LIGHTS U/S",
+ "to": "2026-12-17T23:00Z",
+ "type": "N",
+ "upper": ""
+}

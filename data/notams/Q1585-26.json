@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6167,
+  -1.1
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T10:26Z",
+ "from": "2026-12-17T16:00Z",
+ "id": "Q1585/26",
+ "loc": [
+  "EGUB"
+ ],
+ "lower": "",
+ "q": "AZCD",
+ "radius": 5,
+ "removed": null,
+ "sched": "MON-THU 0900-0300, FRI 0900-1715",
+ "summary": "Benson military traffic zone deactivated at EGUB, Monday to Thursday 0900-0300 and Friday 0900-1715; aerodrome traffic zone remains active around the clock.",
+ "summary_of": "16a8cf2e9b56",
+ "text": "BENSON MATZ DEACTIVATED, ATZ REMAINS H24",
+ "to": "2026-12-31T23:59Z",
+ "type": "N",
+ "upper": ""
+}

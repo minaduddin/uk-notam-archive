@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.15,
+  -0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T10:26Z",
+ "from": "2026-12-17T10:00Z",
+ "id": "A4974/26",
+ "loc": [
+  "EGKK"
+ ],
+ "lower": "",
+ "q": "MRXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Exits Golf and Hotel closed on runway 08R/26L at EGKK.",
+ "summary_of": "39a6ee3a50da",
+ "text": "RWY 08R/26L EXIT GOLF AND EXIT HOTEL CLSD",
+ "to": "2026-12-17T17:00Z",
+ "type": "N",
+ "upper": ""
+}

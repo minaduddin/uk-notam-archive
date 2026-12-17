@@ -1,0 +1,25 @@
+{
+ "coord": [
+  59.8833,
+  -1.3
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-17T10:26Z",
+ "from": "2026-12-17T09:16Z",
+ "id": "I8557/26",
+ "loc": [
+  "EGPB"
+ ],
+ "lower": "",
+ "q": "FMLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Wind sensor for runway 33 at EGPB is unserviceable, so its readings are taken from the runway 09 wind sensor.",
+ "summary_of": "6e64cdf7e8dd",
+ "text": "RWY 33 WIND SENSOR U/S. ALL READINGS FOR RWY 33 FROM RWY 09 WIND\nSENSOR",
+ "to": "2026-12-21T20:00Z",
+ "type": "N",
+ "upper": ""
+}

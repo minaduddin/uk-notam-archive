@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.4667,
+  -2.3833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T10:26Z",
+ "from": "2026-12-24T09:00Z",
+ "id": "L7713/26",
+ "loc": [
+  "EGCB"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Opening hours at EGCB revised, with fuel closing 15 minutes before the published closing time.",
+ "summary_of": "44321eb43732",
+ "text": "AD OPR HR:\n24 0900-1500, 25 26 CLSD, 27 28 29 30 0900-SS, 31 0900-1500, JAN 01 \nCLSD, 02 0900-SS\nFUEL CLOSES 15 MINUTES BEFORE PUBLISHED CLOSING TIME. AD (INCLUDING \nFUEL) AVBL TO PRE-ARRANGED MOVEMENTS, MILITARY AND EMERG SERVICES ON \nREQ SUBJ TO STAFFING. CTC OPS(AT)BARTONAERODROME.CO.UK",
+ "to": "2027-01-02T16:02Z",
+ "type": "N",
+ "upper": ""
+}

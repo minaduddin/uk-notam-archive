@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.4,
+  -7.65
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-17T10:26Z",
+ "from": "2026-12-24T09:00Z",
+ "id": "I8052/26",
+ "loc": [
+  "EGAB"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome closed at EGAB.",
+ "summary_of": "d4aac6d22f89",
+ "text": "AD CLSD",
+ "to": "2026-12-27T16:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.8667,
+  -4.4333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-17T10:26Z",
+ "from": "2026-12-17T09:43Z",
+ "id": "I8559/26",
+ "loc": [
+  "EGPF"
+ ],
+ "lower": "",
+ "q": "MXXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Entry and exit point E1 on runway 05/23 at EGPF is closed due to work in progress.",
+ "summary_of": "1c4c2b8c1ee4",
+ "text": "RWY 05/23 ENTRY/EXIT E1 CLSD DUE WIP",
+ "to": "2026-12-18T09:40Z",
+ "type": "N",
+ "upper": ""
+}
