@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4167,
+  -0.15
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T21:06Z",
+ "from": "2026-12-24T18:00Z",
+ "id": "B2057/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "SELC",
+ "radius": 57,
+ "removed": null,
+ "sched": "",
+ "summary": "Farnborough lower airspace radar service north and east closed due to staff shortage.",
+ "summary_of": "971d8a98414a",
+ "text": "FARNBOROUGH LOWER AIRSPACE RADAR SERVICE NORTH AND EAST CLSD DUE \nTO STAFF SHORTAGE",
+ "to": "2026-12-24T22:00Z",
+ "type": "N",
+ "upper": ""
+}

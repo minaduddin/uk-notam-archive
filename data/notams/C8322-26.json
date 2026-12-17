@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.45,
+  -1.75
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T21:06Z",
+ "from": "2026-12-17T18:42Z",
+ "id": "C8322/26",
+ "loc": [
+  "EGBB"
+ ],
+ "lower": "",
+ "q": "LTAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "At EGBB, if main power fails, runway 33 threshold lighting will be unserviceable.",
+ "summary_of": "dafa2e9fcf4e",
+ "text": "IN EVENT OF MAINS POWER FAILURE RWY 33 THR LIGHTING U/S.",
+ "to": "2026-12-18T16:00Z",
+ "type": "R",
+ "upper": ""
+}

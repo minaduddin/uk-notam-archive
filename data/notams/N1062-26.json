@@ -1,0 +1,25 @@
+{
+ "coord": [
+  58.2667,
+  -2.9
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-17T21:06Z",
+ "from": "2026-12-17T16:25Z",
+ "id": "N1062/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "",
+ "q": "OLAS",
+ "radius": 4,
+ "removed": null,
+ "sched": "",
+ "summary": "Multiple aviation obstacle lights unserviceable in an area of Beatrice Offshore Wind Farm, North Sea; obstacles up to 617 feet.",
+ "summary_of": "b1fc38237ae7",
+ "text": "REPORT OF MULTIPLE ARE NAV OBST LGTS U/S WI AREA BOUNDED BY\n581243N 0025543W - 581549N 0025440W - 581921N 0025122W - \n581513N 0025143W - 581423N 0025303W - 581309N 0025328W - \n581333N 0025423W - 581333N 0025423W - 581243N 0025543W (BEATRICE \nOFFSHORE WIND FARM, NORTH SEA). HGT 617FT AGL/617FT AMSL. FOR INFO \n02392 272104 / 07500 860475. AR-2026-11759/01.",
+ "to": "2027-02-17T12:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.45,
+  -1.75
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T21:06Z",
+ "from": "2026-12-17T18:35Z",
+ "id": "C8320/26",
+ "loc": [
+  "EGBB"
+ ],
+ "lower": "",
+ "q": "LCAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "At EGBB, if main power fails, runway 15/33 alternate centre line, edge and stop end lights will be unserviceable.",
+ "summary_of": "988be2e088ed",
+ "text": "IN EVENT OF MAINS POWER FAILURE RWY 15/33 ALTERNATE CENTRE LINE, \nEDGE AND STOP END LIGHTING SHALL BE U/S.",
+ "to": "2026-12-18T16:00Z",
+ "type": "R",
+ "upper": ""
+}

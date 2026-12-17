@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.15,
+  -1.75
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T21:06Z",
+ "from": "2026-12-19T08:30Z",
+ "id": "Q1616/26",
+ "loc": [
+  "EGDM"
+ ],
+ "lower": "",
+ "q": "FAXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Private flying activity still commencing at EGDM.",
+ "summary_of": "bab0f26fb571",
+ "text": "PRIVATE FLYING ACTIVITY STILL COMMENCING",
+ "to": "2026-12-31T23:59Z",
+ "type": "N",
+ "upper": ""
+}

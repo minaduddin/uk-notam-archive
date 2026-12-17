@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.45,
+  -1.75
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T21:06Z",
+ "from": "2026-12-17T18:40Z",
+ "id": "C8318/26",
+ "loc": [
+  "EGBB"
+ ],
+ "lower": "",
+ "q": "IUCG",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 15/33 landing system at EGBB operating in Category 1 mode; Category 3 available after a short delay.",
+ "summary_of": "fe7c44f6064d",
+ "text": "RWY 15/33 ILS CAT 1. CAT 3 AVAILABLE WITH SHORT DELAY.",
+ "to": "2026-12-18T16:00Z",
+ "type": "N",
+ "upper": ""
+}

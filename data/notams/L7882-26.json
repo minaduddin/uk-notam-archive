@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6667,
+  -2.05
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T21:06Z",
+ "from": "2026-12-19T09:00Z",
+ "id": "L7882/26",
+ "loc": [
+  "EGBP"
+ ],
+ "lower": "",
+ "q": "FFCG",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Rescue and fire fighting service at EGBP downgraded to Category 1.",
+ "summary_of": "9d54da575e70",
+ "text": "RFFS DOWNGRADED T0 CAT 1",
+ "to": "2026-12-20T17:00Z",
+ "type": "N",
+ "upper": ""
+}

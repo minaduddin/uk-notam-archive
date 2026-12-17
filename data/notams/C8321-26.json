@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.45,
+  -1.75
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T21:06Z",
+ "from": "2026-12-17T18:40Z",
+ "id": "C8321/26",
+ "loc": [
+  "EGBB"
+ ],
+ "lower": "",
+ "q": "LPAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "At EGBB, if main power fails, the runway 33 approach path indicator lights will be unserviceable.",
+ "summary_of": "499d29e41c64",
+ "text": "IN EVENT OF MAINS POWER FAILURE PAPI RWY 33 SHALL BE U/S.",
+ "to": "2026-12-18T16:00Z",
+ "type": "R",
+ "upper": ""
+}

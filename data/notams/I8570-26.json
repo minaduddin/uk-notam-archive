@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.65,
+  -6.2167
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-17T21:06Z",
+ "from": "2026-12-17T17:25Z",
+ "id": "I8570/26",
+ "loc": [
+  "EGAA"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway Alpha closed between A1 and L1 due to work in progress at EGAA.",
+ "summary_of": "323938f9947b",
+ "text": "TWY ALPHA CLSD BTN A1 AND L1 DUE WIP",
+ "to": "2026-12-19T17:00Z",
+ "type": "R",
+ "upper": ""
+}

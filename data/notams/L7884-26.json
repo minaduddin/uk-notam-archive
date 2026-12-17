@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6667,
+  -2.05
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T21:06Z",
+ "from": "2026-12-24T09:00Z",
+ "id": "L7884/26",
+ "loc": [
+  "EGBP"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "EGBP aerodrome not available to visiting aircraft; based aircraft with valid out-of-hours indemnity may still operate in daylight.",
+ "summary_of": "091493d1849e",
+ "text": "AD NOT AVBL TO VISITING ACFT. BASED ACFT WITH VALID OUT OF HOURS\nINDEMNITY MAY STILL OPERATE DURING DAYLIGHT HOURS",
+ "to": "2026-12-27T17:00Z",
+ "type": "N",
+ "upper": ""
+}

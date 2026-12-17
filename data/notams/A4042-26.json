@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4333,
+  -0.5333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T21:06Z",
+ "from": "2026-12-24T20:00Z",
+ "id": "A4042/26",
+ "loc": [
+  "EGLL"
+ ],
+ "lower": "SFC",
+ "q": "WZLW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Fireworks within 0.5 nautical miles of a point near Egham, up to 200 feet above sea level.",
+ "summary_of": "c0dc0640b4dc",
+ "text": "FIREWORKS WI 0.5NM RADIUS OF 512615N 0003215W (EGHAM).  FOR INFO\n07582 630078. AR-2026-7192/01.",
+ "to": "2026-12-24T22:00Z",
+ "type": "N",
+ "upper": "200FT AMSL"
+}

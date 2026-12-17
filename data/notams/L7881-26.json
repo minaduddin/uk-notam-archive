@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6667,
+  -2.05
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T21:06Z",
+ "from": "2026-12-18T15:00Z",
+ "id": "L7881/26",
+ "loc": [
+  "EGBP"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "EGBP aerodrome closed; aircraft with valid out-of-hours indemnity may still operate during daylight hours.",
+ "summary_of": "41d96a0112a2",
+ "text": "AD CLOSED. ACFT WITH VALID OUT OF HOURS INDEMNITY MAY STILL \nOPERATE\nDURING DAYLIGHT HOURS",
+ "to": "2026-12-18T17:00Z",
+ "type": "N",
+ "upper": ""
+}
