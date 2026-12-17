@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.35,
+  -2.2667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-18T00:00Z",
+ "id": "B2053/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "PTXX",
+ "radius": 100,
+ "removed": null,
+ "sched": "",
+ "summary": "Caution for pilots in the Manchester and Midlands area as low air pressure is forecast, causing pressure setting differences during altitude changes.",
+ "summary_of": "36d51ac89619",
+ "text": "CAUTION - LOW ATMOSPHERIC PRESSURE IS FORECAST IN THE MANCHESTER\nAND MIDLANDS AREA OF THE UK. ALL PILOTS, ESPECIALLY THOSE INBD TO\nOR OUBD FM MANCHESTER, LIVERPOOL, HAWARDEN, LEEDS, BIRMINGHAM,\nOXFORD, EAST MIDLANDS, COVENTRY, ISLE OF MAN, HUMBERSIDE, BLACKPOOL,\nAND WARTON ARE TO EXER CTN WHEN DES OR CMB THROUGH THE TRL/ALT DUE\nTO THE SIG DIFFERENCE BTN THE AD QNH AND THE STD PRESSURE SETTING.",
+ "to": "2026-12-18T23:59Z",
+ "type": "N",
+ "upper": ""
+}

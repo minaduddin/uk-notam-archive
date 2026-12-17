@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.15,
+  -3.2333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-22T08:00Z",
+ "id": "L7872/26",
+ "loc": [
+  "EGNL"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "0800-1730",
+ "summary": "Crane within 0.1 nautical miles of Barrow-in-Furness, 170 feet above ground, 0800 to 1730 daily.",
+ "summary_of": "f1ad71c9bbe7",
+ "text": "CRANE OPR WI 0.1NM RADIUS OF 540832.42N 0031357.94W\n(BARROW-IN-FURNESS). HGT 270FT AMSL / 170FT AGL.",
+ "to": "2026-12-24T17:30Z",
+ "type": "N",
+ "upper": ""
+}

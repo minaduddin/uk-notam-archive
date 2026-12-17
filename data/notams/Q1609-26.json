@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.9667,
+  -0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-17T15:31Z",
+ "id": "Q1609/26",
+ "loc": [
+  "EGYE"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGYE closed, covering an area within 5 nautical miles.",
+ "summary_of": "042a148efff9",
+ "text": "AD CLOSED",
+ "to": "2026-12-17T17:15Z",
+ "type": "N",
+ "upper": ""
+}

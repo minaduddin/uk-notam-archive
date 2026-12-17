@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.0333,
+  -1.6833
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-17T22:30Z",
+ "id": "I8561/26",
+ "loc": [
+  "EGNT"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "2230-0630",
+ "summary": "Airfield EGNT not open to non-scheduled flights, daily from 2230 to 0630.",
+ "summary_of": "5379043f095b",
+ "text": "AD NOT AVBL TO NON-SCHEDULED TRAFFIC. ATS SHALL BE TACTICALLY\nMANAGED TO ACCOMMODATE PLANNED MOVEMENTS. BASED TRAFFIC OFF SCHEDULE \nWILL BE ACCEPTED. OVERFLYING AIRCRAFT REQUIRING A CROSSING CLEARANCE \nSHOULD FILE A FLIGHTPLAN.",
+ "to": "2026-12-19T06:30Z",
+ "type": "N",
+ "upper": ""
+}

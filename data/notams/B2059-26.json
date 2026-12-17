@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.15,
+  -1.75
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-21T09:00Z",
+ "id": "B2059/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "SEAU",
+ "radius": 30,
+ "removed": null,
+ "sched": "",
+ "summary": "Boscombe Down lower airspace radar service not available within 30 nautical miles.",
+ "summary_of": "e15f908830ad",
+ "text": "BOSCOMBE DOWN LOWER AIRSPACE RADAR SERVICE NOT AVBL",
+ "to": "2027-01-01T16:00Z",
+ "type": "N",
+ "upper": ""
+}

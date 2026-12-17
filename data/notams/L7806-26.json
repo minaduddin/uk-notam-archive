@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5833,
+  -0.5167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-24T12:00Z",
+ "id": "L7806/26",
+ "loc": [
+  "EGLD"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "24 1200-1800, 25-27 0800-1800, 28 0800-0900",
+ "summary": "Airfield EGLD closed, with no air traffic services available, at set times.",
+ "summary_of": "35a4374f12d7",
+ "text": "AD CLSD, ATS NOT AVBL",
+ "to": "2026-12-28T09:00Z",
+ "type": "N",
+ "upper": ""
+}

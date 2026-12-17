@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.75,
+  -0.8333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-20T08:02Z",
+ "id": "H8135/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WCLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Kite flying within 1 nautical mile of Bracklesham Bay, up to 3,000 feet above ground, sunrise to sunset.",
+ "summary_of": "002fff7b3d48",
+ "text": "KITE FLYING WI 1NM RADIUS OF 504442N 0005010W (BRACKLESHAM BAY).\nMAX HGT 3000FT AGL. FOR INFO 07710 512442 / 07411 390489.\nAR-2026-11762/01.",
+ "to": "2026-12-20T16:00Z",
+ "type": "N",
+ "upper": "3100FT AMSL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.2,
+  0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-24T13:00Z",
+ "id": "A4877/26",
+ "loc": [
+  "EGSC"
+ ],
+ "lower": "",
+ "q": "AZCD",
+ "radius": 3,
+ "removed": null,
+ "sched": "DEC 24 1300-1800, 25 0800-1800, 31 1300-1800, JAN 01 0800-1800",
+ "summary": "Cambridge aerodrome traffic zone deactivated and aerodrome closed during set daily hours over Christmas and New Year.",
+ "summary_of": "2e722a77b124",
+ "text": "CAMBRIDGE ATZ DEACTIVATED, AD CLSD.",
+ "to": "2027-01-01T18:00Z",
+ "type": "N",
+ "upper": ""
+}

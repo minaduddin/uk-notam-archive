@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.1167,
+  -4.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-18T08:30Z",
+ "id": "L7875/26",
+ "loc": [
+  "EGFA"
+ ],
+ "lower": "",
+ "q": "AZCA",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "West Wales/Aberporth airspace zone activated and airfield opening hours extended.",
+ "summary_of": "cb0997a1bbaa",
+ "text": "WEST WALES/ABERPORTH ATZ ACTIVATED, AD OPR HR EXTENDED",
+ "to": "2026-12-18T09:00Z",
+ "type": "N",
+ "upper": ""
+}

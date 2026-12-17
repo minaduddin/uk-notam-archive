@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5833,
+  -4.2833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-18T07:00Z",
+ "id": "H8136/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WGLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Multiple paragliders within 2 nautical miles of Rhossili, Swansea, up to 2,000 feet above ground.",
+ "summary_of": "2096965123af",
+ "text": "CIVIL AIRCRAFT NOTIFICATION PROCEDURE - MULTIPLE PARAGLIDERS\nOPR WI 2NM RADIUS OF PSN 513436N 0041654W (RHOSSILI, SWANSEA). \nLOW FLYING AREA 7. 2000FT AGL. CTC 07838 372142. 26/12/096/LFC",
+ "to": "2026-12-18T16:00Z",
+ "type": "N",
+ "upper": "2700FT AMSL"
+}

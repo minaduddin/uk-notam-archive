@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.45,
+  -1.75
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-17T15:50Z",
+ "id": "C8299/26",
+ "loc": [
+  "EGBB"
+ ],
+ "lower": "",
+ "q": "ICAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 15/33 instrument landing system out of service at EGBB for essential maintenance.",
+ "summary_of": "4330b8de1569",
+ "text": "RWY 15/33 ILS U/S DUE ESSENTIAL MAINT. RNP OR NDB/DME APPROACHES \nONLY.",
+ "to": "2026-12-18T12:00Z",
+ "type": "R",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.45,
+  -1.75
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-17T15:54Z",
+ "id": "C8302/26",
+ "loc": [
+  "EGBB"
+ ],
+ "lower": "",
+ "q": "LTAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Threshold lighting for runway 33 out of service at EGBB for essential maintenance.",
+ "summary_of": "0233de1b3054",
+ "text": "RWY 33 THR LIGHTING U/S DUE ESSENTIAL MAINT.",
+ "to": "2026-12-18T12:00Z",
+ "type": "R",
+ "upper": ""
+}

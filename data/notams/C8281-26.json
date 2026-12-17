@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.7833,
+  -1.85
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-22T13:30Z",
+ "id": "C8281/26",
+ "loc": [
+  "EGHH"
+ ],
+ "lower": "",
+ "q": "MRLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 08/26 not available at EGHH.",
+ "summary_of": "3811504651b8",
+ "text": "RWY 08/26 NOT AVBL",
+ "to": "2026-12-22T14:30Z",
+ "type": "N",
+ "upper": ""
+}

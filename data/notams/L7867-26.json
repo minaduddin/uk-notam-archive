@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.1167,
+  -4.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-21T09:00Z",
+ "id": "L7867/26",
+ "loc": [
+  "EGFA"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "0900-1630",
+ "summary": "Airfield EGFA not available to aircraft needing a licensed airfield, 0900 to 1630 daily, due to no rescue and fire cover.",
+ "summary_of": "bc0c2e7227ab",
+ "text": "AD NOT AVBL TO ACFT REQUIRING USE OF A LICENSWED AD DUE NO RFFS",
+ "to": "2026-12-23T16:30Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.45,
+  -1.75
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-17T15:51Z",
+ "id": "C8301/26",
+ "loc": [
+  "EGBB"
+ ],
+ "lower": "",
+ "q": "LPAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Visual approach slope indicator lights for runway 33 out of service at EGBB for essential maintenance.",
+ "summary_of": "2b65aa91747e",
+ "text": "PAPI RWY 33 U/S DUE ESSENTIAL MAINT",
+ "to": "2026-12-18T12:00Z",
+ "type": "R",
+ "upper": ""
+}

@@ -1,0 +1,26 @@
+{
+ "coord": [
+  54.7,
+  0.7667
+ ],
+ "est": false,
+ "fir": "EGXX",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-17T12:00Z",
+ "id": "M8579/26",
+ "loc": [
+  "EGTT",
+  "EGPX"
+ ],
+ "lower": "FL050",
+ "q": "RDCA",
+ "radius": 63,
+ "removed": null,
+ "sched": "",
+ "summary": "Southern complex danger areas EGD323B, EGD323H, EGD323M and EGD323R activated, up to flight level 660, near EGTT and EGPX.",
+ "summary_of": "26db6b2de892",
+ "text": "THE FOLLOWING SOUTHERN COMPLEX DANGER AREAS ARE ACTIVATED:\nEGD323B 1200-1300 FL050-FL660\nEGD323B 1700-1800 FL050-FL660\nEGD323H 1200-1300 FL150-FL660\nEGD323H 1700-1800 FL150-FL660\nEGD323M 1200-1300 FL100-FL300\nEGD323M 1700-1800 FL100-FL660\nEGD323R 1200-1300 FL100-FL300\nEGD323R 1700-1800 FL100-FL660",
+ "to": "2026-12-17T18:00Z",
+ "type": "N",
+ "upper": "FL660"
+}

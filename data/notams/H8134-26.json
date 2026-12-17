@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.1167,
+  -3.1167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-20T08:29Z",
+ "id": "H8134/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WCLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Kite flying within 1 nautical mile of Newbiggin, up to 3,000 feet above ground, sunrise to sunset.",
+ "summary_of": "25b4e2bf51d3",
+ "text": "KITE FLYING WI 1NM RADIUS OF 540640N 0030717W (NEWBIGGIN). MAX\nHGT 3000FT AGL. FOR INFO 07872 935741 / 07867 520530.\nAR-2026-11761/01.",
+ "to": "2026-12-20T15:51Z",
+ "type": "N",
+ "upper": "3300FT AMSL"
+}

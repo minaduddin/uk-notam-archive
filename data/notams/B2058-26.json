@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.0833,
+  -5.25
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-17T15:00Z",
+ "id": "B2058/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "SEAU",
+ "radius": 30,
+ "removed": null,
+ "sched": "",
+ "summary": "Culdrose lower airspace radar service not available within 30 nautical miles.",
+ "summary_of": "8a85e4adbba9",
+ "text": "CULDROSE LOWER AIRSPACE RADAR SERVICE NOT AVBL",
+ "to": "2026-12-17T17:00Z",
+ "type": "N",
+ "upper": ""
+}

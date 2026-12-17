@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.8667,
+  -3.2333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-23T08:30Z",
+ "id": "L7878/26",
+ "loc": [
+  "EGTU"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGTU is closed.",
+ "summary_of": "f1ed28ae7bc6",
+ "text": "AD CLSD.",
+ "to": "2027-01-03T17:00Z",
+ "type": "N",
+ "upper": ""
+}

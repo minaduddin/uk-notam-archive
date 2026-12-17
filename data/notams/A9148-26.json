@@ -1,0 +1,26 @@
+{
+ "coord": [
+  58.3667,
+  1.9
+ ],
+ "est": false,
+ "fir": "ENXX",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-17T15:27Z",
+ "id": "A9148/26",
+ "loc": [
+  "ENOR",
+  "EGPX"
+ ],
+ "lower": "",
+ "q": "NDAS",
+ "radius": 25,
+ "removed": null,
+ "sched": "",
+ "summary": "Sleipner distance measuring equipment, channel 102X, out of service, affecting ENOR and EGPX.",
+ "summary_of": "a0babccff593",
+ "text": "DME SPA/SLEIPNER A CH102X U/S",
+ "to": "2027-01-15T23:59Z",
+ "type": "N",
+ "upper": ""
+}

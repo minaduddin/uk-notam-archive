@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.45,
+  -1.75
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-17T15:55Z",
+ "id": "C8304/26",
+ "loc": [
+  "EGBB"
+ ],
+ "lower": "",
+ "q": "FTAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 33 touchdown and runway 15 stop end visibility measuring equipment not available at EGBB due to maintenance.",
+ "summary_of": "a05f9a4f21cc",
+ "text": "RWY 33 TOUCHDOWN / RWY 15 STOP END IRVR NOT AVBL DUE MAINT.",
+ "to": "2026-12-18T12:00Z",
+ "type": "R",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.5167,
+  -2.2667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-17T13:24Z",
+ "id": "L7868/26",
+ "loc": [
+  "EGBO"
+ ],
+ "lower": "",
+ "q": "FAHX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Airfield EGBO has increased bird activity on and around the airfield boundary.",
+ "summary_of": "9d7e189b41d1",
+ "text": "AD BIRD ACTIVITY INCREASED ON AD AND VCY OF AD BOUNDARY",
+ "to": "2027-02-17T17:00Z",
+ "type": "N",
+ "upper": ""
+}

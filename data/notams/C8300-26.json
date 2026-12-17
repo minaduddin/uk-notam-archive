@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.45,
+  -1.75
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-17T15:50Z",
+ "id": "C8300/26",
+ "loc": [
+  "EGBB"
+ ],
+ "lower": "",
+ "q": "LAAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Approach lighting for runway 33 out of service at EGBB for essential maintenance.",
+ "summary_of": "bd662aa907dc",
+ "text": "RWY 33 APPROACH LIGHTING U/S DUE ESSENTIAL MAINT.",
+ "to": "2026-12-18T12:00Z",
+ "type": "R",
+ "upper": ""
+}

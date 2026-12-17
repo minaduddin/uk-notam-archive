@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.5,
+  -0.8667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-21T09:00Z",
+ "id": "D4904/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "RDCA",
+ "radius": 13,
+ "removed": null,
+ "sched": "",
+ "summary": "Portsmouth danger area EGD037 activated, from surface to 13,000 feet above sea level, 13 nautical mile radius.",
+ "summary_of": "e40918286264",
+ "text": "DANGER AREA EGD037 PORTSMOUTH ACTIVATED",
+ "to": "2026-12-21T12:00Z",
+ "type": "N",
+ "upper": "13000FT AMSL"
+}

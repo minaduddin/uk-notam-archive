@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.1167,
+  -4.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-18T12:00Z",
+ "id": "L7877/26",
+ "loc": [
+  "EGFA"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGFA not available to aircraft needing a licensed aerodrome, as rescue and firefighting cover is unavailable within 5 nautical miles.",
+ "summary_of": "18fa73287bde",
+ "text": "AD NOT AVBL TO ACFT REQUIRING USE OF A LICENSED AD DUE NO RFFS",
+ "to": "2026-12-18T16:06Z",
+ "type": "N",
+ "upper": ""
+}

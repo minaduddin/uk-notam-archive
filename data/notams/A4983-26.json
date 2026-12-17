@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.3333,
+  -2.85
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-17T12:06Z",
+ "id": "A4983/26",
+ "loc": [
+  "EGGP"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Instrument training not permitted at EGGP within 5 nautical miles; commercial flights accepted only under instrument flight plans.",
+ "summary_of": "54d7de6dcb94",
+ "text": "NO IFR TRG, VFR BOOKOUTS ACCEPTED. COMMERCIAL TFC ACCEPTED VIA \nIFR FPL ONLY",
+ "to": "2026-12-17T23:59Z",
+ "type": "N",
+ "upper": ""
+}

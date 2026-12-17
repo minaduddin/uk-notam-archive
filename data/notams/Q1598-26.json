@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.5833,
+  -3.05
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-23T09:00Z",
+ "id": "Q1598/26",
+ "loc": [
+  "EGOW"
+ ],
+ "lower": "",
+ "q": "NXAS",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Woodvale direction-finding equipment at EGOW is out of service.",
+ "summary_of": "3d56ca8da66f",
+ "text": "WOODVALE HIGH RESOLUTION DIRECTION FNDER (HRDF) U/S",
+ "to": "2026-12-31T16:30Z",
+ "type": "N",
+ "upper": ""
+}

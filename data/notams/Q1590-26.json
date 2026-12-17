@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-21T05:00Z",
+ "id": "Q1590/26",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "STLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Air traffic control tower and aerodrome management closed at EGUL, open only to pre-approved aircraft.",
+ "summary_of": "35847b88e3ac",
+ "text": "ATC TWR AND AD MANAGEMENT FACILITIES CLSD. OPN FOR PRE-APPROVED \nACFT",
+ "to": "2026-12-31T22:00Z",
+ "type": "N",
+ "upper": ""
+}

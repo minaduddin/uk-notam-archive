@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.45,
+  -1.75
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-17T15:58Z",
+ "id": "C8305/26",
+ "loc": [
+  "EGBB"
+ ],
+ "lower": "",
+ "q": "LCAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Centreline, edge and stop end lighting on runway 15/33 out of service at EGBB due to maintenance.",
+ "summary_of": "b68fb4c10d34",
+ "text": "RWY 15/33 ALTERNATE CENTRE LINE, EDGE AND STOP END LIGHTING U/S \nDUE MAINT.",
+ "to": "2026-12-18T12:00Z",
+ "type": "R",
+ "upper": ""
+}

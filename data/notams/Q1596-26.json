@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.9667,
+  -0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-17T16:52Z",
+ "from": "2026-12-19T08:00Z",
+ "id": "Q1596/26",
+ "loc": [
+  "EGYE"
+ ],
+ "lower": "",
+ "q": "PILT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Radar approach service at EGYE only available with prior permission from Cranwell radar.",
+ "summary_of": "a01e025d7bee",
+ "text": "SRA ONLY AVBL WITH PRIOR PERMISSION FM CRANWELL RADAR",
+ "to": "2026-12-31T23:59Z",
+ "type": "N",
+ "upper": ""
+}
