@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.6833,
+  1.2833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-18T21:51Z",
+ "from": "2026-12-18T21:30Z",
+ "id": "A4994/26",
+ "loc": [
+  "EGSH"
+ ],
+ "lower": "",
+ "q": "AECA",
+ "radius": 14,
+ "removed": null,
+ "sched": "",
+ "summary": "Norwich airspace restrictions activated, with aerodrome opening hours extended for pre-arranged aircraft movements.",
+ "summary_of": "e7d1c16905c7",
+ "text": "NORWICH CTA, CTR AND ATZ ACTIVATED. AD HR EXTD FOR PRE-ARRANGED\nACFT MOVEMENTS. RFFS CAT 6. AD REMAINS STRICTLY PPR.",
+ "to": "2026-12-18T22:20Z",
+ "type": "N",
+ "upper": ""
+}
