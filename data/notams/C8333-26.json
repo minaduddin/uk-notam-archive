@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.8,
+  -1.7
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-18T12:29Z",
+ "from": "2026-12-19T09:00Z",
+ "id": "C8333/26",
+ "loc": [
+  "EGNM"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone activity in an area near Farsley, maximum height 390 feet above ground level.",
+ "summary_of": "eb5acf951901",
+ "text": "UAS OPR WI AREA BOUNDED BY 534804N 0014214W - 534805N 0014211W -\n534804N 0014158W - 534757N 0014159W - 534757N 0014210W - \n534759N 0014217W - 534804N 0014214W (FARSLEY). MAX HGT 390FT AGL. FOR\nINFO 07864 828220. AR-2026-11780/01.53",
+ "to": "2026-12-19T19:00Z",
+ "type": "N",
+ "upper": "1000FT AMSL"
+}

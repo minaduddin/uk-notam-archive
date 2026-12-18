@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.7,
+  -3.3333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-18T12:29Z",
+ "from": "2026-12-18T11:34Z",
+ "id": "Q1628/26",
+ "loc": [
+  "EGQS"
+ ],
+ "lower": "",
+ "q": "MHXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 05/23 at EGQS has its standard cable configuration changed, with both cables now de-rigged.",
+ "summary_of": "9de0bb4850c8",
+ "text": "STANDARD CABLE CONFIGURATION FOR RWY 05/23 IS NOW BOTH CABLES\nDE-RIGGED.",
+ "to": "2026-12-31T23:59Z",
+ "type": "R",
+ "upper": ""
+}

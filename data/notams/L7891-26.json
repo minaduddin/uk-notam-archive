@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.4667,
+  -2.3833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-18T12:29Z",
+ "from": "2026-12-18T08:24Z",
+ "id": "L7891/26",
+ "loc": [
+  "EGCB"
+ ],
+ "lower": "",
+ "q": "MXXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway Bravo 4 holding point at EGCB closed due to surface conditions.",
+ "summary_of": "d8fcca93b3d1",
+ "text": "TWY BRAVO 4 HLDG POINT CLSD DUE SFC COND",
+ "to": "2026-12-18T15:50Z",
+ "type": "N",
+ "upper": ""
+}

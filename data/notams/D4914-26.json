@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.8833,
+  0.25
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-18T12:29Z",
+ "from": "2026-12-18T12:00Z",
+ "id": "D4914/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "RDCA",
+ "radius": 6,
+ "removed": null,
+ "sched": "",
+ "summary": "Holbeach danger area EGD207 activated, from surface to 23,000 feet.",
+ "summary_of": "4d60502db302",
+ "text": "DANGER AREA EGD207 HOLBEACH ACTIVATED",
+ "to": "2026-12-18T12:30Z",
+ "type": "N",
+ "upper": "23000FT AMSL"
+}

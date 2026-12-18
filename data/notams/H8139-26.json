@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.0167,
+  -0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-18T12:29Z",
+ "from": "2026-12-19T08:02Z",
+ "id": "H8139/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 3,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Drone operations within 2 nautical miles of Kirdford, up to 400 feet above ground, between sunrise and sunset.",
+ "summary_of": "27c857aa314d",
+ "text": "UAS OPR WI 2NM RADIUS OF 510125N 0003402W (KIRDFORD). MAX HGT\n400FT AGL. FOR INFO 07990 850163. AR-2026-11771/01.",
+ "to": "2026-12-19T15:57Z",
+ "type": "N",
+ "upper": "900FT AMSL"
+}

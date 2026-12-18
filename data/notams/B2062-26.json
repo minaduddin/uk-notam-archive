@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.35,
+  -2.2667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-18T12:29Z",
+ "from": "2026-12-19T00:00Z",
+ "id": "B2062/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "PTXX",
+ "radius": 100,
+ "removed": null,
+ "sched": "",
+ "summary": "Low atmospheric pressure forecast near EGTT, with pilots told to exercise caution when descending or climbing through the transition level.",
+ "summary_of": "d866527ddb18",
+ "text": "LOW ATMOSPHERIC PRESSURE IS FORECAST. ALL PILOTS EXER CTN WHEN \nDES OR CMB THROUGH THE TRL/ALT DUE TO THE SIG DIFFERENCE BTN THE AD \nQNH AND THE STD PRESSURE SETTING.",
+ "to": "2026-12-19T23:59Z",
+ "type": "N",
+ "upper": ""
+}

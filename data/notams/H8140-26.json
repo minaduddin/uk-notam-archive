@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.9167,
+  0.0833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-18T12:29Z",
+ "from": "2026-12-20T07:59Z",
+ "id": "H8140/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Drone operations in an area near Ringmer, up to 400 feet above ground, between sunrise and sunset.",
+ "summary_of": "cb8f9a30c92e",
+ "text": "UAS OPR WI AREA BOUNDED BY 505516N 0000342E - 505543N 0000428E -\n505518N 0000539E - 505451N 0000509E - 505516N 0000342E (RINGMER).\nMAX HGT 400FT AGL. FOR INFO 07723 661171. AR-2026-11768/01.",
+ "to": "2026-12-20T15:55Z",
+ "type": "N",
+ "upper": "600FT AMSL"
+}

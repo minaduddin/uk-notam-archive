@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.1833,
+  -3.1
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-18T12:29Z",
+ "from": "2026-12-21T08:30Z",
+ "id": "H8138/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "SFC",
+ "q": "XXLW",
+ "radius": 4,
+ "removed": null,
+ "sched": "",
+ "summary": "Underslung load operations within 3 nautical miles of Edinglassie, Aberdeenshire, up to 500 feet above ground.",
+ "summary_of": "9e03d43d30d7",
+ "text": "CIVIL AIRCRAFT NOTIFICATION PROCEDURE -\nUNDERSLUNG LOADS OPR WI 3NM RADIUS OF PSN 571114N 0030621W, \n(EDINGLASSIE, ABERDEENSHIRE) LOW FLYING AREA 14 AND \nNIGHT SECTOR 1C AND 1D. MAX HGT 500FT AGL. \nACFT MAY BE RESTRICTED IN ABILITY TO MANOEUVRE AND UNABLE TO COMPLY \nWITH RAC OPS CTC 07776 462424. 26/12/098/LFC",
+ "to": "2026-12-21T17:00Z",
+ "type": "N",
+ "upper": "2700FT AMSL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.15,
+  -0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-18T12:29Z",
+ "from": "2026-12-18T22:30Z",
+ "id": "A4987/26",
+ "loc": [
+  "EGKK"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway Juliet closed between taxiways Quebec and Papa at EGKK.",
+ "summary_of": "00af70839eb3",
+ "text": "TWY JULIET CLSD BTN TWY QUEBEC AND TWY PAPA.",
+ "to": "2026-12-19T05:00Z",
+ "type": "N",
+ "upper": ""
+}

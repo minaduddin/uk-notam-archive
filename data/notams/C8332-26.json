@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.1,
+  -4.6333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-18T12:29Z",
+ "from": "2026-12-18T08:40Z",
+ "id": "C8332/26",
+ "loc": [
+  "EGNS"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "0700-1730",
+ "summary": "Crane near Isle of Man aerodrome, jib up to 80 feet above ground and 195 feet above mean sea level.",
+ "summary_of": "a780a34d3e8b",
+ "text": "CRANE OPR 540545N 0043732W IN (VCY ISLE OF MAN AD). MAX JIB HEIGHT\n80FT AGL 195FT AMSL.",
+ "to": "2027-01-19T17:30Z",
+ "type": "R",
+ "upper": ""
+}

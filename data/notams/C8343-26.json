@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.5167,
+  -1.4333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-18T12:29Z",
+ "from": "2026-12-24T18:30Z",
+ "id": "C8343/26",
+ "loc": [
+  "EGNV"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome at EGNV closed, though helimed helicopter flights may still operate from emergency services bases.",
+ "summary_of": "ab461d1044e1",
+ "text": "AD CLOSED, HELIMED MAY STILL OPR FM THE HEL EMERG SERVICES BASES.",
+ "to": "2026-12-26T07:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.8333,
+  -2.7667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-18T12:29Z",
+ "from": "2026-12-25T08:30Z",
+ "id": "L7760/26",
+ "loc": [
+  "EGCV"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "EGCV aerodrome not open to aircraft requiring a licensed aerodrome due to no rescue and firefighting cover; visitors need prior permission.",
+ "summary_of": "bb3c2baae3ba",
+ "text": "AD NOT AVBL FOR ACFT  REQUIRING USE OF LICENCED AD DUE NO RFFS. \nTFC CALLS. VISITING ACFT MUST PPR PRIOR TO 24TH DEC. FUEL AVBL.",
+ "to": "2026-12-25T16:30Z",
+ "type": "N",
+ "upper": ""
+}

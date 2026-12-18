@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.9667,
+  -0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-18T12:29Z",
+ "from": "2026-12-18T08:44Z",
+ "id": "Q1623/26",
+ "loc": [
+  "EGYE"
+ ],
+ "lower": "",
+ "q": "PIAU",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Radar approach service at EGYE not available due to staffing.",
+ "summary_of": "df7eb175db56",
+ "text": "SRA NOT AVBL DUE STAFFING",
+ "to": "2026-12-18T17:00Z",
+ "type": "R",
+ "upper": ""
+}

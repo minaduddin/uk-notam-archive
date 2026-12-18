@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.65,
+  0.55
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-18T12:29Z",
+ "from": "2026-12-18T11:06Z",
+ "id": "Q1627/26",
+ "loc": [
+  "EGYM"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Marham aerodrome closed on several days, with restricted operating hours on 20, 21, 27 and 29.",
+ "summary_of": "9a098f90d9c5",
+ "text": "MARHAM AD OPR HRS\n18 19 22-26 28 30-31 CLSD\n20 1035-1205\n21 1045-1215\n27 0855-1025\n29 1605-1735",
+ "to": "2026-12-31T23:59Z",
+ "type": "R",
+ "upper": ""
+}

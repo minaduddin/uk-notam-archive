@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6833,
+  -1.7833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-18T12:29Z",
+ "from": "2026-12-18T11:37Z",
+ "id": "Q1629/26",
+ "loc": [
+  "EGVA"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway A at EGVA closed next to Hangar 1196.",
+ "summary_of": "e860ce1c6267",
+ "text": "TWY A CLSD ADJ TO HANGAR 1196.",
+ "to": "2026-12-31T18:00Z",
+ "type": "N",
+ "upper": ""
+}
