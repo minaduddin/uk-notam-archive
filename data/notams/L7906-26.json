@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.2,
+  -1.6167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-18T17:50Z",
+ "from": "2026-12-18T16:30Z",
+ "id": "L7906/26",
+ "loc": [
+  "EGBW"
+ ],
+ "lower": "",
+ "q": "AZCA",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Wellesbourne Mountford traffic zone activated and opening hours extended, with no fuel or fire rescue services available.",
+ "summary_of": "249721a2ae3a",
+ "text": "WELLESBOURNE MOUNTFORD ATZ ACTIVATED, AD HR OF OPR EXTD. NO FUEL \nOR\nRFFS AVAILABLE",
+ "to": "2026-12-18T20:00Z",
+ "type": "N",
+ "upper": ""
+}

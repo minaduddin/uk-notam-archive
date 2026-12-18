@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.35,
+  -1.8333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-18T17:50Z",
+ "from": "2026-12-19T07:00Z",
+ "id": "H8149/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WGLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Civil aircraft notification procedure for multiple paragliders within 2 nautical miles of Lords Seat, Derbyshire, up to 2000 ft above ground.",
+ "summary_of": "d7903851f573",
+ "text": "CIVIL AIRCRAFT NOTIFICATION PROCEDURE - MULTIPLE PARAGLIDERS\nOPR WI 2NM RADIUS OF PSN 532054N 0015010W (LORDS SEAT,DERBYSHIRE). \nLOW FLYING AREA 8. 2000FT AGL. CTC 07837 344861. 26/12/104/LFC",
+ "to": "2026-12-19T16:00Z",
+ "type": "N",
+ "upper": "4100FT AMSL"
+}

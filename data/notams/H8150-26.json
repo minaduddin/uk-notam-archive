@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.05,
+  -0.8333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-18T17:50Z",
+ "from": "2026-12-18T12:58Z",
+ "id": "H8150/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone operations beyond visual line of sight within 0.1 nautical miles of Calverton, up to 110 ft above ground.",
+ "summary_of": "3b7549c6dfe5",
+ "text": "UAS OPR BEYOND VISUAL LINE OF SIGHT (BVLOS) WI 0.1NM RADIUS OF\n520248N 0004936W (CALVERTON). (BVLOS) UTILISING VISUAL\nOBSERVERS (EXTENDED LINE OF SIGHT) AND ATYPICAL UAS OPR MAX\nHGT 110FT AGL. FOR INFO 07762 568181 / 07710 700830.\nAR-2026-9993/05.",
+ "to": "2027-01-10T23:59Z",
+ "type": "R",
+ "upper": "500FT AMSL"
+}

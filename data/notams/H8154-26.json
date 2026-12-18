@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.3667,
+  -1.4833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-18T17:50Z",
+ "from": "2026-12-20T07:00Z",
+ "id": "H8154/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WGLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Civil aircraft notification procedure for multiple paragliders within 2 nautical miles of Combe Gibbet, Berkshire, up to 2000 ft above ground.",
+ "summary_of": "74c890fa2536",
+ "text": "CIVIL AIRCRAFT NOTIFICATION PROCEDURE - MULTIPLE PARAGLIDERS\nOPR WI 2NM RADIUS OF PSN 512131N 0012853W (COMBE GIBBET, BERKSHIRE) \nLOW FLYING AREA 1A. 2000FT AGL. CTC 07710677237. 26/12/105/LFC",
+ "to": "2026-12-20T16:00Z",
+ "type": "N",
+ "upper": "3000FT AMSL"
+}

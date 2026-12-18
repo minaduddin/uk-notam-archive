@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4333,
+  0.8
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-18T17:50Z",
+ "from": "2026-12-22T08:00Z",
+ "id": "H8157/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WCLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Kite flying within 1 nautical mile of Sheerness kite flying site, Kent, up to 2000 ft above ground, between sunrise and sunset.",
+ "summary_of": "a28d9bedce18",
+ "text": "KITE FLYING WI 1NM RADIUS OF 512616N 0004738E (SHEERNESS KITE\nFLYING SITE, KENT). MAX HGT 2000FT AGL. FOR INFO 07448 298238.\nAR-2026-11798/01.",
+ "to": "2026-12-28T15:55Z",
+ "type": "N",
+ "upper": "2200FT AMSL"
+}

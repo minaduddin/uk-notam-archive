@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.15,
+  -0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-18T17:50Z",
+ "from": "2026-12-18T14:53Z",
+ "id": "A4993/26",
+ "loc": [
+  "EGKK"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway Quebec Alpha closed between Taxiway Lima and stand 557 at EGKK.",
+ "summary_of": "b98195f0c39a",
+ "text": "TWY QUEBEC ALPHA CLSD BTN TWY LIMA AND STAND 557",
+ "to": "2027-02-17T23:59Z",
+ "type": "R",
+ "upper": ""
+}

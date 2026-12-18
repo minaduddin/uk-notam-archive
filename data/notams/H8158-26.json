@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.0333,
+  1.4667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-18T17:50Z",
+ "from": "2026-12-22T08:01Z",
+ "id": "H8158/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WCLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Kite flying within 1 nautical mile of Shingle Beach kite flying site, Woodbridge, up to 3000 ft above ground, between sunrise and sunset.",
+ "summary_of": "486341b71809",
+ "text": "KITE FLYING WI 1NM RADIUS OF 520159N 0012730E (SHINGLE BEACH KITE\nFLYING SITE, WOODBRIDGE). MAX HGT 3000FT AGL. \nFOR INFO 07448 298238. AR-2026-11799/01.",
+ "to": "2026-12-28T15:49Z",
+ "type": "N",
+ "upper": "3100FT AMSL"
+}

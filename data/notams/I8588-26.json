@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.55,
+  -4.05
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-18T17:50Z",
+ "from": "2026-12-18T14:33Z",
+ "id": "I8588/26",
+ "loc": [
+  "EGPE"
+ ],
+ "lower": "",
+ "q": "AZCA",
+ "radius": 3,
+ "removed": null,
+ "sched": "19 0600-0615 2245-2300",
+ "summary": "Inverness aerodrome traffic zone activated at 0600-0615 and 2245-2300; prior permission required to land.",
+ "summary_of": "75e84b59907b",
+ "text": "INVERNESS ATZ ACTIVATED. AD/ATS/MET/RFFS HR OF OPR\nEXTENDED AIRPORT REMAINS STRICTLY PPR.",
+ "to": "2026-12-19T23:00Z",
+ "type": "R",
+ "upper": ""
+}

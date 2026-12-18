@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.6167,
+  -1.0833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-18T17:50Z",
+ "from": "2026-12-22T08:25Z",
+ "id": "H8160/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WCLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Kite flying within 1 nautical mile of Redcar, North Yorkshire, up to 2000 ft above ground, between sunrise and sunset.",
+ "summary_of": "c89a1786d5aa",
+ "text": "KITE FLYING WI 1NM RADIUS OF 543714N 0010504W (REDCAR, NORTH\nYORKSHIRE). MAX HGT 2000FT AGL. FOR INFO 07907 734146.\nAR-2026-11810/01.",
+ "to": "2026-12-22T15:41Z",
+ "type": "N",
+ "upper": "2100FT AMSL"
+}

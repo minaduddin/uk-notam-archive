@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4,
+  1.6833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-18T17:50Z",
+ "from": "2026-12-21T08:01Z",
+ "id": "H8152/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 3,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Drone operations within 2 nautical miles of Benacre, up to 400 ft above ground, between sunrise and sunset.",
+ "summary_of": "39e4a669ec8d",
+ "text": "UAS OPR WI 2NM RADIUS OF 522341N 0014059E (BENACRE). MAX HGT\n400FT AGL. FOR INFO 07990 850163. AR-2026-11792/01.",
+ "to": "2026-12-21T15:42Z",
+ "type": "N",
+ "upper": "500FT AMSL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.8167,
+  -1.85
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-18T17:50Z",
+ "from": "2026-12-21T06:00Z",
+ "id": "C8359/26",
+ "loc": [
+  "EGHH"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "0600-1800",
+ "summary": "Crane with jib up to 157 ft above ground near Bournemouth Airport, operating daily from 0600 to 1800.",
+ "summary_of": "6f4120239a8e",
+ "text": "CRANE OPR PSN 504919N 0015102W (352.7T 4484M FM BOURNEMOUTH AD \nARP)\nMAX JIB HGT 157FT AGL 214FT AMSL",
+ "to": "2027-03-14T18:00Z",
+ "type": "N",
+ "upper": ""
+}

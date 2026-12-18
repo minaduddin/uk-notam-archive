@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.55,
+  -4.05
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-18T17:50Z",
+ "from": "2026-12-19T07:30Z",
+ "id": "I8587/26",
+ "loc": [
+  "EGPE"
+ ],
+ "lower": "",
+ "q": "AZCD",
+ "radius": 3,
+ "removed": null,
+ "sched": "0730-0815, 1000-1045, 1230-1300",
+ "summary": "Inverness aerodrome traffic zone deactivated and aerodrome closed at 0730-0815, 1000-1045 and 1230-1300; emergency helicopter flights may still operate.",
+ "summary_of": "691998cbafe9",
+ "text": "INVERNESS ATZ DEACTIVATED. AD CLOSED. HELIMED AND COASTGUARD MAY\nSTILL OPR FM THE HEL EMERG SERVICES BASES. PILOTS TRANSITTING THE\nAREA ARE ADVISED TO MONITOR 122.605MHZ. TIMES MAY BE SUBJECT TO SHORT\nNOTICE CHANGE. ALL DEP MUST BE AIRBORNE 15 MIN BEFORE CLOSURE.",
+ "to": "2026-12-19T13:00Z",
+ "type": "N",
+ "upper": ""
+}

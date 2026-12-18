@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.7667,
+  0.1
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-18T17:50Z",
+ "from": "2026-12-22T08:00Z",
+ "id": "H8156/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WCLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Kite flying within 1 nautical mile of Seaford kite flying site, Kent, up to 3000 ft above ground, between sunrise and sunset.",
+ "summary_of": "491b902988e0",
+ "text": "KITE FLYING WI 1NM RADIUS OF 504557N 0000619E (SEAFORD KITE\nFLYING SITE, KENT). MAX HGT 3000FT AGL. FOR INFO 07448 298238.\nAR-2026-11800/01.",
+ "to": "2026-12-28T16:01Z",
+ "type": "N",
+ "upper": "3400FT AMSL"
+}

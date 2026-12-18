@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.0333,
+  -1.6833
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-18T17:50Z",
+ "from": "2026-12-18T23:00Z",
+ "id": "I8586/26",
+ "loc": [
+  "EGNT"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "2300-0530",
+ "summary": "Aerodrome EGNT closed to non-scheduled traffic 2300-0530 daily; Newcastle controlled airspace remains active.",
+ "summary_of": "5103f25ce6c0",
+ "text": "AD CLSD TO NON-SCHEDULED TFC. ATS SHALL BE TACTICALLY MANAGED\nTO ACCOMMODATE PLANNED MOVEMENTS. BASED TFC OFF SCHEDULE WILL BE \nACCEPTED. NEWCASTLE CTA/CTR/ATZ REMAINS ACTIVE. OVERFLYING ACFT \nREQUIRING A CROSSING CLEARANCE SHOULD FILE A FLIGHTPLAN.",
+ "to": "2026-12-23T05:30Z",
+ "type": "N",
+ "upper": ""
+}
