@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.95,
+  -3.3667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-18T00:27Z",
+ "from": "2026-12-17T22:35Z",
+ "id": "I8577/26",
+ "loc": [
+  "EGPH"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway Alpha closed between taxiway points A9 and A14 at aerodrome EGPH.",
+ "summary_of": "e55e199c42e6",
+ "text": "TWY ALPHA CLSD BTN A9-A14",
+ "to": "2026-12-18T05:30Z",
+ "type": "N",
+ "upper": ""
+}
