@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.0333,
+  -1.6833
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-19T17:34Z",
+ "from": "2026-12-26T14:00Z",
+ "id": "I8212/26",
+ "loc": [
+  "EGNT"
+ ],
+ "lower": "",
+ "q": "FAXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone activity within 0.2 nautical miles of Leazes Park, Newcastle upon Tyne, up to 500 feet above ground level and 800 feet above sea level.",
+ "summary_of": "ca49a1dc1803",
+ "text": "UAS OPR WI 0.2NM RADIUS OF 545835N 0013731W (LEAZES PARK, \nNEWCASTLE UPON TYNE). MAX HGT 500FT AGL, 800FT AMSL. FOR INFO \n01992 924779. AR-2026-11362/01.",
+ "to": "2026-12-26T23:30Z",
+ "type": "N",
+ "upper": ""
+}

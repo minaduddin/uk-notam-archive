@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.75,
+  -1.5833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-19T17:34Z",
+ "from": "2026-12-20T10:30Z",
+ "id": "Q1640/26",
+ "loc": [
+  "EGVN"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Crane near RAF Brize Norton, up to 82 feet above ground level and 172 feet above sea level.",
+ "summary_of": "d78d5d114006",
+ "text": "CRANE OPR PSN 514511.1N 0013455.4W (RAF BRIZE NORTON)\n82FT AGL / 172FT AMSL",
+ "to": "2026-12-20T12:30Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.6167,
+  -5.8667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-19T17:34Z",
+ "from": "2026-12-19T15:10Z",
+ "id": "I8611/26",
+ "loc": [
+  "EGAC"
+ ],
+ "lower": "",
+ "q": "MRXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 04/22 guard light on the left side of holding point Tango at EGAC is unserviceable.",
+ "summary_of": "06ba499475a7",
+ "text": "RWY 04/22 GUARD LIGHT LEFT HAND SIDE OF HOLDING POINT TANGO IS\nU/S.",
+ "to": "2026-12-24T21:30Z",
+ "type": "N",
+ "upper": ""
+}
