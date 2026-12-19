@@ -1,0 +1,25 @@
+{
+ "coord": [
+  49.9167,
+  -6.3
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-19T13:05Z",
+ "from": "2026-12-26T08:15Z",
+ "id": "L7914/26",
+ "loc": [
+  "EGHE"
+ ],
+ "lower": "",
+ "q": "AZCD",
+ "radius": 2,
+ "removed": null,
+ "sched": "0815-1215 1315-1730",
+ "summary": "Scilly Isles St Marys aerodrome closed and its airspace deactivated, except for search and rescue and emergency flights, 0815-1215 and 1315-1730.",
+ "summary_of": "e8b88577c048",
+ "text": "SCILLY ISLES/ST MARYS ATZ DEACTIVATED, AD CLSD. AVBL TO SAR AND \nEMERG FLIGHTS ONLY.",
+ "to": "2026-12-26T17:30Z",
+ "type": "N",
+ "upper": ""
+}

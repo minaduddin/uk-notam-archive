@@ -1,0 +1,25 @@
+{
+ "coord": [
+  59.8333,
+  -1.3
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-19T13:05Z",
+ "from": "2026-12-26T07:45Z",
+ "id": "I8477/26",
+ "loc": [
+  "EGPB"
+ ],
+ "lower": "",
+ "q": "AECA",
+ "radius": 19,
+ "removed": null,
+ "sched": "",
+ "summary": "Revised Sumburgh airspace and air traffic service hours, 1045-1600 on 26 December and 2 January.",
+ "summary_of": "d41d434855f9",
+ "text": "SUMBURGH REVISED CTA/CTR/ATZ ACTIVATION AND ATS OPR HR\n26 DEC 1045-1600\n02 JAN 1045-1600",
+ "to": "2027-01-02T16:00Z",
+ "type": "N",
+ "upper": ""
+}

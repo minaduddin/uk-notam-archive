@@ -1,0 +1,26 @@
+{
+ "coord": [
+  53.5667,
+  3.3
+ ],
+ "est": false,
+ "fir": "EHXX",
+ "first_seen": "2026-12-19T13:05Z",
+ "from": "2026-12-19T10:07Z",
+ "id": "B1478/26",
+ "loc": [
+  "EHAA",
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WSLW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Flaring operations at Triton 10, from the surface to 1,000 ft above sea level, within 1 nautical mile.",
+ "summary_of": "d7b0f5dfad31",
+ "text": "FLARING OPERATIONS AT TRITON 10 (ACP K07-FA-1), PSN 5334N 00318E.",
+ "to": "2027-01-19T12:00Z",
+ "type": "N",
+ "upper": "1000FT AMSL"
+}

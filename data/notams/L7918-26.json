@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4,
+  -3.4333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-19T13:05Z",
+ "from": "2026-12-23T17:00Z",
+ "id": "L7918/26",
+ "loc": [
+  "EGSY"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGSY closed except for authorised helicopter emergency service operations.",
+ "summary_of": "9dd13a7118cd",
+ "text": "AD CLOSED EXCEPT FOR AUTHORISED ROTARY EMERG SERVICE OPS",
+ "to": "2027-01-04T09:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.6667,
+  -0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-19T13:05Z",
+ "from": "2026-12-26T08:00Z",
+ "id": "H8130/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "0800-1700",
+ "summary": "Large model aircraft flying within 0.5 nautical miles of Winterton, Lincolnshire, up to 1,600 ft above sea level, 0800-1700 daily.",
+ "summary_of": "bc14e9e49340",
+ "text": "FLYING OF LARGE MODEL ACFT WI 0.5NM RADIUS OF 533943N 0003340W\n(WINTERTON MODEL AIRCRAFT FLYING, LINCOLNSHIRE). FOR INFO \n07508 525011. AR-2026-11745/01.",
+ "to": "2027-03-27T17:00Z",
+ "type": "N",
+ "upper": "1600FT AMSL"
+}

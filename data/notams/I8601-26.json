@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.45,
+  -3.0333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-19T13:05Z",
+ "from": "2026-12-25T07:45Z",
+ "id": "I8601/26",
+ "loc": [
+  "EGPN"
+ ],
+ "lower": "",
+ "q": "AZCD",
+ "radius": 2,
+ "removed": null,
+ "sched": "DEC 25 28 JAN 01 04 0745-1830",
+ "summary": "Dundee aerodrome closed and its airspace deactivated on 25 and 28 December and 1 and 4 January, 0745-1830.",
+ "summary_of": "767300ed6092",
+ "text": "DUNDEE ATZ DEACTIVATED, AD CLOSED",
+ "to": "2027-01-04T18:30Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  49.9167,
+  -6.3
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-19T13:05Z",
+ "from": "2026-12-19T12:30Z",
+ "id": "L7912/26",
+ "loc": [
+  "EGHE"
+ ],
+ "lower": "",
+ "q": "AZCA",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Scilly Isles St Marys aerodrome open and its airspace activated.",
+ "summary_of": "a5cdb78445fb",
+ "text": "SCILLY ISLES/ST MARYS ATZ ACTIVATED, AD OPEN",
+ "to": "2026-12-19T17:30Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.4833,
+  -7.3667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-19T13:05Z",
+ "from": "2026-12-19T13:15Z",
+ "id": "I8604/26",
+ "loc": [
+  "EGPL"
+ ],
+ "lower": "",
+ "q": "AZCA",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Benbecula aerodrome open with airspace active, and prior permission required for all flights.",
+ "summary_of": "2686d469f378",
+ "text": "BENBECULA ATZ ACTIVE. AD/APP/TWR/ATIS ADDN HR OF OPR. RFFS CAT 3.\nAD REMAINS STRICTLY PPR.",
+ "to": "2026-12-19T14:45Z",
+ "type": "N",
+ "upper": ""
+}

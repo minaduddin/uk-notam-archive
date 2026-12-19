@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.6167,
+  -1.0167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-19T13:05Z",
+ "from": "2026-12-26T10:00Z",
+ "id": "L7636/26",
+ "loc": [
+  "EGBG"
+ ],
+ "lower": "SFC",
+ "q": "WPLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Dropping of articles within 2 nautical miles of Leicester aerodrome, from the surface to 2,600 ft above sea level.",
+ "summary_of": "3118ac142303",
+ "text": "DROPPING OF ARTICLES WI 2NM RADIUS OF 523632N 0010124W (LEICESTER\nAD). FOR INFO 01162 592360. AR-2026-9498/03.",
+ "to": "2026-12-26T16:00Z",
+ "type": "N",
+ "upper": "2600FT AMSL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.5,
+  -1.8833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-19T13:05Z",
+ "from": "2026-12-26T12:00Z",
+ "id": "C8255/26",
+ "loc": [
+  "EGBB"
+ ],
+ "lower": "",
+ "q": "GWXX",
+ "radius": 8,
+ "removed": null,
+ "sched": "",
+ "summary": "Satellite navigation (GPS) and radio jamming near Aston, Birmingham, affecting aircraft within 6 nautical miles from the surface to 36,900 ft or above.",
+ "summary_of": "7a399e551ebb",
+ "text": "GNSS (GPS) SIGNAL AND RADIO FREQUENCY JAMMING. JAMMERS LOCATED WI\n1NM RADIUS PSN 523026N 0015248W (ASTON). ACTIVITY MAY AFFECT ACFT\nWI 6NM SFC TO 36900FT AMSL OR ABOVE (ALL DIRECTIONS). MAY ALSO\nAFFECT AIRBORNE ELECTRONIC SITUATIONAL AWARENESS DEVICES AND UAS\nCONTROL. GNSS (GPS) RECEIVERS MAY SUFFER INTERMITTENT / TOTAL\nFAILURE OR GIVE INCORRECT POSITION INFO. SOME ELECTRONIC\nSITUATIONAL AWARENESS DEVICES AND UAS SYSTEMS MAY SUFFER\nINTERMITTENT / TOTAL FAILURE OR GIVE INCORRECT NOTIFICATION. FOR\nINFO / CEASE JAMMING 07387 098325 / 07823 427514. AR-2026-6722/01.",
+ "to": "2026-12-26T19:00Z",
+ "type": "N",
+ "upper": ""
+}

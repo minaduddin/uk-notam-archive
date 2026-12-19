@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.7667,
+  -3.0333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-19T13:05Z",
+ "from": "2026-12-24T07:00Z",
+ "id": "C8373/26",
+ "loc": [
+  "EGNH"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Revised opening hours at aerodrome EGNH, with closures on 25 December and 1 January and 0700-2000 on 27-30 December.",
+ "summary_of": "ac245345976d",
+ "text": "REVISED AD OPR HR:\n24 DEC    0700-1400\n25 DEC    CLOSED\n26 DEC    0700-1400\n27-30 DEC 0700-2000\n31 DEC    0700-1400\n01 JAN    CLOSED",
+ "to": "2027-01-01T20:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.0667,
+  -0.6167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-19T13:05Z",
+ "from": "2026-12-19T11:41Z",
+ "id": "L7933/26",
+ "loc": [
+  "EGTC"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGTC open only for pre-arranged movements during specified hours due to an external telecommunications failure.",
+ "summary_of": "4a8809b6dce0",
+ "text": "AD WIL BE OPEN FOR PRE-ARRANGED MOVMENTS ONLY DURING SPECIFIED \nOPERATIONAL HOURS DUE TO AN EXTERNAL TELECOMMUNICATIONS FAILURE.",
+ "to": "2027-01-10T19:00Z",
+ "type": "N",
+ "upper": ""
+}

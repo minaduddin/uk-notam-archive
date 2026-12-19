@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.35,
+  0.5
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-19T13:05Z",
+ "from": "2026-12-19T09:44Z",
+ "id": "L7927/26",
+ "loc": [
+  "EGTO"
+ ],
+ "lower": "",
+ "q": "MXLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Parallel and eastern taxiways at EGTO closed to fixed-wing aircraft movements.",
+ "summary_of": "13fa623fc196",
+ "text": "PARALLEL AND EASTERN TAXIWAYS CLSD TO FIXED-WING ACFT MOVEMENTS.",
+ "to": "2026-12-19T17:30Z",
+ "type": "N",
+ "upper": ""
+}
