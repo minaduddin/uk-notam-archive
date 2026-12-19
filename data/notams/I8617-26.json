@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.55,
+  -4.05
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-19T20:29Z",
+ "from": "2026-12-19T21:00Z",
+ "id": "I8617/26",
+ "loc": [
+  "EGPE"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Inverness aerodrome hours of operation, including air traffic, weather and fire services, have been extended.",
+ "summary_of": "4f1c8d2f2d0c",
+ "text": "INVERNESS AD/ATS/MET/RFFS HR OF OPR EXTD.",
+ "to": "2026-12-19T22:45Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  58.4667,
+  -3.1
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-19T20:29Z",
+ "from": "2026-12-19T19:50Z",
+ "id": "I8619/26",
+ "loc": [
+  "EGPC"
+ ],
+ "lower": "",
+ "q": "AZCA",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Wick airspace restriction active within 2 nautical miles, with aerodrome and flight information service hours extended.",
+ "summary_of": "11097e1ac823",
+ "text": "WICK ATZ ACTIVATED. AD AND AFIS ADDITIONAL HOURS OF OPERATION, OUT\nOF HOURS INDEMNITIES SUSPENDED",
+ "to": "2026-12-19T21:15Z",
+ "type": "N",
+ "upper": ""
+}
