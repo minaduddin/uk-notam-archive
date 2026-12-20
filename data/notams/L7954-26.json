@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.0667,
+  -0.6167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-20T19:32Z",
+ "from": "2026-12-20T15:00Z",
+ "id": "L7954/26",
+ "loc": [
+  "EGTC"
+ ],
+ "lower": "",
+ "q": "STXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Operational telephone numbers published for Cranfield Approach (01234 754030) and Cranfield Assistant (01234 754031).",
+ "summary_of": "15bb3844bc91",
+ "text": "PHONE NUMBERS FOR OPERATIONAL CALLS ARE AS FOLLOWS:\nCRANFIELD APPROACH: 01234 754030\nCRANFIELD ASSISTANT: 01234 754031",
+ "to": "2027-01-10T19:00Z",
+ "type": "N",
+ "upper": ""
+}

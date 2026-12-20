@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.95,
+  -3.2
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-20T19:32Z",
+ "from": "2026-12-27T16:30Z",
+ "id": "I8375/26",
+ "loc": [
+  "EGPH"
+ ],
+ "lower": "SFC",
+ "q": "WOLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "27-30 1630-0200, 31 0200-0400 0700-0900 1030-1130 1630-0200",
+ "summary": "Laser display within 1 nautical mile of West Princes Street Gardens, Edinburgh, from ground level upwards, on specified days and times.",
+ "summary_of": "a9b3c1216080",
+ "text": "LASER DISPLAY WI 1NM RADIUS OF 555702N 0031200W (WEST PRINCES \nSTREET GARDENS, EDINBURGH).  FOR INFO 07775 603335. AR-2026-9925/07.",
+ "to": "2027-01-01T02:00Z",
+ "type": "N",
+ "upper": "UNL"
+}

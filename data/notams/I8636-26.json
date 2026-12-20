@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.4833,
+  -7.3667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-20T19:32Z",
+ "from": "2026-12-20T18:00Z",
+ "id": "I8636/26",
+ "loc": [
+  "EGPL"
+ ],
+ "lower": "",
+ "q": "AZCA",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Benbecula aerodrome traffic zone active, with extended operating hours and rescue and fire fighting category 5; prior permission required.",
+ "summary_of": "e4cb459fb823",
+ "text": "BENBECULA ATZ ACTIVE. AD/APP/TWR/ATIS ADDN HR OF OPS. RFFS CAT 5. \nAD REMAINS STRICTLY PPR.",
+ "to": "2026-12-20T20:00Z",
+ "type": "N",
+ "upper": ""
+}

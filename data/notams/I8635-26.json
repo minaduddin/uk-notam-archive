@@ -1,0 +1,25 @@
+{
+ "coord": [
+  58.45,
+  -3.0667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-20T19:32Z",
+ "from": "2026-12-20T16:49Z",
+ "id": "I8635/26",
+ "loc": [
+  "EGPC"
+ ],
+ "lower": "",
+ "q": "NLAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Locator beacon WCK/WICK on 344 kHz unserviceable at EGPC, so non-directional beacon approaches are not available.",
+ "summary_of": "f80b785439e2",
+ "text": "LOCATOR WCK/WICK 344KHZ U/S RNP, NDB APPROACHES NOT AVBL",
+ "to": "2026-12-21T17:15Z",
+ "type": "N",
+ "upper": ""
+}
