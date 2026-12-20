@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.3833,
+  0.5167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-20T15:11Z",
+ "from": "2026-12-25T00:00Z",
+ "id": "L7951/26",
+ "loc": [
+  "EGTO"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Lit crane near Chatham, Kent, reaching 283 ft above sea level (224 ft above ground).",
+ "summary_of": "317177c7ec85",
+ "text": "LIT CRANE AT PSN 512253N 0003126E (CHATHAM, KENT). HGT 283FT AMSL,\n224FT AGL",
+ "to": "2027-03-01T23:59Z",
+ "type": "N",
+ "upper": ""
+}

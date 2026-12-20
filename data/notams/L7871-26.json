@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.0667,
+  -0.6167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-20T15:11Z",
+ "from": "2026-12-27T09:00Z",
+ "id": "L7871/26",
+ "loc": [
+  "EGTC"
+ ],
+ "lower": "",
+ "q": "FUAU",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Fuelling services not available at EGTC.",
+ "summary_of": "7dbd6efe3c13",
+ "text": "FUELLING SERVICES NOT AVBL",
+ "to": "2026-12-28T18:00Z",
+ "type": "N",
+ "upper": ""
+}

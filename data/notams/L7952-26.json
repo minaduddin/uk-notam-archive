@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.5167,
+  -2.2667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-20T15:11Z",
+ "from": "2026-12-20T13:00Z",
+ "id": "L7952/26",
+ "loc": [
+  "EGBO"
+ ],
+ "lower": "",
+ "q": "MRLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 04/22 at EGBO closed for take-off and landing, with taxiing only permitted.",
+ "summary_of": "3b74d06bf3a0",
+ "text": "RWY 04/22 NOT AVBL FOR TKOF OR LDG. TAXIING ONLY.",
+ "to": "2027-02-01T17:00Z",
+ "type": "N",
+ "upper": ""
+}

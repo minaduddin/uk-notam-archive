@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.3333,
+  -0.7833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-20T15:11Z",
+ "from": "2026-12-27T09:30Z",
+ "id": "H8087/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 2,
+ "removed": null,
+ "sched": "0930-2000",
+ "summary": "Large model aircraft flying within 1 nautical mile of Littleborough, up to 1,100 feet, from 0930 to 2000.",
+ "summary_of": "f924a2243f18",
+ "text": "FLYING OF LARGE MODEL ACFT WI 1NM RADIUS OF 531943N 0004728W\n(0.9NM WSW OF LITTLEBOROUGH).  FOR INFO 07710 863042 / \n07865 936556. AR-2026-11609/01.",
+ "to": "2027-03-26T20:00Z",
+ "type": "N",
+ "upper": "1100FT AMSL"
+}

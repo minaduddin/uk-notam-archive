@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.2833,
+  -0.95
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-20T15:11Z",
+ "from": "2026-12-27T09:00Z",
+ "id": "L7075/26",
+ "loc": [
+  "EGNE"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Reduced aerodrome opening hours at EGNE, 0900-1600.",
+ "summary_of": "c08af1ce3ca5",
+ "text": "REDUCED AD OPENING HOURS:\n0900-1600",
+ "to": "2026-12-30T18:00Z",
+ "type": "N",
+ "upper": ""
+}

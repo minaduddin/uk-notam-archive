@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5667,
+  0.7
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-20T15:11Z",
+ "from": "2026-12-25T09:00Z",
+ "id": "B2072/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "SEAU",
+ "radius": 25,
+ "removed": null,
+ "sched": "",
+ "summary": "Southend lower airspace radar service not available, so transit requests for controlled airspace may be declined.",
+ "summary_of": "f8b7f440ece5",
+ "text": "SOUTHEND LOWER AIRSPACE RADAR SERVICE NOT AVBL. REQUESTS FOR \nCLASS D AIRSPACE TRANSITS MAY BE DECLINED. PILOTS ARE ENCOURAGED TO \nMAKE USE OF THE SOUTHEND FREQUENCY MONITORING CODE 5050 IF REMAINING \nOUTSIDE CONTROLLED AIRSPACE.",
+ "to": "2026-12-25T18:00Z",
+ "type": "N",
+ "upper": ""
+}

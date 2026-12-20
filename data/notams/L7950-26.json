@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.35,
+  0.5
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-20T15:11Z",
+ "from": "2026-12-20T09:13Z",
+ "id": "L7950/26",
+ "loc": [
+  "EGTO"
+ ],
+ "lower": "",
+ "q": "MRLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runways 02L/20R and 02R/20L at EGTO not available for fixed-wing aircraft movements.",
+ "summary_of": "d32f43d069f6",
+ "text": "RWY 02L/20R AND RWY 02R/20L NOT AVBL FOR FIXED WING ACFT MOVEMENTS",
+ "to": "2026-12-20T17:30Z",
+ "type": "N",
+ "upper": ""
+}

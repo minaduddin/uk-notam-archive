@@ -1,0 +1,25 @@
+{
+ "coord": [
+  58.95,
+  -2.9
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-20T15:11Z",
+ "from": "2026-12-20T20:00Z",
+ "id": "I8630/26",
+ "loc": [
+  "EGPA"
+ ],
+ "lower": "",
+ "q": "AZCA",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Kirkwall airspace activated, with extended opening hours, fire cover category 5, and prior permission required.",
+ "summary_of": "6e747908059f",
+ "text": "KIRKWALL ATZ ACTIVATED. AD/APP/TWR/ATIS/MET HOURS OF OPERATION\nEXTENDED, FIRE AND RESCUE CAT5. AD REMAINS STRICTLY PPR.",
+ "to": "2026-12-20T20:15Z",
+ "type": "N",
+ "upper": ""
+}

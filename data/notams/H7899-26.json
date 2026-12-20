@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4,
+  -0.0833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-20T15:11Z",
+ "from": "2026-12-27T13:00Z",
+ "id": "H7899/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone activity within a 0.2 nautical mile radius of South Norwood, up to 500 feet above ground.",
+ "summary_of": "d081333a8dc9",
+ "text": "UAS OPR WI 0.2NM RADIUS OF 512400N 0000519W (SOUTH NORWOOD). MAX\nHGT 500FT AGL. FOR INFO 01992 924779. AR-2026-11363/01.",
+ "to": "2026-12-27T23:00Z",
+ "type": "N",
+ "upper": "900FT AMSL"
+}

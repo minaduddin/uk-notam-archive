@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.3333,
+  -5.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-20T15:11Z",
+ "from": "2026-12-24T09:00Z",
+ "id": "E381/26",
+ "loc": [
+  "EGTP"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome closed at EGTP.",
+ "summary_of": "537948c0bcaf",
+ "text": "AD CLOSED",
+ "to": "2026-12-29T17:00Z",
+ "type": "N",
+ "upper": ""
+}

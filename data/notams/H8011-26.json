@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.1333,
+  -0.3833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-20T15:11Z",
+ "from": "2026-12-27T09:00Z",
+ "id": "H8011/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 2,
+ "removed": null,
+ "sched": "0900-2000",
+ "summary": "Large model aircraft flying within 1 nautical mile of Wold Newton, up to 2,000 feet, from 0900 to 2000.",
+ "summary_of": "e6f3eb8acfcc",
+ "text": "FLYING OF LARGE MODEL ACFT WI 1NM RADIUS OF 540815N 0002238W\n(WOLD NEWTON).  FOR INFO 07483 223878. AR-2026-11525/01.",
+ "to": "2027-03-27T20:00Z",
+ "type": "N",
+ "upper": "2000FT AMSL"
+}

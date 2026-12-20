@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.0,
+  -3.8333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-20T15:11Z",
+ "from": "2026-12-21T00:00Z",
+ "id": "B2073/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "",
+ "q": "PTXX",
+ "radius": 120,
+ "removed": null,
+ "sched": "",
+ "summary": "Low atmospheric pressure forecast, with caution advised for flights to or from Glasgow, Edinburgh, Prestwick, Aberdeen, Newcastle and Belfast.",
+ "summary_of": "28e20af2c360",
+ "text": "LOW ATMOSPHERIC PRESSURE IS FORECAST. ALL PILOTS, ESPECIALLY \nTHOSE INBD TO OR OUBD FM GLASGOW, EDINBURGH, PRESTWICK, ABERDEEN, \nNEWCASTLE, BELFAST ALDERGROVE AND BELFAST CITY ARE TO EXER CTN WHEN \nDES OR CMB THROUGH THE TRL/ALT DUE TO THE SIG DIFFERENCE BTN THE AD \nQNH AND THE STD PRESSURE SETTING.",
+ "to": "2026-12-21T23:59Z",
+ "type": "N",
+ "upper": ""
+}
