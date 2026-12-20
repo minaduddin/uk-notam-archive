@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.65,
+  -6.2167
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-20T02:16Z",
+ "from": "2026-12-20T00:14Z",
+ "id": "I8621/26",
+ "loc": [
+  "EGAA"
+ ],
+ "lower": "",
+ "q": "MXXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Incorrect light colours on taxiway Alpha Lead at EGAA, from holding point A2 onto runway 25; taxiway withdrawn in low visibility conditions.",
+ "summary_of": "4cc323518ca6",
+ "text": "TWY ALPHA LEAD ON LIGHTS INCORRECT COLOUR CODING FROM HOLDING \nPOINT A2 ONTO RWY 25. TWY WILL BE WITHDRAWN FROM SERVICE DURING LVP \nCONDITIONS",
+ "to": "2026-12-31T23:59Z",
+ "type": "N",
+ "upper": ""
+}

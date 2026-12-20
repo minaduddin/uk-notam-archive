@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.8,
+  -1.7333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-20T02:16Z",
+ "from": "2026-12-26T23:59Z",
+ "id": "C6586/26",
+ "loc": [
+  "EGNM"
+ ],
+ "lower": "",
+ "q": "AECD",
+ "radius": 18,
+ "removed": null,
+ "sched": "SAT-SUN 2359-0600, MON-FRI 2300-0600",
+ "summary": "Leeds Bradford Airport's controlled airspace is switched off overnight, the airport is closed and no air traffic service is available.",
+ "summary_of": "0dc159f79197",
+ "text": "LEEDS BRADFORD CTA, CTR, ATZ DEACTIVATED, AD CLSD, ATS NOT AVBL.  \nAIRSPACE REVERTS TO CLASS G. SUITABLY EQUIPPED ACFT WI LEEDS \nBRADFORD AIRSPACE SHOULD MONITOR LEEDS RADAR ON CH 134.580 AND \nSQUAWK EITHER 2677, ANY DISCRETE TASK SPECIFIC CODE, OR ANY DISCRETE \nCODE ALLOCATED BY ANOTHER UNIT. MET OBS UNVERIFIED",
+ "to": "2027-02-14T06:00Z",
+ "type": "N",
+ "upper": ""
+}

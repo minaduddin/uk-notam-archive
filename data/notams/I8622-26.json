@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.65,
+  -6.2167
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-20T02:16Z",
+ "from": "2026-12-20T00:19Z",
+ "id": "I8622/26",
+ "loc": [
+  "EGAA"
+ ],
+ "lower": "",
+ "q": "MXXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Steel plate on taxiway Charlie at EGAA, on the south side of the centreline opposite the air traffic control tower.",
+ "summary_of": "e49ea07e85fb",
+ "text": "STEEL PLATE ON TWY CHARLIE ON SOUTHSIDE OF CENTRELINE ABEAM ATC \nTWR",
+ "to": "2027-01-08T23:59Z",
+ "type": "N",
+ "upper": ""
+}
