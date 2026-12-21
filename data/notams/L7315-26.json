@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4833,
+  -0.1333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-21T01:57Z",
+ "from": "2026-12-28T00:01Z",
+ "id": "L7315/26",
+ "loc": [
+  "EGLW"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Crane operating up to 335 ft above ground level, east of Battersea Power Station, London.",
+ "summary_of": "426d49a2bb79",
+ "text": "CRANE OPR AT PSN 512852N 0000823W (EAST OF BATTERSEA POWER \nSTATION, LONDON) UP TO 335FT AGL/355FT AMSL. FOR INFO CTC 07441 \n667238. ON EXPIRY OF THIS NOTAM DETAILS WILL BE INCLUDED IN THE UK \nAIP ENR 5.4 AR-2026-11064/02.",
+ "to": "2027-03-28T23:59Z",
+ "type": "N",
+ "upper": ""
+}
