@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.0167,
+  -7.45
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-21T18:50Z",
+ "from": "2026-12-21T13:40Z",
+ "id": "I8654/26",
+ "loc": [
+  "EGPR"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Revised opening hours at aerodrome EGPR, with it closed on some days and shorter hours on others.",
+ "summary_of": "1af577b663f6",
+ "text": "REVISED AD HR\nMON 21 1330 CLOSED\nTUE 22 - THU 24TH 1030-1330\nFRI 25 CLOSED\nSAT 26 1400-1515\nSUN 27 1115-1230\nMON 28 - THU 31 1330-1530\nFRI 01 JAN CLOSED\nSAT 02 - SUN 03 1100-1245\nMON 04 1100-1430",
+ "to": "2027-01-04T15:30Z",
+ "type": "N",
+ "upper": ""
+}

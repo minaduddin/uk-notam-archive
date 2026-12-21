@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.4667,
+  -5.4
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-21T18:50Z",
+ "from": "2026-12-21T16:00Z",
+ "id": "I8655/26",
+ "loc": [
+  "EGEO"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGEO closed to all traffic except emergency services and locally based aircraft operating with indemnity.",
+ "summary_of": "f70d44e67532",
+ "text": "AD CLSD TO ALL TFC EXCEPT EMERG SERVICES AND LOCAL BASED ACFT OPR \nWITH INDEMNITY",
+ "to": "2027-01-03T09:45Z",
+ "type": "N",
+ "upper": ""
+}

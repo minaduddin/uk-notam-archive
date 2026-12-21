@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.9,
+  0.45
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-21T18:50Z",
+ "from": "2026-12-24T08:30Z",
+ "id": "L7967/26",
+ "loc": [
+  "EGSL"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGSL closed.",
+ "summary_of": "0db23ee41fc6",
+ "text": "AD CLSD",
+ "to": "2027-01-01T21:00Z",
+ "type": "N",
+ "upper": ""
+}

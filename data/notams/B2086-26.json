@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.75,
+  -2.8833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-21T18:50Z",
+ "from": "2026-12-21T14:45Z",
+ "id": "B2086/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "SEAH",
+ "radius": 40,
+ "removed": null,
+ "sched": "",
+ "summary": "Warton lower airspace radar service hours amended, with the service closed on certain days.",
+ "summary_of": "3424ccf1ffa6",
+ "text": "WARTON LOWER AIRSPACE RADAR SER AMENDED OPR HR :\nDEC 21    1445-1700 \nDEC 22-23 0800-1600 \nDEC 24-JAN 04 CLSD \nJAN 05-08 0800-1600 \nJAN 11    0800-1700 \nJAN 12-14 0800-1600 \nJAN 15    CLSD \nJAN 18-21 0800-1600 \nJAN 22    CLSD \nJAN 25-28 0800-1600 \nJAN 29    CLSD",
+ "to": "2027-01-29T17:00Z",
+ "type": "N",
+ "upper": ""
+}

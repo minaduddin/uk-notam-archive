@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.3333,
+  -3.6833
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-21T18:50Z",
+ "from": "2026-12-22T08:48Z",
+ "id": "H8163/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "FL100",
+ "q": "WGLW",
+ "radius": 53,
+ "removed": null,
+ "sched": "",
+ "summary": "Glider flying without transponder over a large area of Scottish airspace between 10,000 ft and 19,500 ft.",
+ "summary_of": "edbe467d12c3",
+ "text": "GLD FLY WO SSR TRANSPONDER WI 564500N 0044500W - 564500N 0022000W \n- 560700N 0023000W - 560703N 0040000W - 561400N 0040926W - \n555330N 0050000W - 564500N 0044500W (SCOTTISH FIR)",
+ "to": "2026-12-22T15:36Z",
+ "type": "N",
+ "upper": "FL195"
+}

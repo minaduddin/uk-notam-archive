@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.5167,
+  -4.6
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-21T18:50Z",
+ "from": "2026-12-24T22:00Z",
+ "id": "I8657/26",
+ "loc": [
+  "EGPK"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "No handling or fixed-base operator services available at aerodrome EGPK.",
+ "summary_of": "fca7ff185e75",
+ "text": "NO HANDLING OR FIXED BASED OPR SERVICES AVBL",
+ "to": "2026-12-26T03:30Z",
+ "type": "N",
+ "upper": ""
+}

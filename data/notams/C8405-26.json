@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.5667,
+  -0.35
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-21T18:50Z",
+ "from": "2026-12-21T13:38Z",
+ "id": "C8405/26",
+ "loc": [
+  "EGNJ"
+ ],
+ "lower": "",
+ "q": "SPLT",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Humberside radar using a backup system with reduced low-level coverage, so aircraft may not be visible.",
+ "summary_of": "0bb093fe15d5",
+ "text": "HUMBERSIDE RADAR OPR USING BACKUP SECONDARY RADAR WITH REDUCED LOW\nLEVEL COVERAGE. ACFT OPR WI 20NM OF HUMBERSIDE AD ARE REQ TO CALL\nHUMBERSIDE RADAR ON CH 119.130. ACFT MAY NOT BE VISIBLE DUE REDUCED\nSURVEILLANCE COVERAGE AT LOW LEVEL.",
+ "to": "2027-02-28T21:45Z",
+ "type": "R",
+ "upper": ""
+}

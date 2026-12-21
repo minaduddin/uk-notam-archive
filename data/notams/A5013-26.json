@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.2,
+  0.1333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-21T18:50Z",
+ "from": "2026-12-24T06:30Z",
+ "id": "A5013/26",
+ "loc": [
+  "EGSC"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone flying permitted up to 400 ft above ground within 0.5 nautical miles of Cambridge.",
+ "summary_of": "cfedb33fd6a3",
+ "text": "UAS OPR WI 0.5NM PSN 521153N 0000822E (CAMBRIDGE) SFC TO 422FT\nAMSL/400FT AGL",
+ "to": "2026-12-24T08:00Z",
+ "type": "N",
+ "upper": "422FT AMSL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  58.4667,
+  -3.1
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-21T18:50Z",
+ "from": "2026-12-24T07:45Z",
+ "id": "I8653/26",
+ "loc": [
+  "EGPC"
+ ],
+ "lower": "",
+ "q": "AZCD",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Wick aerodrome airspace zone deactivated, with the aerodrome and air traffic services closed.",
+ "summary_of": "0596ffdafd49",
+ "text": "WICK ATZ DEACTIVATED. AD AND ATS CLSD",
+ "to": "2026-12-24T08:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.0,
+  -3.8333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-21T18:50Z",
+ "from": "2026-12-22T00:00Z",
+ "id": "B2077/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "",
+ "q": "PTXX",
+ "radius": 120,
+ "removed": null,
+ "sched": "",
+ "summary": "Low atmospheric pressure forecast affecting Glasgow, Edinburgh, Prestwick, Aberdeen, Newcastle and Belfast.",
+ "summary_of": "60df97f752a9",
+ "text": "LOW ATMOSPHERIC PRESSURE IS FCST. ALL PILOTS ARE TO EXER CTN, \nESPECIALLY THOSE INBD TO OR OUBD FM GLASGOW, EDINBURGH, PRESTWICK, \nABERDEEN, NEWCASTLE, BELFAST ALDERGROVE AND BELFAST CITY WHEN DES OR \nCMB THROUGH THE TRL/ALT DUE TO THE SIG DIFFERENCE BTN THE AD QNH AND \nTHE STD PRESSURE SETTING.",
+ "to": "2026-12-22T11:59Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.15,
+  -0.6667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-21T18:50Z",
+ "from": "2026-12-23T16:00Z",
+ "id": "H8178/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WOLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "1600-2300",
+ "summary": "Laser display within 1 nautical mile of Swinderby, unlimited height, 1600 to 2300 hours.",
+ "summary_of": "2111c569a021",
+ "text": "LASER DISPLAY WI 1NM RADIUS OF 530848N 0004002W (SWINDERBY).  FOR\nINFO 07403 168970. AR-2026-11827/01.",
+ "to": "2026-12-25T23:00Z",
+ "type": "N",
+ "upper": "UNL"
+}

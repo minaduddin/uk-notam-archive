@@ -14,7 +14,7 @@
  "lower": "",
  "q": "AFXX",
  "radius": 43,
- "removed": null,
+ "removed": "2026-12-21T18:50Z",
  "sched": "MON-THU 0730-0800 1600-1900, FRI 0730-1700 EXC DEC 04, DEC 04 \n1444-1700",
  "summary": "Several transponder mandatory zones and the Warton advisory radio area near EGNO deactivated, during set weekday hours.",
  "summary_of": "fb00126e11a7",

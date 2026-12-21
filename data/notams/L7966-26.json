@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.0667,
+  -0.6167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-21T18:50Z",
+ "from": "2026-12-21T12:23Z",
+ "id": "L7966/26",
+ "loc": [
+  "EGTC"
+ ],
+ "lower": "",
+ "q": "STXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Telephone numbers for operational calls at Cranfield: assistant 01234 754031 and approach 01234 754030.",
+ "summary_of": "3b3d05fbd6d0",
+ "text": "PHONE NUMBERS FOR OPERATIONAL CALLS ARE AS FOLLOWS:\nCRANFIELD ASSISTANT: 01234 754031 - ALL ATC GENERAL ENQUIRIES\nCRANFIELD APPROACH:  01234 754030 - TACTICAL ATC COORDINATION \nPURPOSES ONLY",
+ "to": "2027-01-10T19:00Z",
+ "type": "R",
+ "upper": ""
+}

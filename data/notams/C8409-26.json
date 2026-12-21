@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.95,
+  -1.35
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-21T18:50Z",
+ "from": "2026-12-21T16:44Z",
+ "id": "C8409/26",
+ "loc": [
+  "EGHI"
+ ],
+ "lower": "",
+ "q": "FFCH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Rescue and firefighting service category 7 at aerodrome EGHI.",
+ "summary_of": "01b350422f3e",
+ "text": "RFFS CAT 7",
+ "to": "2026-12-21T18:30Z",
+ "type": "N",
+ "upper": ""
+}

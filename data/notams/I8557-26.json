@@ -14,7 +14,7 @@
  "lower": "",
  "q": "FMLT",
  "radius": 5,
- "removed": null,
+ "removed": "2026-12-21T18:50Z",
  "sched": "",
  "summary": "Wind sensor for runway 33 at EGPB is unserviceable, so its readings are taken from the runway 09 wind sensor.",
  "summary_of": "6e64cdf7e8dd",

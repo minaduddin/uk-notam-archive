@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.8167,
+  -0.9167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-21T18:50Z",
+ "from": "2026-12-28T10:00Z",
+ "id": "H6980/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "DEC 28 JAN 01 1000-1700",
+ "summary": "Large model aircraft flying within 0.3 nautical miles of Thorney Island, up to 1,300 ft above sea level, 1000 to 1700 on listed days.",
+ "summary_of": "961c42e9a8c4",
+ "text": "FLYING OF LARGE MODEL ACFT WI 0.3NM RADIUS OF 504838N 0005525W\n(THORNEY ISLAND).  FOR INFO 07906 078495 / 07808 926007.\nAR-2026-9896/03.",
+ "to": "2027-01-01T17:00Z",
+ "type": "N",
+ "upper": "1300FT AMSL"
+}

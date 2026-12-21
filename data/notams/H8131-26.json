@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.8167,
+  -4.1333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-21T18:50Z",
+ "from": "2026-12-28T08:29Z",
+ "id": "H8131/26",
+ "loc": [
+  "EGFD"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 2,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Drone flying within 1.08 nautical miles of Llanbedr aerodrome, up to 1,800 ft above ground, between sunrise and sunset.",
+ "summary_of": "08d1cb84038c",
+ "text": "UAS OPR WI 1.08NM RADIUS OF 524901N 0040749W (LLANBEDR AD). MAX\nHGT 1800FT AGL. FOR INFO 07375 905933. AR-2026-11740/01.",
+ "to": "2027-03-22T18:33Z",
+ "type": "N",
+ "upper": "2100FT AMSL"
+}

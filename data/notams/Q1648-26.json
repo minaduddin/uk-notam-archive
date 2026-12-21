@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.65,
+  0.55
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-21T18:50Z",
+ "from": "2026-12-21T13:00Z",
+ "id": "Q1648/26",
+ "loc": [
+  "EGYM"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Marham aerodrome opening hours revised, with closures on most days and limited hours on others.",
+ "summary_of": "db8fec1ae860",
+ "text": "MARHAM AD OPR HR\n21    1045-1345\n22-26 CLOSED\n27    0855-1025\n28    CLOSED\n29    1605-1735\n30-31 CLOSED",
+ "to": "2026-12-31T23:59Z",
+ "type": "R",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.65,
+  0.55
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-21T18:50Z",
+ "from": "2026-12-21T13:16Z",
+ "id": "B2081/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "SEAH",
+ "radius": 30,
+ "removed": null,
+ "sched": "",
+ "summary": "Marham lower airspace radar service hours set for selected days in December.",
+ "summary_of": "38e3d792b880",
+ "text": "MARHAM LOWER AIRSPACE RADAR SERVICE HOURS\n21 DEC 1045-1345\n27 DEC 0855-1025\n29 DEC 1605-1735",
+ "to": "2026-12-29T18:00Z",
+ "type": "R",
+ "upper": ""
+}

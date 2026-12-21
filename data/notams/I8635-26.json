@@ -14,7 +14,7 @@
  "lower": "",
  "q": "NLAS",
  "radius": 5,
- "removed": null,
+ "removed": "2026-12-21T18:50Z",
  "sched": "",
  "summary": "Locator beacon WCK/WICK on 344 kHz unserviceable at EGPC, so non-directional beacon approaches are not available.",
  "summary_of": "f80b785439e2",

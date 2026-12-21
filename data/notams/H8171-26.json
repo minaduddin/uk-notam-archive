@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.0667,
+  -1.9167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-21T18:50Z",
+ "from": "2026-12-25T08:10Z",
+ "id": "H8171/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 2,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Drone flying within 1 nautical mile of Compton Chamberlayne, up to 400 ft above ground, between sunrise and sunset.",
+ "summary_of": "9bf20ba2c0f8",
+ "text": "UAS OPR WI 1NM RADIUS OF 510405N 0015526W (COMPTON CHAMBERLAYNE).\nMAX HGT 400FT AGL. FOR INFO 07826 918598. AR-2026-11821/01.",
+ "to": "2027-03-24T18:27Z",
+ "type": "N",
+ "upper": "1100FT AMSL"
+}

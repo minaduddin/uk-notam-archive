@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.3667,
+  -2.8667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-21T18:50Z",
+ "from": "2026-12-21T13:00Z",
+ "id": "Q1647/26",
+ "loc": [
+  "EGQL"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGQL closed.",
+ "summary_of": "b628a0594e20",
+ "text": "AD CLSD",
+ "to": "2026-12-31T23:59Z",
+ "type": "N",
+ "upper": ""
+}
