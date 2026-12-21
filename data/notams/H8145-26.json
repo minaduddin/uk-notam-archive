@@ -1,0 +1,26 @@
+{
+ "coord": [
+  55.0667,
+  -5.0
+ ],
+ "est": false,
+ "fir": "EGXX",
+ "first_seen": "2026-12-21T08:44Z",
+ "from": "2026-12-28T06:00Z",
+ "id": "H8145/26",
+ "loc": [
+  "EGTT",
+  "EGPX"
+ ],
+ "lower": "SFC",
+ "q": "WYLW",
+ "radius": 999,
+ "removed": null,
+ "sched": "0600-1600",
+ "summary": "Pipeline inspection flights in several low flying areas near EGTT and EGPX, up to 2,000 ft above ground, between 0600 and 1600.",
+ "summary_of": "dcd78a0be268",
+ "text": "PIPELINE INSPECTION NOTIFICATION PROCEDURE SYSTEM (PINS)\nWILL TAKE PLACE IN THE FOLLOWING LOW FLYING AREAS -\n4, 5, 6, 8, 9, 10, 11N, 11S, 12, 13, 14E, 16, 17, \nTHAMES VALLEY AVOIDANCE AREA\nMAX HEIGHT 2000FT AGL. 26/12/102/LFC",
+ "to": "2026-12-31T16:00Z",
+ "type": "N",
+ "upper": "6500FT AMSL"
+}
