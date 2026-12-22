@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.95,
+  -1.35
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-22T21:23Z",
+ "from": "2026-12-22T16:10Z",
+ "id": "C8421/26",
+ "loc": [
+  "EGHI"
+ ],
+ "lower": "",
+ "q": "CAXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Southampton Radar frequency 122.730 amended, with a range of 50 nautical miles up to 14,000 feet.",
+ "summary_of": "2e806ab1e55e",
+ "text": "SOUTHAMPTON RADAR CH 122.730, AMEND TO READ: DOC 50NM/14,000FT.\nUK AIP EGHI AD 2.18, UK AIP DATASET REFER.",
+ "to": "PERM",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.4333,
+  -5.0
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-22T21:23Z",
+ "from": "2026-12-22T19:33Z",
+ "id": "C8423/26",
+ "loc": [
+  "EGHQ"
+ ],
+ "lower": "",
+ "q": "AZCA",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Newquay aerodrome traffic zone activated; aerodrome open, with rescue and fire fighting category 6.",
+ "summary_of": "9c5b62c841bb",
+ "text": "NEWQUAY ATZ ACTIVATED. AD OPEN. RFFS CAT 6.",
+ "to": "2026-12-22T22:30Z",
+ "type": "R",
+ "upper": ""
+}

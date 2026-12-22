@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.8333,
+  -1.1667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-22T21:23Z",
+ "from": "2026-12-28T08:30Z",
+ "id": "Q1666/26",
+ "loc": [
+  "EGVF"
+ ],
+ "lower": "",
+ "q": "AZCD",
+ "radius": 2,
+ "removed": null,
+ "sched": "0830-1700",
+ "summary": "Fleetlands aerodrome traffic zone deactivated and heliport closed during set hours.",
+ "summary_of": "3cd0a5daa02d",
+ "text": "FLEETLANDS ATZ DEACTIVATED, HELIPORT CLSD",
+ "to": "2026-12-31T17:00Z",
+ "type": "N",
+ "upper": ""
+}

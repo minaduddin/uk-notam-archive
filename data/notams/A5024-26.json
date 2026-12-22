@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.85,
+  -0.4833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-22T21:23Z",
+ "from": "2026-12-23T00:00Z",
+ "id": "A5024/26",
+ "loc": [
+  "EGGW"
+ ],
+ "lower": "",
+ "q": "AEXX",
+ "radius": 13,
+ "removed": null,
+ "sched": "",
+ "summary": "Airspace notice for Luton: gliding areas in the Luton control area may be unavailable when gliding occurs at Dunstable Downs or RAF Halton.",
+ "summary_of": "e4134151e3f6",
+ "text": "REQ TO TRANSIT LUTON CTA 3, CTA 4, CTA 5 AND NW SECTOR OF CTR \nTHROUGH ACT GLIDING AREAS WILL NOT BE AVBL WHEN THERE IS GLIDING AT \nDUNSTABLE DOWNS OR RAF HALTON. REQ TO TRANSIT OTHER AREAS OF THE \nLUTON CTA/CTR MAY BE PERMITTED SUBJ TO CAPACITY. IT IS ADVISED THAT \nPRE FLT PLANNING SHOULD TAKE INTO ACCOUNT THE POSSIBILITY OF A \nREFUSAL OF A MORE DIRECT RTE REQ THROUGH THE ACT AREAS OF THE LUTON \nCTA/CTR. DOES NOT APPLY TO ANY ACFT FLYING IN ACCORDANCE WITH \nEXCEPTIONS STATED IN BRIEFING SHEET BFS 147/2026 WHICH ALSO CONTAINS \nA CHART. FURTHER DETAILS WWW.NATS.AERO/AIS/BRIEFINGSHEETS",
+ "to": "2027-02-04T23:59Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.9667,
+  -3.2667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-22T21:23Z",
+ "from": "2026-12-22T15:29Z",
+ "id": "L8003/26",
+ "loc": [
+  "EGNO"
+ ],
+ "lower": "",
+ "q": "AFXX",
+ "radius": 43,
+ "removed": null,
+ "sched": "DEC 22 23 0730-0800 1600-1900, DEC 25 0730-1700, DEC 24 28 29 30 \n31 0730-1900",
+ "summary": "Walney and Burbo Bank transponder mandatory zones and the Warton advisory radio area are deactivated.",
+ "summary_of": "a7d4dc4348f4",
+ "text": "THE FOLLOWING AREAS ARE DEACTIVATED\nWALNEY TRANSPONDER MANDATORY ZONE - SFC TO FL100 \nBURBO BANK TRANSPONDER MANDATORY ZONE AREA A - SFC  TO 3500FT \nBURBO BANK TRANSPONDER MANDATORY ZONE AREA B - SFC  TO 2000FT \nBURBO BANK TRANSPONDER MANDATORY ZONE AREA C - SFC  TO FL045 \nWARTON ADVISORY RADIO AREA - FL095 TO FL190.)",
+ "to": "2026-12-31T19:00Z",
+ "type": "R",
+ "upper": ""
+}

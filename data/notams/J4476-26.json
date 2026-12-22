@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.95,
+  -3.2
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-22T21:23Z",
+ "from": "2026-12-29T17:00Z",
+ "id": "J4476/26",
+ "loc": [
+  "EGPH"
+ ],
+ "lower": "SFC",
+ "q": "RTCA",
+ "radius": 2,
+ "removed": null,
+ "sched": "29 1700-0100, 31 1800-0200",
+ "summary": "Temporary restricted area for drones up to 1,600 feet above mean sea level within 1 nautical mile of Edinburgh.",
+ "summary_of": "7de681d3887d",
+ "text": "RESTRICTED AREA (TEMPORARY) ACTIVE FOR UAS ONLY WI 1NM RADIUS OF \n555655N 0031202W (EDINBURGH). DOES NOT APPLY TO ANY UAS FLYING IN \nACCORDANCE WITH EXCEPTIONS STATED IN THE AIC. AIC M 112/2026 REFERS. \nFURTHER DETAILS WWW.NATS.AERO/AIS. RESTRICTION OF FLYING REGULATIONS \nMADE UNDER ARTICLE 239 OF AIR NAV ORDER 2016. AR-2026-8659/01.",
+ "to": "2027-01-01T02:00Z",
+ "type": "N",
+ "upper": "1600FT AMSL"
+}
