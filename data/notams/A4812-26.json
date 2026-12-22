@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.4167,
+  -3.0
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-22T15:45Z",
+ "from": "2026-12-29T14:15Z",
+ "id": "A4812/26",
+ "loc": [
+  "EGGP"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone activity within 0.3 nautical miles radius of Vauxhall, Liverpool, up to 500 ft above ground level.",
+ "summary_of": "6e63002cf07b",
+ "text": "UAS OPR WI 0.3NM RADIUS OF 532515N 0030018W (VAUXHALL, \nLIVERPOOL). MAX HGT 500FT AGL. FOR INFO 01992 924779. \nAR-2026-11367/01.",
+ "to": "2026-12-29T23:30Z",
+ "type": "N",
+ "upper": "600FT AMSL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6,
+  -3.9833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-22T15:45Z",
+ "from": "2026-12-26T08:21Z",
+ "id": "H8197/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WCLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Kite flying within 1 nautical mile radius of Blackpill, Swansea, up to 3,000 ft above ground level, between sunrise and sunset.",
+ "summary_of": "f3f361ea1a42",
+ "text": "KITE FLYING WI 1NM RADIUS OF 513618N 0035848W (BLACKPILL, \nSWANSEA). MAX HGT 3000FT AGL. FOR INFO 07710 512442 / 07546 823091. \nAR-2026-11847/01.",
+ "to": "2027-01-03T16:19Z",
+ "type": "N",
+ "upper": "3400FT AMSL"
+}

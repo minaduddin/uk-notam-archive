@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.4667,
+  0.2167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-22T15:45Z",
+ "from": "2026-12-29T09:00Z",
+ "id": "D4919/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "RDCD",
+ "radius": 6,
+ "removed": null,
+ "sched": "",
+ "summary": "Donna Nook danger area EGD307, up to 20,000 ft, deactivated.",
+ "summary_of": "2381fd7a6c13",
+ "text": "DANGER AREA EGD307 DONNA NOOK DEACTIVATED",
+ "to": "2026-12-29T16:30Z",
+ "type": "N",
+ "upper": "20000FT AMSL"
+}

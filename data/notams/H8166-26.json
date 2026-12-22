@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.9833,
+  -1.0333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-22T15:45Z",
+ "from": "2026-12-29T08:07Z",
+ "id": "H8166/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 2,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Large model aircraft flying within 1 nautical mile radius of Chidden, up to 2,300 ft above mean sea level, between sunrise and sunset.",
+ "summary_of": "9d9bb59b6782",
+ "text": "FLYING OF LARGE MODEL ACFT WI 1NM RADIUS OF 505833N 0010222W \n(CHIDDEN). FOR INFO 07739 347722. AR-2026-11819/01.",
+ "to": "2027-03-28T18:30Z",
+ "type": "N",
+ "upper": "2300FT AMSL"
+}

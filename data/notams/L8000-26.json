@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.0667,
+  -0.6167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-22T15:45Z",
+ "from": "2026-12-22T13:20Z",
+ "id": "L8000/26",
+ "loc": [
+  "EGTC"
+ ],
+ "lower": "",
+ "q": "SPLC",
+ "radius": 2,
+ "removed": null,
+ "sched": "1320-1415, 1545-1550, 1700-1730",
+ "summary": "Cranfield air traffic service unavailable and aerodrome closed at set times during the day.",
+ "summary_of": "ed2439abb11c",
+ "text": "CRANFIELD ATS NOT AVBL, AD CLSD.",
+ "to": "2026-12-22T17:30Z",
+ "type": "N",
+ "upper": ""
+}

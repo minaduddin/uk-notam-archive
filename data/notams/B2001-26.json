@@ -14,7 +14,7 @@
  "lower": "",
  "q": "CACF",
  "radius": 136,
- "removed": null,
+ "removed": "2026-12-22T15:45Z",
  "sched": "17 22 1400-1500",
  "summary": "London Control frequency 130.925MHz unavailable due to work in progress; freecall traffic asked to use 133.975MHz or 128.480MHz.",
  "summary_of": "24498c8a0ed4",

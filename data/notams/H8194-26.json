@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.1667,
+  1.6
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-22T15:45Z",
+ "from": "2026-12-26T08:02Z",
+ "id": "H8194/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WCLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Kite flying within 1 nautical mile radius of Aldeburgh, Suffolk, up to 3,000 ft above ground level, between sunrise and sunset.",
+ "summary_of": "6cd83983b950",
+ "text": "KITE FLYING WI 1NM RADIUS OF 520953N 0013626E (ALDEBURGH, \nSUFFOLK). MAX HGT 3000FT AGL. FOR INFO 07710 512442 / 07546 823091. \nAR-2026-11845/01.",
+ "to": "2027-01-03T15:54Z",
+ "type": "N",
+ "upper": "3100FT AMSL"
+}

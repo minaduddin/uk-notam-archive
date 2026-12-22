@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.8833,
+  -3.05
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-22T15:45Z",
+ "from": "2026-12-24T08:30Z",
+ "id": "H8190/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WCLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Kite flying within 1 nautical mile radius of Cleveleys, Lancashire, up to 3,000 ft above ground level, between sunrise and sunset.",
+ "summary_of": "5ed6b3d4f603",
+ "text": "KITE FLYING WI 1NM RADIUS OF 535300N 0030250W (CLEVELEYS, \nLANCASHIRE). MAX HGT 3000FT AGL. FOR INFO 07872 935741 / 07867\n520530. AR-2026-11850/01.",
+ "to": "2027-01-03T16:03Z",
+ "type": "N",
+ "upper": "3100FT AMSL"
+}

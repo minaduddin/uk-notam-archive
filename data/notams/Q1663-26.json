@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6833,
+  -1.7833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-22T15:45Z",
+ "from": "2026-12-23T06:00Z",
+ "id": "Q1663/26",
+ "loc": [
+  "EGVA"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGVA revised operating hours 0730 to 1630.",
+ "summary_of": "2746cd78bdb2",
+ "text": "REVISED AD OPR HOURS 0730-1630",
+ "to": "2026-12-23T18:00Z",
+ "type": "N",
+ "upper": ""
+}

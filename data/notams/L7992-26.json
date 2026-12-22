@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.8333,
+  -1.2
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-22T15:45Z",
+ "from": "2026-12-24T08:00Z",
+ "id": "L7992/26",
+ "loc": [
+  "EGCM"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGCM has revised opening hours, 0800 to 1600 on some days and closed on others.",
+ "summary_of": "8916b3369b7b",
+ "text": "REVISED AD OPR HR: \n24 0800-1600\n25 CLSD\n31 0800-1600 \n01 CLSD",
+ "to": "2027-01-01T18:00Z",
+ "type": "N",
+ "upper": ""
+}

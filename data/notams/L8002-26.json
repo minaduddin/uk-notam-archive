@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.1,
+  -3.25
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-22T15:45Z",
+ "from": "2026-12-23T15:00Z",
+ "id": "L8002/26",
+ "loc": [
+  "EGNL"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "1500-1600",
+ "summary": "Drone activity within 0.05 nautical miles of a point at Barrow-in-Furness, surface to 250 ft above sea level, between 1500 and 1600.",
+ "summary_of": "99a57e5c8c61",
+ "text": "UAS OPR WITHIN 0.05NM RADIUS OF 540605.54N 0031455.07W \n(BARROW-IN-FURNESS) SFC TO 250FT AMSL (150FT AGL)",
+ "to": "2026-12-24T16:00Z",
+ "type": "N",
+ "upper": "250FT AMSL"
+}

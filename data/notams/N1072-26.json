@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.3667,
+  -0.8167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-22T15:45Z",
+ "from": "2026-12-22T14:14Z",
+ "id": "N1072/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "OLAS",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Obstacle light out of service on the dual chimney at West Burton Power Station, maximum height 660 ft above ground.",
+ "summary_of": "c9332eb49af4",
+ "text": "REPORT OF AIR NAV OBST LGT U/S (DUAL CHIMNEY) PSN \n532147N 0004839W (WEST BURTON POWER STATION) MAX HGT 660FT AGL/\n689FT AMSL. AR-2026-11860/01.",
+ "to": "2027-03-22T12:00Z",
+ "type": "N",
+ "upper": ""
+}

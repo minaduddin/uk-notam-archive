@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.8167,
+  -1.7667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-22T15:45Z",
+ "from": "2026-12-24T12:30Z",
+ "id": "L7990/26",
+ "loc": [
+  "EGBM"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGBM not available to aircraft needing a licensed aerodrome, due to no rescue and fire fighting service or fuel.",
+ "summary_of": "79bf630f114c",
+ "text": "AD NOT AVBL FOR ACFT REQUIRING USE OF A LICENSWED AD DUE NO RFFS \nOR FUEL",
+ "to": "2026-12-28T17:00Z",
+ "type": "N",
+ "upper": ""
+}

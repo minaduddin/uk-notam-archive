@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.2167,
+  -3.6
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-22T15:45Z",
+ "from": "2026-12-26T08:18Z",
+ "id": "H8196/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WCLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Kite flying within 1 nautical mile radius of Porlock, Somerset, up to 3,000 ft above ground level, between sunrise and sunset.",
+ "summary_of": "c14ba5688ea3",
+ "text": "KITE FLYING WI 1NM RADIUS OF 511314N 0033608W (PORLOCK, \nSOMERSET). MAX HGT 3000FT AGL. FOR INFO 07710 512442 / 07546 823091. \nAR-2026-11852/01.",
+ "to": "2027-01-03T16:20Z",
+ "type": "N",
+ "upper": "3800FT AMSL"
+}

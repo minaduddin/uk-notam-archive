@@ -1,0 +1,25 @@
+{
+ "coord": [
+  58.95,
+  -2.9
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-22T15:45Z",
+ "from": "2026-12-22T13:56Z",
+ "id": "I8676/26",
+ "loc": [
+  "EGPA"
+ ],
+ "lower": "",
+ "q": "FMLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 09 wind sensor out of service at EGPA; all wind readings given from the runway 27 sensor.",
+ "summary_of": "cef2e5d68f2e",
+ "text": "RWY 09 ANEMOMETER U/S. ALL WIND READINGS GIVEN FM RWY 27\nANEMOMETER",
+ "to": "2027-01-29T20:00Z",
+ "type": "R",
+ "upper": ""
+}

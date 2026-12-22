@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.45,
+  -3.0333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-22T15:45Z",
+ "from": "2026-12-22T07:55Z",
+ "id": "I8670/26",
+ "loc": [
+  "EGPN"
+ ],
+ "lower": "",
+ "q": "FFCG",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aircraft rescue and firefighting service downgraded to Category 3 at EGPN.",
+ "summary_of": "624fb598ae5e",
+ "text": "RFFS DOWNGRADED TO CAT 3",
+ "to": "2026-12-22T18:30Z",
+ "type": "N",
+ "upper": ""
+}

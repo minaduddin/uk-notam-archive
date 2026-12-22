@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.1167,
+  -3.1167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-22T15:45Z",
+ "from": "2026-12-24T08:31Z",
+ "id": "H8189/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WCLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Kite flying within 1 nautical mile radius of Newbiggin, Cumbria, up to 3,000 ft above ground level, between sunrise and sunset.",
+ "summary_of": "4add5496bdad",
+ "text": "KITE FLYING WI 1NM RADIUS OF 540640N 0030717W (NEWBIGGIN, \nCUMBRIA). MAX HGT 3000FT AGL. FOR INFO 07872 935741 / 07867 520530. \nAR-2026-11848/01.",
+ "to": "2027-01-03T16:02Z",
+ "type": "N",
+ "upper": "3300FT AMSL"
+}

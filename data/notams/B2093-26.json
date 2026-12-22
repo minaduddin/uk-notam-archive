@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.3833,
+  1.6333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-22T15:45Z",
+ "from": "2026-12-22T23:00Z",
+ "id": "B2093/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "",
+ "q": "CACF",
+ "radius": 128,
+ "removed": null,
+ "sched": "",
+ "summary": "Scottish Flight Information Service frequency 134.775 megahertz (Area C) unavailable at EGPX for maintenance; pilots asked to use 133.875 megahertz.",
+ "summary_of": "89d6881566bd",
+ "text": "SCOTTISH FIS FREQ 134.775MHZ (AREA C) NOT AVBL DUE MAINT.\nPILOTS ARE REQ TO USE ALTN FREQ 133.875MHZ",
+ "to": "2026-12-22T23:59Z",
+ "type": "N",
+ "upper": ""
+}

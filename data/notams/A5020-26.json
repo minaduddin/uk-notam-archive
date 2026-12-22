@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.2167,
+  0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-22T15:45Z",
+ "from": "2026-12-23T07:30Z",
+ "id": "A5020/26",
+ "loc": [
+  "EGSC"
+ ],
+ "lower": "",
+ "q": "NLAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Cambridge locator beacon, 332.5 kilohertz, out of service for maintenance.",
+ "summary_of": "59ea1b529c34",
+ "text": "LOCATOR CAM/CAMBRIDGE 332.500KHZ U/S DUE MAINT",
+ "to": "2026-12-23T08:00Z",
+ "type": "N",
+ "upper": ""
+}
