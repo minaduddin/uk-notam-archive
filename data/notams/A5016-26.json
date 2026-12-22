@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.8667,
+  -0.3667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-22T01:17Z",
+ "from": "2026-12-21T23:00Z",
+ "id": "A5016/26",
+ "loc": [
+  "EGGW"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway Bravo closed between holding point B7 and the area abeam stand 1R at EGGW due to work in progress.",
+ "summary_of": "5ecba8ce9143",
+ "text": "TWY BRAVO CLSD BTN HOLDING POINT B7 TO ABEAM STAND 1R DUE WIP",
+ "to": "2026-12-22T05:00Z",
+ "type": "N",
+ "upper": ""
+}

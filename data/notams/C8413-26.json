@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.7333,
+  -3.4167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-22T01:17Z",
+ "from": "2026-12-21T23:30Z",
+ "id": "C8413/26",
+ "loc": [
+  "EGTE"
+ ],
+ "lower": "",
+ "q": "AZCD",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Exeter aerodrome zone deactivated and aerodrome closed, though based emergency helicopters may still operate.",
+ "summary_of": "5d458834a90c",
+ "text": "EXETER ATZ DEACTIVATED. ATS AND AD CLOSED. BASED EMERGENCY ROTARY\nAIRCRAFT MAY STILL OPERATE.",
+ "to": "2026-12-22T02:30Z",
+ "type": "N",
+ "upper": ""
+}

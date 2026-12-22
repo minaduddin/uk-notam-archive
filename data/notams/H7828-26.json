@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5,
+  -0.1167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-22T01:17Z",
+ "from": "2026-12-28T22:00Z",
+ "id": "H7828/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WOLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "28 2200-0300, 29 1700-0400, 30 1700-0130, 31 1700-0100",
+ "summary": "Lasers and fireworks within 1 nautical mile of the London Eye, with fireworks limited to 739 ft on New Year's Eve.",
+ "summary_of": "ac3787e04b82",
+ "text": "LASERS, FIREWORKS WI 1NM RADIUS OF 513012N 0000710W (VISUAL REF \nPOINT LONDON EYE). FIREWORKS 31 DEC ONLY UP TO 739FT AGL. \nFOR INFO 07798 787780. AR-2026-11254/01.",
+ "to": "2027-01-01T01:00Z",
+ "type": "N",
+ "upper": "UNL"
+}
