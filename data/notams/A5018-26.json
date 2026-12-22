@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.15,
+  -0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-22T07:54Z",
+ "from": "2026-12-22T11:00Z",
+ "id": "A5018/26",
+ "loc": [
+  "EGKK"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway Juliet closed at Gatwick Airport between Juliet 4 and west of taxiway Echo.",
+ "summary_of": "5684751f5178",
+ "text": "TWY JULIET CLSD BTN JULIET 4 AND WEST OF TWY ECHO",
+ "to": "2026-12-22T16:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.3667,
+  0.4833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-22T07:54Z",
+ "from": "2026-12-22T05:27Z",
+ "id": "Q1656/26",
+ "loc": [
+  "EGUN"
+ ],
+ "lower": "",
+ "q": "MRXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 10/28 at EGUN surface reported wet, with standing water under one tenth of an inch deep.",
+ "summary_of": "94e2ec8d8f43",
+ "text": "RWY 10/28 SFC COND CONCRETE-WET ASPHALT-WET WITH LESS THAN 1/10TH \nINCH STANDING WATER.",
+ "to": "2026-12-23T23:59Z",
+ "type": "N",
+ "upper": ""
+}
