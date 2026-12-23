@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.65,
+  -6.2167
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-23T21:29Z",
+ "from": "2026-12-24T23:00Z",
+ "id": "I8709/26",
+ "loc": [
+  "EGAA"
+ ],
+ "lower": "",
+ "q": "ACCD",
+ "radius": 9,
+ "removed": null,
+ "sched": "",
+ "summary": "Belfast control zone deactivated, reverting to uncontrolled airspace, with no air traffic services and the airport closed.",
+ "summary_of": "7a0402aa3488",
+ "text": "BELFAST CTR DEACTIVATED AND REVERTS TO CLASS G. ATS NOT AVBL, AD \nCLSD.",
+ "to": "2026-12-26T05:30Z",
+ "type": "N",
+ "upper": ""
+}

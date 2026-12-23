@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.65,
+  -6.2167
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-23T21:29Z",
+ "from": "2026-12-24T23:00Z",
+ "id": "I8708/26",
+ "loc": [
+  "EGAA"
+ ],
+ "lower": "",
+ "q": "FMLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Automatic weather report at EGAA has not been verified.",
+ "summary_of": "98154987e714",
+ "text": "AUTO METAR NOT VERIFIED",
+ "to": "2026-12-26T04:00Z",
+ "type": "N",
+ "upper": ""
+}

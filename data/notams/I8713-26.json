@@ -1,0 +1,25 @@
+{
+ "coord": [
+  59.8833,
+  -1.3
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-23T21:29Z",
+ "from": "2026-12-23T20:15Z",
+ "id": "I8713/26",
+ "loc": [
+  "EGPB"
+ ],
+ "lower": "",
+ "q": "AZCA",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Sumburgh air traffic zone activated, airport hours extended, fire cover category 3, and prior permission required.",
+ "summary_of": "291c6c59af47",
+ "text": "SUMBURGH ATZ ACTIVATED. AD/AFIS HR EXTENDED. RFFS CAT 3. PPR ONLY.",
+ "to": "2026-12-23T23:00Z",
+ "type": "N",
+ "upper": ""
+}

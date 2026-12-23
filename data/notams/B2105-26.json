@@ -1,0 +1,26 @@
+{
+ "coord": [
+  49.5167,
+  -2.5
+ ],
+ "est": false,
+ "fir": "EGXX",
+ "first_seen": "2026-12-23T21:29Z",
+ "from": "2026-12-23T21:00Z",
+ "id": "B2105/26",
+ "loc": [
+  "EGTT",
+  "LFRR"
+ ],
+ "lower": "",
+ "q": "ATCA",
+ "radius": 45,
+ "removed": null,
+ "sched": "",
+ "summary": "Channel Islands airspace, including terminal and control zones, activated and air traffic service hours extended.",
+ "summary_of": "04dfdb6f0d16",
+ "text": "ALL CHANNEL ISLANDS TMA, CTA, CTR ACTIVATED, ATS OPR HR EXTD.",
+ "to": "2026-12-23T21:30Z",
+ "type": "N",
+ "upper": ""
+}
