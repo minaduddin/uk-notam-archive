@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.4833,
+  -7.3667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-23T01:40Z",
+ "from": "2026-12-23T01:00Z",
+ "id": "I8686/26",
+ "loc": [
+  "EGPL"
+ ],
+ "lower": "",
+ "q": "AZCA",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Benbecula aerodrome traffic zone activated for an ambulance flight, with a 2 nautical mile radius and extra operating hours.",
+ "summary_of": "bdf49e925907",
+ "text": "BENBECULA ATZ ACTIVATED FOR AMBULANCE FLIGHT. AFIS/AD/ATIS/MET\nADDITIONAL HR OF OPS. RFFS CAT 3. AD REMAINS STRICTLY PPR)",
+ "to": "2026-12-23T02:15Z",
+ "type": "N",
+ "upper": ""
+}

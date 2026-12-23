@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.5667,
+  -0.35
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-23T01:40Z",
+ "from": "2026-12-28T06:00Z",
+ "id": "C8428/26",
+ "loc": [
+  "EGNJ"
+ ],
+ "lower": "",
+ "q": "AZCA",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Revised Humberside aerodrome traffic zone active at set times, with a 3 nautical mile radius; prior permission needed at some times.",
+ "summary_of": "eeaca1fa980c",
+ "text": "REVISED HUMBERSIDE ATZ ACTIVATION, ATS AND AD HR AS FOLLOWS:\nMON-TUE 0600-0630(PPR), 0730-0830(PPR), 0900-1100, 1145-1300,\n        1345-1530, 1615-1730, 2040-2135(PPR)\nWED     0600-0630(PPR), 0730-0830(PPR), 0900-1100, 1145-1300,\n        1345-1530, 1615-1800, 2040-2135(PPR)\nTHU     0600-0630(PPR), 0730-0830, 0900-1100, 1145-1530, 1615-1800,\n        2040-2135(PPR)\nFRI     0900-1100, 1200-1530, 1615-1800, 2040-2135(PPR)\nSAT-SUN 0600-0630(PPR), 0900-1530, 1615-1800, 2040-2135(PPR)\nPILOTS ARE REQ TO AVOID PLANNING AN ARR OR DEP LATER THAN CLOSING\nTIMES MINUS 15 MIN. INBD ACFT SHOULD ALLOW SUFFICIENT TIME TO\nRECEIVE AN ATS AFTER AD REOPENING.",
+ "to": "2027-01-03T21:35Z",
+ "type": "N",
+ "upper": ""
+}
