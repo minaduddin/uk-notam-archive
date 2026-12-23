@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.2,
+  -1.6167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-23T16:28Z",
+ "from": "2026-12-23T09:00Z",
+ "id": "L8011/26",
+ "loc": [
+  "EGBW"
+ ],
+ "lower": "",
+ "q": "MXHW",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Work in progress on the east side of the main taxiway at EGBW, opposite the control tower, reducing wingtip clearance; aircraft with wingspans over 12 metres rerouted.",
+ "summary_of": "b75b3adab32e",
+ "text": "WIP ON THE EAST SIDE OF MAIN TWY OPPOSITE THE CTL TWR, REDUCED\nHORIZONTAL WINGTIP CLR DUE OBSTRUCTIONS ON TWY EDGE. ACFT WITH\nWINGSPAN LARGER THAN 12M WILL BE REROUTED AS DIRECTED BY AFIS",
+ "to": "2026-12-24T13:00Z",
+ "type": "N",
+ "upper": ""
+}

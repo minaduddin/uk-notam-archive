@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.5833,
+  -5.7167
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-23T16:28Z",
+ "from": "2026-12-25T06:30Z",
+ "id": "I8695/26",
+ "loc": [
+  "EGAC"
+ ],
+ "lower": "",
+ "q": "AECD",
+ "radius": 16,
+ "removed": null,
+ "sched": "",
+ "summary": "Belfast City control zone and aerodrome zone deactivated, with the aerodrome closed and air traffic services unavailable.",
+ "summary_of": "51b3a8543103",
+ "text": "BELFAST CITY CTA, CTR, ATZ DEACTIVATED. BELFAST CITY AD \nCLOSED, ATS NOT AVBL.",
+ "to": "2026-12-25T21:30Z",
+ "type": "N",
+ "upper": ""
+}

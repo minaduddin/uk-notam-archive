@@ -1,0 +1,25 @@
+{
+ "coord": [
+  58.9333,
+  -3.3
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-23T16:28Z",
+ "from": "2026-12-24T09:07Z",
+ "id": "H8211/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 2,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Drone flights beyond visual line of sight within 1.4 nautical miles of Stromness, Orkney Islands, up to 263 feet above ground level, daylight only.",
+ "summary_of": "a93586f765c5",
+ "text": "UAS OPR BEYOND VISUAL LINE OF SIGHT UTILISING VISUAL OBSERVERS \n(EXTENDED LINE OF SIGHT) WI 1.4NM RADIUS OF 585608N 0031815W \n(STROMNESS, ORKNEY ISLANDS). MAX HGT 263FT AGL. \nFOR INFO 07852 318946 / 07954 823065. AR-2026-11459/03.",
+ "to": "2027-03-23T18:34Z",
+ "type": "N",
+ "upper": "600FT AMSL"
+}

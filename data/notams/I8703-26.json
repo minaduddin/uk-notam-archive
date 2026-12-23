@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.4833,
+  -7.3667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-23T16:28Z",
+ "from": "2026-12-23T15:26Z",
+ "id": "I8703/26",
+ "loc": [
+  "EGPL"
+ ],
+ "lower": "",
+ "q": "FFCG",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Rescue and fire fighting cover at EGPL downgraded to category 3.",
+ "summary_of": "78b4e7884a79",
+ "text": "RFFS DOWNGRADED TO CAT 3.",
+ "to": "2026-12-23T16:30Z",
+ "type": "N",
+ "upper": ""
+}

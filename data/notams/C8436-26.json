@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.5167,
+  -1.4333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-23T16:28Z",
+ "from": "2026-12-23T14:54Z",
+ "id": "C8436/26",
+ "loc": [
+  "EGNV"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGNV operating hours changed to 0530 to 2200 Saturday to Monday, 0400 to 2200 Tuesday to Friday, and by arrangement.",
+ "summary_of": "aeac92146590",
+ "text": "AD OPERATIONAL HOURS TO READ: \nSAT-MON 0530-2200 (0430-2100), \nTUE-FRI 0400-2200 (0300-2100) AND BY ARRANGEMENT. \nUK AIP EGNV AD 2.3, UK AIP DATASET REFER.",
+ "to": "PERM",
+ "type": "N",
+ "upper": ""
+}

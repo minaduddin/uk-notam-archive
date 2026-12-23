@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4667,
+  -0.2333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-23T16:28Z",
+ "from": "2026-12-30T13:30Z",
+ "id": "L7812/26",
+ "loc": [
+  "EGLW"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone operations within 0.3 nautical miles of Barnes, up to 500 feet above ground level.",
+ "summary_of": "3d27a3002a23",
+ "text": "UAS OPR WI 0.3NM RADIUS OF 512825N 0001335W (BARNES). MAX HGT\n500FT AGL. FOR INFO 01992 924779. AR-2026-11674/01.",
+ "to": "2026-12-30T23:30Z",
+ "type": "N",
+ "upper": "600FT AMSL"
+}

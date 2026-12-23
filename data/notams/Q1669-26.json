@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-23T16:28Z",
+ "from": "2026-12-23T14:00Z",
+ "id": "Q1669/26",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "SPLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "RAF Lakenheath radar approach control closed, reopening as needed for pre-approved flights to and from RAF Lakenheath and RAF Mildenhall.",
+ "summary_of": "9383c10ad56e",
+ "text": "RAF LAKENHEATH RADAR APPROACH CONTROL CLOSED AND WILL OPEN AS \nNEEDED TO PROVIDE AIR TRAFFIC CONTROL SERVICES TO PRE APPROVED AFCT \nOPERATING IN AND OUT OF RAF LAKENHEATH AND RAF MILDENHALL ONLY.\nFOR INFO 07435 181147",
+ "to": "2026-12-28T13:00Z",
+ "type": "N",
+ "upper": ""
+}

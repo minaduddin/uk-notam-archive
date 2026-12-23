@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.5833,
+  -5.7
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-23T16:28Z",
+ "from": "2026-12-25T09:00Z",
+ "id": "I8694/26",
+ "loc": [
+  "EGAD"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGAD closed.",
+ "summary_of": "ded2da52f4ee",
+ "text": "AD CLOSED",
+ "to": "2026-12-25T17:00Z",
+ "type": "N",
+ "upper": ""
+}

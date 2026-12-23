@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.2167,
+  -0.1333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-23T16:28Z",
+ "from": "2026-12-23T09:00Z",
+ "id": "L8012/26",
+ "loc": [
+  "EGKR"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGKR not available to aircraft requiring a licensed aerodrome, as rescue and fire fighting cover is unavailable.",
+ "summary_of": "c3bade7d8565",
+ "text": "AD NOT AVBL TO ACFT REQUIRING A LICENSED AERODROME DUE NO RFFS\nCOVER.",
+ "to": "2026-12-23T17:00Z",
+ "type": "N",
+ "upper": ""
+}

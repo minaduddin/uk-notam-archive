@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.2167,
+  -1.6
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-23T16:28Z",
+ "from": "2026-12-23T15:00Z",
+ "id": "L8014/26",
+ "loc": [
+  "EGHO"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGHO is closed, with only authorised aircraft movements permitted.",
+ "summary_of": "7cbcb88d2559",
+ "text": "AD CLOSED. AUTHORISED AIRCRAFT MOVEMENTS ONLY PERMITTED",
+ "to": "2027-01-02T09:00Z",
+ "type": "N",
+ "upper": ""
+}

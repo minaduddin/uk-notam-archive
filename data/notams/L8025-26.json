@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.3167,
+  -0.85
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-23T16:28Z",
+ "from": "2026-12-24T16:00Z",
+ "id": "L8025/26",
+ "loc": [
+  "EGLK"
+ ],
+ "lower": "",
+ "q": "AZCD",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Blackbushe aerodrome traffic zone deactivated; aerodrome and air traffic services closed.",
+ "summary_of": "6d07c223ff6e",
+ "text": "BLACKBUSHE ATZ DEACTIVATED. AD/ATS CLSD",
+ "to": "2026-12-24T22:00Z",
+ "type": "N",
+ "upper": ""
+}

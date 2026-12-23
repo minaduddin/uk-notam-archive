@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6,
+  -0.0667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-23T16:28Z",
+ "from": "2026-12-29T12:00Z",
+ "id": "H8212/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone operations within 0.3 nautical miles of Tottenham, London, up to 400 feet above ground level.",
+ "summary_of": "7d09149affcc",
+ "text": "UAS OPR WI 0.3NM RADIUS OF 513621N 0000356W (TOTTENHAM, LONDON).\nMAX HGT 400FT AGL. FOR INFO 07920 786990. AR-2026-11885/01.",
+ "to": "2026-12-29T23:45Z",
+ "type": "N",
+ "upper": "500FT AMSL"
+}

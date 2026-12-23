@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.3833,
+  -0.5
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-23T16:28Z",
+ "from": "2026-12-24T22:59Z",
+ "id": "L8019/26",
+ "loc": [
+  "EGTF"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Crane up to 31 ft above ground level, 105 ft above sea level, near Chertsey.",
+ "summary_of": "897b88aa08ca",
+ "text": "CRANE OPR PSN 512306N 0003019W (CHERTSEY) HGT 31FT AGL, 105FT \nAMSL.",
+ "to": "2027-02-09T23:59Z",
+ "type": "N",
+ "upper": ""
+}

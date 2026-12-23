@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.7833,
+  -1.85
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-23T16:28Z",
+ "from": "2026-12-23T13:44Z",
+ "id": "C8434/26",
+ "loc": [
+  "EGHH"
+ ],
+ "lower": "",
+ "q": "MXLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Holding point G1 closed at EGHH.",
+ "summary_of": "123ef5848402",
+ "text": "HOLDING POINT G1 CLOSED",
+ "to": "2027-02-28T21:30Z",
+ "type": "N",
+ "upper": ""
+}

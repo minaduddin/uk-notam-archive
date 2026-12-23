@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.25,
+  -2.8833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-23T16:28Z",
+ "from": "2026-12-23T13:47Z",
+ "id": "L8026/26",
+ "loc": [
+  "EGBS"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "0915-1700",
+ "summary": "Aerodrome EGBS is closed between 0915 and 1700.",
+ "summary_of": "9fc180b41c72",
+ "text": "AD CLOSED",
+ "to": "2026-12-26T17:00Z",
+ "type": "N",
+ "upper": ""
+}

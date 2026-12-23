@@ -1,0 +1,25 @@
+{
+ "coord": [
+  60.2,
+  -1.25
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-23T16:28Z",
+ "from": "2026-12-23T16:00Z",
+ "id": "I8704/26",
+ "loc": [
+  "EGET"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGET closed.",
+ "summary_of": "6585771fa40f",
+ "text": "AD CLSD",
+ "to": "2026-12-23T17:00Z",
+ "type": "N",
+ "upper": ""
+}

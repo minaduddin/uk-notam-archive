@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.65,
+  -6.2167
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-23T16:28Z",
+ "from": "2026-12-23T11:32Z",
+ "id": "I8698/26",
+ "loc": [
+  "EGAA"
+ ],
+ "lower": "",
+ "q": "MRLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 17/35 at EGAA available for taxiing only.",
+ "summary_of": "4a79786c11ab",
+ "text": "RWY 17/35 AVBL TAXI ONLY",
+ "to": "2026-12-24T13:00Z",
+ "type": "R",
+ "upper": ""
+}
