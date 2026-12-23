@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.2,
+  0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-23T08:40Z",
+ "from": "2026-12-24T10:00Z",
+ "id": "A5032/26",
+ "loc": [
+  "EGSC"
+ ],
+ "lower": "",
+ "q": "AZCD",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Cambridge aerodrome traffic zone deactivated, with no air traffic service available and the aerodrome closed.",
+ "summary_of": "543b74a7f472",
+ "text": "CAMBRIDGE ATZ DEACTIVATED, ATS NOT AVBL, AD CLSD",
+ "to": "2026-12-24T11:00Z",
+ "type": "N",
+ "upper": ""
+}

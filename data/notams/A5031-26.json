@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.15,
+  -0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-23T08:40Z",
+ "from": "2026-12-23T11:00Z",
+ "id": "A5031/26",
+ "loc": [
+  "EGKK"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway closures at EGKK, including Taxiway Juliet between Taxiways Charlie and November, and Taxiway Papa south of Taxiway Kilo.",
+ "summary_of": "7e62ba7b1583",
+ "text": "TWY JULIET CLSD BTN EAST OF TWY CHARLIE AND WEST OF TWY NOVEMBER.\nTWY PAPA CLSD SOUTH TWY KILO",
+ "to": "2026-12-23T16:00Z",
+ "type": "N",
+ "upper": ""
+}

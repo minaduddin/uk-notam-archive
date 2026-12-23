@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.1,
+  -4.3333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-23T08:40Z",
+ "from": "2026-12-24T09:00Z",
+ "id": "L8010/26",
+ "loc": [
+  "EGCK"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "0900-1645",
+ "summary": "Aerodrome at EGCK closed to all visitors except military and emergency services, between 0900 and 1645.",
+ "summary_of": "702b02de86f7",
+ "text": "AD CLSD TO ALL VISITORS EXCEPT MILITARY AND EMERGENCY SERVICES",
+ "to": "2026-12-27T16:45Z",
+ "type": "N",
+ "upper": ""
+}
