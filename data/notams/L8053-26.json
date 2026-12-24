@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.05,
+  -5.9833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-24T16:20Z",
+ "from": "2026-12-24T15:30Z",
+ "id": "L8053/26",
+ "loc": [
+  "EGHC"
+ ],
+ "lower": "",
+ "q": "AZCD",
+ "radius": 21,
+ "removed": null,
+ "sched": "",
+ "summary": "Land's End Radio mandatory zone and traffic zone deactivated, with air traffic control and airfield closed at EGHC, within a 21 nautical mile radius.",
+ "summary_of": "fb63d498566c",
+ "text": "LAND'S END RADIO MANDATORY ZONE AND ATZ DEACTIVATED. ATS AND AD\nCLSD.",
+ "to": "2026-12-24T17:30Z",
+ "type": "N",
+ "upper": ""
+}

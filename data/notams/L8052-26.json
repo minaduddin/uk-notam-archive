@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.0667,
+  -0.6167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-24T16:20Z",
+ "from": "2026-12-27T06:30Z",
+ "id": "L8052/26",
+ "loc": [
+  "EGTC"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Revised opening hours at EGTC: Monday to Friday 0800-1830; Saturday, Sunday and public holidays 0900-1800.",
+ "summary_of": "319aa282936e",
+ "text": "REVISED AD OPR HR:\nMON-FRI  0800-1830\nSAT-SUN AND PUBLIC HOL  0900-1800",
+ "to": "2027-01-15T19:00Z",
+ "type": "N",
+ "upper": ""
+}

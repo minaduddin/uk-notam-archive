@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.2833,
+  -0.95
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-24T16:20Z",
+ "from": "2026-12-31T08:00Z",
+ "id": "L8044/26",
+ "loc": [
+  "EGNE"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Airfield EGNE not available to aircraft not based there; based operators with a valid permit may request permission for out-of-hours operations.",
+ "summary_of": "290f171b9c0d",
+ "text": "AD NOT AVBL TO NON-BASED ACFT. BASED OPR WITH A VALID PERMIT MAY \nPPR FOR OUT OF HR OPS.",
+ "to": "2027-01-01T18:00Z",
+ "type": "N",
+ "upper": ""
+}

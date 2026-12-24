@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.7667,
+  0.1
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-24T16:20Z",
+ "from": "2026-12-31T08:02Z",
+ "id": "H8201/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WCLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Kite flying within 1 nautical mile of Seaford, East Sussex, up to 3,000 feet above ground.",
+ "summary_of": "5ca3f8c7f150",
+ "text": "KITE FLYING WI 1NM RADIUS OF 504557N 0000619E (SEAFORD, EAST\nSUSSEX). MAX HGT 3000FT AGL. FOR INFO 07448 972513.\nAR-2026-11867/01.",
+ "to": "2026-12-31T16:04Z",
+ "type": "N",
+ "upper": "3400FT AMSL"
+}

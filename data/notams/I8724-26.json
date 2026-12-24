@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.6333,
+  -5.8167
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-24T16:20Z",
+ "from": "2026-12-24T23:00Z",
+ "id": "I8724/26",
+ "loc": [
+  "EGAA"
+ ],
+ "lower": "",
+ "q": "SPLC",
+ "radius": 28,
+ "removed": null,
+ "sched": "",
+ "summary": "Belfast Aldergrove approach service not available, and instrument approaches are unavailable.",
+ "summary_of": "60516fb6ae16",
+ "text": "BELFAST ALDERGROVE APCH SER NOT AVBL. IFR APCH NOT AVBL\nBELFAST TMA 1 - AREA CTL SER (SCOTTISH CTL) AVBL ON 123.775MHZ. \nBELFAST TMA 2 - AREA CTL SER (SCOTTISH CTL) AVBL ON 123.775MHZ.",
+ "to": "2026-12-26T05:30Z",
+ "type": "N",
+ "upper": ""
+}

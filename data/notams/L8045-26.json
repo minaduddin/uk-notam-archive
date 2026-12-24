@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5,
+  -0.7667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-24T16:20Z",
+ "from": "2026-12-24T14:06Z",
+ "id": "L8045/26",
+ "loc": [
+  "EGLM"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Airfield EGLM not available to visiting fixed-wing aircraft.",
+ "summary_of": "cc4df228d328",
+ "text": "AD NOT AVBL TO VISITING FIXED-WING ACFT.",
+ "to": "2027-01-31T20:00Z",
+ "type": "R",
+ "upper": ""
+}

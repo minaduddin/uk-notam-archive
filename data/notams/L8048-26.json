@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5,
+  -0.7667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-24T16:20Z",
+ "from": "2026-12-24T14:02Z",
+ "id": "L8048/26",
+ "loc": [
+  "EGLM"
+ ],
+ "lower": "",
+ "q": "MRLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runways 07L/25R, 07R/25L and 11/29 closed at EGLM for maintenance.",
+ "summary_of": "7d6a8c01cc50",
+ "text": "RWY 07L/25R, RWY 07R/25L AND RWY 11/29 CLSD DUE MAINT.",
+ "to": "2027-01-31T20:00Z",
+ "type": "N",
+ "upper": ""
+}

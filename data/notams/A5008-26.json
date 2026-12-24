@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5167,
+  -0.2333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-24T16:20Z",
+ "from": "2026-12-31T15:00Z",
+ "id": "A5008/26",
+ "loc": [
+  "EGLL"
+ ],
+ "lower": "SFC",
+ "q": "XXLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Searchlight display within 1 nautical mile of Hammersmith, London, from ground level upwards.",
+ "summary_of": "f2169bc1f2de",
+ "text": "SEARCHLIGHT DISPLAY WI 1NM RADIUS OF 513038N 0001334W \n(HAMMERSMITH, LONDON). FOR INFO 07957 286465. AR-2026-11818/01.",
+ "to": "2027-01-01T04:00Z",
+ "type": "N",
+ "upper": "UNL"
+}

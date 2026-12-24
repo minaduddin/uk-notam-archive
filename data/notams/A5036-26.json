@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.6833,
+  1.2833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-24T16:20Z",
+ "from": "2026-12-25T10:00Z",
+ "id": "A5036/26",
+ "loc": [
+  "EGSH"
+ ],
+ "lower": "",
+ "q": "AECD",
+ "radius": 14,
+ "removed": null,
+ "sched": "",
+ "summary": "Norwich control zone and aerodrome traffic zone deactivated, and the aerodrome is closed.",
+ "summary_of": "01479df3e3f1",
+ "text": "NORWICH CTA/CTR AND ATZ DEACTIVATED. AD CLOSED.",
+ "to": "2026-12-25T15:30Z",
+ "type": "N",
+ "upper": ""
+}

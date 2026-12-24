@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.3833,
+  1.2167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-24T16:20Z",
+ "from": "2026-12-31T08:00Z",
+ "id": "H8205/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WCLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Kite flying within 1 nautical mile of Reculver, Kent, up to 3,000 feet above ground, from sunrise to sunset.",
+ "summary_of": "fc2f60d2121b",
+ "text": "KITE FLYING WI 1NM RADIUS OF 512248N 0011245E (RECULVER, KENT).\nMAX HGT 3000FT AGL. FOR INFO 07448 972513. AR-2026-11864/01.",
+ "to": "2027-01-03T15:59Z",
+ "type": "N",
+ "upper": "3100FT AMSL"
+}

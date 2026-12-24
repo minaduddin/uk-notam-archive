@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.65,
+  -6.2167
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-24T16:20Z",
+ "from": "2026-12-24T12:23Z",
+ "id": "I8725/26",
+ "loc": [
+  "EGAA"
+ ],
+ "lower": "",
+ "q": "MRLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 17/35 at Belfast Aldergrove available for taxiing only.",
+ "summary_of": "4a79786c11ab",
+ "text": "RWY 17/35 AVBL TAXI ONLY",
+ "to": "2026-12-27T13:00Z",
+ "type": "R",
+ "upper": ""
+}

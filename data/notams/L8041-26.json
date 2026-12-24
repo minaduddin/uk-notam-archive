@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.7333,
+  -0.0333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-24T16:20Z",
+ "from": "2026-12-25T09:00Z",
+ "id": "L8041/26",
+ "loc": [
+  "EGCL"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Airfield EGCL closed.",
+ "summary_of": "20c6507386ba",
+ "text": "AD CLSD",
+ "to": "2026-12-25T15:48Z",
+ "type": "N",
+ "upper": ""
+}

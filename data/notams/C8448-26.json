@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.7833,
+  -1.85
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-24T16:20Z",
+ "from": "2026-12-24T23:00Z",
+ "id": "C8448/26",
+ "loc": [
+  "EGHH"
+ ],
+ "lower": "",
+ "q": "ACCD",
+ "radius": 9,
+ "removed": null,
+ "sched": "24 31 2300-0100",
+ "summary": "Bournemouth control zone and aerodrome traffic zone deactivated, aerodrome closed, and police air flights may take place.",
+ "summary_of": "0a66dc223f5e",
+ "text": "BOURNEMOUTH CTR/ATZ DEACTIVATED. AD CLSD. NATIONAL POLICE AIR\nSERVICE FLIGHTS MAY TAKE PLACE",
+ "to": "2027-01-01T01:00Z",
+ "type": "N",
+ "upper": ""
+}

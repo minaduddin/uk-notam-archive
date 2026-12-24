@@ -1,0 +1,26 @@
+{
+ "coord": [
+  53.5667,
+  3.3167
+ ],
+ "est": false,
+ "fir": "EHXX",
+ "first_seen": "2026-12-24T16:20Z",
+ "from": "2026-12-24T08:59Z",
+ "id": "B1495/26",
+ "loc": [
+  "EHAA",
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WSLW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Flaring operations at Triton 10 installation, with restricted airspace up to 1,000 feet above sea level.",
+ "summary_of": "cfea4c8c50ed",
+ "text": "FLARING OPERATIONS AT TRITON 10 (ACP K07-FA-1), PSN 5334N 00319E.",
+ "to": "2026-12-31T23:59Z",
+ "type": "R",
+ "upper": "1000FT AMSL"
+}

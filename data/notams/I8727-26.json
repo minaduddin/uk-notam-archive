@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.5,
+  -6.8667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-24T16:20Z",
+ "from": "2026-12-24T13:00Z",
+ "id": "I8727/26",
+ "loc": [
+  "EGPU"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome closed at EGPU; air ambulance and search and rescue flights use normal callout procedures.",
+ "summary_of": "0c7153cd64a6",
+ "text": "AD CLOSED. NORMAL CALLOUT PROCEDURE FOR AIR AMBULANCE AND SAR.",
+ "to": "2026-12-24T18:00Z",
+ "type": "N",
+ "upper": ""
+}

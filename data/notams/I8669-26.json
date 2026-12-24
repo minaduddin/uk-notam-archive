@@ -14,7 +14,7 @@
  "lower": "",
  "q": "FWAS",
  "radius": 5,
- "removed": null,
+ "removed": "2026-12-24T16:20Z",
  "sched": "",
  "summary": "Runway 33 wind sensor out of service at EGPB; readings for runway 33 taken from the runway 09 sensor.",
  "summary_of": "8272f33563b4",

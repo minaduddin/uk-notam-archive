@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.3667,
+  -4.6667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-24T16:20Z",
+ "from": "2026-12-25T06:45Z",
+ "id": "B2110/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "SELC",
+ "radius": 130,
+ "removed": null,
+ "sched": "",
+ "summary": "Western radar closed, location code EGTT.",
+ "summary_of": "f5008b9b28ab",
+ "text": "WESTERN RADAR CLOSED",
+ "to": "2026-12-25T19:30Z",
+ "type": "N",
+ "upper": ""
+}
