@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.0333,
+  -1.6833
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-24T01:46Z",
+ "from": "2026-12-24T00:28Z",
+ "id": "I8716/26",
+ "loc": [
+  "EGNT"
+ ],
+ "lower": "",
+ "q": "MPXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aircraft at EGNT stand 12 must follow marshaller instructions, as apron line markings have changed but are not yet on the ground chart.",
+ "summary_of": "7651e9ae9d6c",
+ "text": "ACFT ALLOCATED TO STAND 12 SHALL FOLLOW MARSHALLER INSTRUCTIONS AT\nALL TIMES. FOLLOW ME AVAILABLE ON REQ DUE APRON LINE MARKING CHANGES \nNOT YET APPLIED TO ACFT GROUND MOVEMENT/PARKING/DOCKING CHART.",
+ "to": "2026-12-31T23:59Z",
+ "type": "R",
+ "upper": ""
+}
