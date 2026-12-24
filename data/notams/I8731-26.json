@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.5167,
+  -4.6
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-24T21:26Z",
+ "from": "2026-12-24T19:00Z",
+ "id": "I8731/26",
+ "loc": [
+  "EGPK"
+ ],
+ "lower": "",
+ "q": "FFCG",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Rescue and fire fighting service at EGPK downgraded to category 3.",
+ "summary_of": "046a471c442b",
+ "text": "RFFS DOWNGRADED TO CAT 3",
+ "to": "2026-12-25T07:00Z",
+ "type": "N",
+ "upper": ""
+}

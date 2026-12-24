@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.55,
+  -4.05
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-24T21:26Z",
+ "from": "2026-12-24T20:54Z",
+ "id": "I8736/26",
+ "loc": [
+  "EGPE"
+ ],
+ "lower": "",
+ "q": "AZCD",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Inverness airspace deactivated and aerodrome closed, though helicopter emergency medical and coastguard flights may still operate.",
+ "summary_of": "f653b79a97dd",
+ "text": "INVERNESS ATZ DEACTIVATED. AD CLSDD. HELIMED AND COASTGUARD MAY \nSTILL OPR FM THE HEL EMERG SERVICES BASES. PILOTS TRANSITTING THE\nAREA ARE ADVISED TO MONITOR CH122.605.",
+ "to": "2026-12-24T21:45Z",
+ "type": "N",
+ "upper": ""
+}

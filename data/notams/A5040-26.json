@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.15,
+  -0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-24T21:26Z",
+ "from": "2026-12-24T19:00Z",
+ "id": "A5040/26",
+ "loc": [
+  "EGKK"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway Lima closed east of stand 36 at EGKK.",
+ "summary_of": "5f642a49ce7a",
+ "text": "TWY LIMA CLSD EAST OF STAND 36.",
+ "to": "2026-12-26T03:00Z",
+ "type": "N",
+ "upper": ""
+}

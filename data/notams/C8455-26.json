@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.8,
+  -1.7333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-24T21:26Z",
+ "from": "2026-12-24T21:40Z",
+ "id": "C8455/26",
+ "loc": [
+  "EGNM"
+ ],
+ "lower": "",
+ "q": "AECD",
+ "radius": 18,
+ "removed": null,
+ "sched": "",
+ "summary": "Leeds Bradford airspace deactivated and aerodrome closed, with no air traffic services available.",
+ "summary_of": "819c4ad55a67",
+ "text": "LEEDS BRADFORD CTA, CTR, ATZ DEACTIVATED, AD CLSD , ATS NOT AVBL. \nAIRSPACE REVERTS TO CLASS G. SUITABLY EQUIPPED ACFT WI AIRSPACE \nSHOULD MONITOR LEEDS RADAR ON 134.580MHZ AND SQUAWK 2677, ANY \nDISCRETE TASK SPECIFIC CODE, OR ANY DISCRETE CODE ALLOCATED BY \nANOTHER UNIT. MET OBSERVATIONS UNVERIFIED.",
+ "to": "2026-12-24T22:30Z",
+ "type": "N",
+ "upper": ""
+}

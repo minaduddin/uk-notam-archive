@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5,
+  -0.1167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-24T21:26Z",
+ "from": "2026-12-31T20:00Z",
+ "id": "J4441/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "RTCA",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Temporary restricted area near City of Westminster, London, within 2.5 nautical miles up to 2,500 feet, applying to all aircraft, drones and balloons.",
+ "summary_of": "71b2f168b99e",
+ "text": "RESTRICTED AREA (TEMPORARY) ACTIVE (CITY OF WESTMINSTER, LONDON).\nWI 2.5NM RADIUS OF PSN 513012N 0000713W. APPLIES TO ALL ACFT\nINCLUDING ANY SMALL BALLOON, ANY KITE, ANY UAS AND ANY PARACHUTE\nINCLUDING A PARASCENDING PARACHUTE OR PARAMOTOR. DOES NOT APPLY\nTO ANY ACFT FLYING IN ACCORDANCE WITH EXCEPTIONS STATED IN THE\nAIC. AIC M 114/2026 WITH CHART, REFERS. FURTHER DETAILS\nWWW.NATS.AERO/AIS. RESTRICTION OF FLYING REGULATIONS MADE UNDER\nARTICLE 239 OF THE AIR NAV ORDER 2016. AR-2026-10221/01.",
+ "to": "2027-01-01T02:00Z",
+ "type": "N",
+ "upper": "2500FT AMSL"
+}

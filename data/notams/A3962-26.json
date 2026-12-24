@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5333,
+  0.7167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-24T21:26Z",
+ "from": "2026-12-31T18:00Z",
+ "id": "A3962/26",
+ "loc": [
+  "EGMC"
+ ],
+ "lower": "SFC",
+ "q": "WZLW",
+ "radius": 1,
+ "removed": null,
+ "sched": "DEC 31 1800-1810, JAN 01 0000-0010",
+ "summary": "Fireworks within 0.5 nautical miles of Southend-on-Sea, from the surface up to 500 feet above sea level.",
+ "summary_of": "f9f6bd7ea781",
+ "text": "FIREWORKS WI 0.5NM RADIUS OF 513150N 0004325E (SOUTHEND-ON-SEA).\nFOR INFO 07534 310542. AR-2026-8858/01.",
+ "to": "2027-01-01T00:10Z",
+ "type": "N",
+ "upper": "500FT AMSL"
+}

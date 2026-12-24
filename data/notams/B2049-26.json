@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5,
+  -0.1167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-24T21:26Z",
+ "from": "2026-12-31T19:00Z",
+ "id": "B2049/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "GWXX",
+ "radius": 12,
+ "removed": null,
+ "sched": "",
+ "summary": "GPS and radio frequency jamming within 1 nautical mile of City of Westminster, London, affecting aircraft within 10 nautical miles up to 34,600 feet.",
+ "summary_of": "2f13db9b395c",
+ "text": "GNSS (GPS) SIGNAL AND RADIO FREQUENCY JAMMING. JAMMERS LOCATED WI\n1NM RADIUS PSN 513012N 0000713W (CITY OF WESTMINSTER, LONDON).\nACTIVITY MAY AFFECT ACFT WI 10NM SFC TO 34600FT AMSL OR ABOVE\n(ALL DIRECTIONS). MAY ALSO AFFECT AIRBORNE ELECTRONIC SITUATIONAL\nAWARENESS DEVICES AND UAS CONTROL. GNSS (GPS) RECEIVERS MAY\nSUFFER INTERMITTENT / TOTAL FAILURE OR GIVE INCORRECT POSITION\nINFO. SOME ELECTRONIC SITUATIONAL AWARENESS DEVICES AND UAS\nSYSTEMS MAY SUFFER INTERMITTENT / TOTAL FAILURE OR GIVE INCORRECT\nNOTIFICATION. FOR INFO / CEASE JAMMING 07770 444022 / 07880\n503583. AR-2026-10785/01.",
+ "to": "2027-01-01T02:00Z",
+ "type": "N",
+ "upper": ""
+}
