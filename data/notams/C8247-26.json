@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5,
+  0.0
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-25T01:41Z",
+ "from": "2026-12-31T23:59Z",
+ "id": "C8247/26",
+ "loc": [
+  "EGLC"
+ ],
+ "lower": "SFC",
+ "q": "WZLW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Fireworks within half a nautical mile of Greenwich, London, up to 400 feet above sea level.",
+ "summary_of": "a28acb008734",
+ "text": "FIREWORKS WI 0.5NM RADIUS OF 513009N 0000006W (GREENWICH,\nLONDON). FOR INFO 01245 354422 / 07843 856195. AR-2026-11667/01.",
+ "to": "2027-01-01T00:10Z",
+ "type": "N",
+ "upper": "400FT AMSL"
+}

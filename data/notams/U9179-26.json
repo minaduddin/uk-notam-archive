@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6167,
+  -1.1
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-25T01:41Z",
+ "from": "2027-01-01T00:00Z",
+ "id": "U9179/26",
+ "loc": [
+  "EGUB"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway Bravo closed between parking slots 21 and 25 at EGUB due to work in progress.",
+ "summary_of": "29e8c12147fa",
+ "text": "TWY BRAVO CLSD BTN PARKING SLOTS 21 AND 25 DUE WIP",
+ "to": "2027-01-08T23:59Z",
+ "type": "N",
+ "upper": ""
+}

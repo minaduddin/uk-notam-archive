@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.0333,
+  -0.5
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-25T01:41Z",
+ "from": "2027-01-01T00:01Z",
+ "id": "U9138/26",
+ "loc": [
+  "EGYD"
+ ],
+ "lower": "",
+ "q": "FUAU",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "No aviation petrol fuel available at EGYD.",
+ "summary_of": "1e707a6eb3c4",
+ "text": "NO AVGAS FUEL AVAILBLE",
+ "to": "2027-03-15T17:15Z",
+ "type": "N",
+ "upper": ""
+}

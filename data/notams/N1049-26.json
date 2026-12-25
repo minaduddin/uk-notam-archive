@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.55,
+  -0.0167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-25T01:41Z",
+ "from": "2027-01-01T00:00Z",
+ "id": "N1049/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Lit crane at East Wick/Hackney, up to 210ft above ground level (270ft above sea level), within the Thames Valley low flying avoidance area.",
+ "summary_of": "d1b941913276",
+ "text": "LIT CRANE AT PSN 513241N 0000123W (EAST WICK/HACKNEY) IN LOW \nFLYING AREA THAMES VALLEY AVOIDANCE AREA DAY AND NIGHT\nHGT 210FT AGL/270FT AMSL. 26/12/080/LFC",
+ "to": "2027-04-01T23:59Z",
+ "type": "N",
+ "upper": ""
+}

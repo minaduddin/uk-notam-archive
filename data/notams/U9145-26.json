@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.9667,
+  -0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-25T01:41Z",
+ "from": "2027-01-01T00:00Z",
+ "id": "U9145/26",
+ "loc": [
+  "EGYE"
+ ],
+ "lower": "",
+ "q": "PILT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Surveillance radar approach at EGYE only available with prior permission from Cranwell radar.",
+ "summary_of": "ec75ad89db21",
+ "text": "SRA ONLY AVAILABLE WITH PRIOR PERMISSION FROM CRANWELL RADAR",
+ "to": "2027-03-19T17:00Z",
+ "type": "N",
+ "upper": ""
+}

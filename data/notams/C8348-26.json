@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.45,
+  -5.05
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-25T01:41Z",
+ "from": "2026-12-31T21:00Z",
+ "id": "C8348/26",
+ "loc": [
+  "EGHQ"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone swarm of 150 drones within a quarter of a nautical mile of Watergate Bay, Newquay, up to 400 feet above ground.",
+ "summary_of": "a3c261d5e41f",
+ "text": "UAS SWARM OPR WI 0.25NM RADIUS OF 502639N 0050236W (WATERGATE \nBAY, NEWQUAY). SWARM MADE UP OF 150 UAS. MAX HGT 400FT AGL. FOR INFO \n07706 693320. AR-2026-11802/01.",
+ "to": "2027-01-01T01:00Z",
+ "type": "N",
+ "upper": "700FT AMSL"
+}

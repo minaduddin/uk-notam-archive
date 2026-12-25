@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6167,
+  -1.1
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-25T01:41Z",
+ "from": "2027-01-01T00:00Z",
+ "id": "U9140/26",
+ "loc": [
+  "EGUB"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway B closed between parking slots 1 and 6 at EGUB.",
+ "summary_of": "0ee673c23443",
+ "text": "TWY B CLSD BTN PARKING SLOTS 1-6.",
+ "to": "2027-01-08T23:59Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6833,
+  -1.7833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-25T01:41Z",
+ "from": "2027-01-01T00:00Z",
+ "id": "U9093/26",
+ "loc": [
+  "EGVA"
+ ],
+ "lower": "",
+ "q": "FAHW",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Men and equipment working 660ft north of the runway 09/27 centreline at EGVA, beside the northwest access road.",
+ "summary_of": "e053a607f6bf",
+ "text": "MEN AND EQUIPMENT WORKING 660FT NORTH OF RWY 09/27 CENTERLINE ON\nNORTHWEST ACCESS ROAD.",
+ "to": "2027-02-28T23:59Z",
+ "type": "N",
+ "upper": ""
+}

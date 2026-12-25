@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.3333,
+  -2.1667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-25T01:41Z",
+ "from": "2026-12-31T23:59Z",
+ "id": "H7863/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WZLW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Fireworks within half a nautical mile of Ashton Common, up to 500 feet above sea level.",
+ "summary_of": "a73bfd7ac25e",
+ "text": "FIREWORKS WI 0.5NM RADIUS OF 512002N 0021003W (ASHTON COMMON).\nFOR INFO 07706 462308 / 07778 268852. AR-2026-11327/01.",
+ "to": "2027-01-01T00:05Z",
+ "type": "N",
+ "upper": "500FT AMSL"
+}

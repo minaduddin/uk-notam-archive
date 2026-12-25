@@ -1,0 +1,25 @@
+{
+ "coord": [
+  59.8833,
+  -1.3
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-25T01:41Z",
+ "from": "2026-12-24T21:54Z",
+ "id": "I8738/26",
+ "loc": [
+  "EGPB"
+ ],
+ "lower": "",
+ "q": "LAAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 27 approach lights out of service at EGPB.",
+ "summary_of": "ccbeaca0ff2b",
+ "text": "RWY 27 APPROACH LIGHTS U/S",
+ "to": "2026-12-28T12:00Z",
+ "type": "N",
+ "upper": ""
+}

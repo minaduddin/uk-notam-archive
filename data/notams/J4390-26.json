@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.9667,
+  1.3167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-25T01:41Z",
+ "from": "2027-01-01T00:00Z",
+ "id": "J4390/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "RDCA",
+ "radius": 13,
+ "removed": null,
+ "sched": "0000-1700",
+ "summary": "Temporary danger area EGD098D active daily from midnight to 5pm, up to 1,500 feet above sea level, near EGTT.",
+ "summary_of": "7b3a445b1e57",
+ "text": "TEMPO DANGER AREA (TDA) EGD098D ACTIVATED. AIP SUP 109/2026\nREFERS. BEYOND VISUAL LINE OF SIGHT UAS OPS CONTAINED WHOLLY WI\nTHE TDA. A SPECIAL USE AIRSPACE ACTIVITY INFORMATION SERVICE\n(SUAAIS) WILL BE AVBL FM EITHER LONDON INFO ON FREQ 124.600MHZ\n(OPR H24) OR FM LYDD ATC ON CH120.705 LYDD APPROACH DURING THE\nHR OF WATCH. AR-2023-11556/97.",
+ "to": "2027-01-31T17:00Z",
+ "type": "N",
+ "upper": "1500FT AMSL"
+}

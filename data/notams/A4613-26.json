@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.3333,
+  -2.4
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-25T01:41Z",
+ "from": "2027-01-01T00:00Z",
+ "id": "A4613/26",
+ "loc": [
+  "EGCC"
+ ],
+ "lower": "SFC",
+ "q": "WZLW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Fireworks within half a nautical mile of Mere, up to 500 feet above sea level.",
+ "summary_of": "5417a92d37c6",
+ "text": "FIREWORKS WI 0.5NM RADIUS OF 531957N 0022421W (MERE).  FOR INFO\n07718 621135 / 01270 780968. AR-2026-10829/01.",
+ "to": "2027-01-01T00:10Z",
+ "type": "N",
+ "upper": "500FT AMSL"
+}

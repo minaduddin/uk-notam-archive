@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5833,
+  0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-25T01:41Z",
+ "from": "2027-01-01T00:00Z",
+ "id": "N1051/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Lit crane at Romford/Havering, up to 158ft above ground level (278ft above sea level), within the Thames Valley low flying avoidance area.",
+ "summary_of": "0ee8ba4db671",
+ "text": "LIT CRANE AT PSN 513438N 0001054E (ROMFORD/HAVERING) IN LOW \nFLYING AREA THAMES VALLEY AVOIDANCE AREA DAY AND NIGHT \nHGT 158FT AGL/278FT AMSL. 26/12/082/LFC",
+ "to": "2027-04-01T23:59Z",
+ "type": "N",
+ "upper": ""
+}

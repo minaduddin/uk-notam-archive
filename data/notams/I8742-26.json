@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.4833,
+  -7.3667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-25T01:41Z",
+ "from": "2026-12-25T00:48Z",
+ "id": "I8742/26",
+ "loc": [
+  "EGPL"
+ ],
+ "lower": "",
+ "q": "AZCA",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Benbecula airspace activated for an ambulance flight, with extra operating hours and prior permission still required.",
+ "summary_of": "1cd8287cc6de",
+ "text": "BENBECULA ATZ ACTIVATED FOR AMBULANCE FLIGHT. AFIS/AD/ATIS/MET\nADDITIONAL HR OF OPS. RFFS CAT 3. AD REMAINS STRICTLY PPR.",
+ "to": "2026-12-25T02:45Z",
+ "type": "N",
+ "upper": ""
+}

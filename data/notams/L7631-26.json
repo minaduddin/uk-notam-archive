@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.1,
+  -4.3333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-25T01:41Z",
+ "from": "2027-01-01T00:00Z",
+ "id": "L7631/26",
+ "loc": [
+  "EGCK"
+ ],
+ "lower": "",
+ "q": "FFCH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Fire and rescue cover at EGCK changed to special category, with category A1 available by prior written request.",
+ "summary_of": "f221352c5f9f",
+ "text": "CHANGE RFFS CATEGORY AS FOLLOWS:\nRFFS CATEGORY SPECIAL\nRFFS CATEGORY A1 AVAILABLE BY PRIOR WRITTEN REQUEST AND SUBJECT TO\nAERODROME APPROVAL.\nUK AIP EGCK AD 2.6 AND DIGITAL DATASET REFERS.",
+ "to": "PERM",
+ "type": "N",
+ "upper": ""
+}

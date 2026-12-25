@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.1333,
+  -3.9167
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-25T01:41Z",
+ "from": "2027-01-01T00:00Z",
+ "id": "H7769/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "SFC",
+ "q": "WZLW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Fireworks within half a nautical mile of Causewayhead, Stirling, up to 900 feet above sea level.",
+ "summary_of": "535baea2d275",
+ "text": "FIREWORKS WI 0.5NM RADIUS OF 560814N 0035502W (CAUSEWAYHEAD,\nSTIRLING). FOR INFO 07906 732277 / 079004 38939. AR-2026-11140/01.",
+ "to": "2027-01-01T00:15Z",
+ "type": "N",
+ "upper": "900FT AMSL"
+}

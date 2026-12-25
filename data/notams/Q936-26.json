@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.35,
+  -2.8
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-25T01:41Z",
+ "from": "2026-12-31T23:55Z",
+ "id": "Q936/26",
+ "loc": [
+  "EGQL"
+ ],
+ "lower": "SFC",
+ "q": "WZLW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Fireworks within 0.5 nautical miles of St Andrews, up to 900ft above sea level.",
+ "summary_of": "444c5ab5901a",
+ "text": "FIREWORKS WI 0.5NM RADIUS OF 562045N 0024818W (ST. ANDREWS).  FOR\nINFO 07900 438939. AR-2026-11161/01.",
+ "to": "2027-01-01T00:10Z",
+ "type": "N",
+ "upper": "900FT AMSL"
+}

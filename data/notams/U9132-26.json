@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.6167,
+  -0.4833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-25T01:41Z",
+ "from": "2027-01-01T00:00Z",
+ "id": "U9132/26",
+ "loc": [
+  "EGXT"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGXT is closed, though air traffic services may still be active.",
+ "summary_of": "ec46dee89eac",
+ "text": "AD CLSD. ATS MAY STILL BE ACTIVE.",
+ "to": "2027-01-04T10:00Z",
+ "type": "N",
+ "upper": ""
+}

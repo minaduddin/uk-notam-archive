@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.9667,
+  -2.9333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-25T01:41Z",
+ "from": "2026-12-31T21:00Z",
+ "id": "H7639/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "SFC",
+ "q": "WOLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Laser display within one nautical mile of Cockenzie, with no upper height limit.",
+ "summary_of": "f03c7516ba63",
+ "text": "LASER DISPLAY WI 1NM RADIUS OF 555805N 0025544W (COCKENZIE).  FOR\nINFO 07889 907696 / 01462 817640. AR-2026-10944/01.",
+ "to": "2026-12-31T21:30Z",
+ "type": "N",
+ "upper": "UNL"
+}

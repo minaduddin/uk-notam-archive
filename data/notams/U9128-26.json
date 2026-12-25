@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.25,
+  -1.75
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-25T01:41Z",
+ "from": "2027-01-01T00:01Z",
+ "id": "U9128/26",
+ "loc": [
+  "EGDN"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGDN is closed and its flight information radio service is not available.",
+ "summary_of": "f705e78ca4c3",
+ "text": "AD CLOSED. AFIS NOT AVBL",
+ "to": "2027-01-04T09:00Z",
+ "type": "N",
+ "upper": ""
+}

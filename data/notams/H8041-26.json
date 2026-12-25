@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.2833,
+  -1.05
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-25T01:41Z",
+ "from": "2026-12-31T21:00Z",
+ "id": "H8041/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WOLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Laser display within one nautical mile of Chineham, with no upper height limit.",
+ "summary_of": "55070a3bc0dd",
+ "text": "LASER DISPLAY WI 1NM RADIUS OF 511720N 0010327W (CHINEHAM).  FOR\nINFO 07796 199884. AR-2026-11597/01.",
+ "to": "2027-01-01T01:00Z",
+ "type": "N",
+ "upper": "UNL"
+}
