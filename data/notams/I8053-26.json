@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.4,
+  -7.65
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-25T16:27Z",
+ "from": "2027-01-01T09:00Z",
+ "id": "I8053/26",
+ "loc": [
+  "EGAB"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "0900-1600",
+ "summary": "Aerodrome EGAB closed daily between 0900 and 1600.",
+ "summary_of": "1797811707b8",
+ "text": "AD CLOSED",
+ "to": "2027-01-02T16:00Z",
+ "type": "N",
+ "upper": ""
+}

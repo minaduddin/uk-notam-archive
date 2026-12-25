@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6667,
+  -2.05
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-25T16:27Z",
+ "from": "2027-01-01T09:00Z",
+ "id": "L7935/26",
+ "loc": [
+  "EGBP"
+ ],
+ "lower": "",
+ "q": "FAHX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Bird activity increased on aerodrome EGBP and around its boundary.",
+ "summary_of": "ff23b8d18c73",
+ "text": "BIRD ACTIVITY INCREASED ON AD AND VCY OF AD BOUNDARY",
+ "to": "2027-01-31T17:00Z",
+ "type": "N",
+ "upper": ""
+}

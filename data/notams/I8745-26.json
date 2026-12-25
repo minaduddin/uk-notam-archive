@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.5167,
+  -4.6
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-25T16:27Z",
+ "from": "2026-12-25T10:30Z",
+ "id": "I8745/26",
+ "loc": [
+  "EGPK"
+ ],
+ "lower": "",
+ "q": "FFCG",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Rescue and firefighting service at aerodrome EGPK downgraded to category 3.",
+ "summary_of": "046a471c442b",
+ "text": "RFFS DOWNGRADED TO CAT 3",
+ "to": "2026-12-26T05:30Z",
+ "type": "N",
+ "upper": ""
+}

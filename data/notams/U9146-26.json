@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.5833,
+  -3.05
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-25T16:27Z",
+ "from": "2027-01-01T09:00Z",
+ "id": "U9146/26",
+ "loc": [
+  "EGOW"
+ ],
+ "lower": "",
+ "q": "NXAS",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Woodvale high resolution direction-finding equipment out of service, within 2 nautical miles.",
+ "summary_of": "3d56ca8da66f",
+ "text": "WOODVALE HIGH RESOLUTION DIRECTION FNDER (HRDF) U/S",
+ "to": "2027-03-23T17:45Z",
+ "type": "N",
+ "upper": ""
+}

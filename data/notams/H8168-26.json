@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.9833,
+  -2.0833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-25T16:27Z",
+ "from": "2027-01-01T08:16Z",
+ "id": "H8168/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 2,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Large model aircraft flying within 1 nautical mile of Oxenton, up to 1,700 feet above sea level between sunrise and sunset.",
+ "summary_of": "89b8129e78c5",
+ "text": "FLYING OF LARGE MODEL ACFT WI 1NM RADIUS OF 515908N 0020454W \n(OXENTON). FOR INFO 07970 919930. AR-2026-11783/01.",
+ "to": "2027-03-31T18:40Z",
+ "type": "N",
+ "upper": "1700FT AMSL"
+}

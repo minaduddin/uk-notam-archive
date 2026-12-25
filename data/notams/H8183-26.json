@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.3833,
+  0.9333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-25T16:27Z",
+ "from": "2027-01-01T08:01Z",
+ "id": "H8183/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WCLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Kite flying within 1 nautical mile of Leysdown-on-Sea, Kent, up to 3,000 feet above ground level between sunrise and sunset.",
+ "summary_of": "0b7086b82e9e",
+ "text": "KITE FLYING WI 1NM RADIUS OF 512310N 0005625E (LEYSDOWN-ON-SEA, \nKENT). MAX HGT 3000FT AGL. FOR INFO 07448 298238. AR-2026-11831/01.",
+ "to": "2027-01-02T15:59Z",
+ "type": "N",
+ "upper": "3100FT AMSL"
+}

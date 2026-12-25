@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4167,
+  0.4
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-25T16:27Z",
+ "from": "2027-01-01T08:04Z",
+ "id": "H8038/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "MON-FRI SR-SS",
+ "summary": "Drone activity at Chalk, Kent, up to 120 feet above ground level on weekdays between sunrise and sunset.",
+ "summary_of": "c87b615237f7",
+ "text": "UAS OPR WI AREA BOUNDED BY \n512516N 0002356E - 512524N 0002417E - 512516N 0002424E - \n512505N 0002401E - 512456N 0002408E - 512453N 0002337E - \n512444N 0002328E - 512438N 0002324E - 512425N 0002329E - \n512411N 0002416E - 512422N 0002422E - 512427N 0002428E -\n512444N 0002431E - 512443N 0002500E - 512459N 0002504E - \n512547N 0002410E - 512516N 0002356E (CHALK, KENT). MAX HGT 120FT \nAGL. FOR INFO 07976 281355. AR-2026-11589/01.",
+ "to": "2027-03-31T18:30Z",
+ "type": "N",
+ "upper": "500FT AMSL"
+}

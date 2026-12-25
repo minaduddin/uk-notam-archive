@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5667,
+  0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-25T16:27Z",
+ "from": "2027-01-01T08:00Z",
+ "id": "H8182/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "JAN 01-MAR 27 0800-1600, MAR 28-31 0700-1500",
+ "summary": "Beyond visual line of sight drone operations in an area at Romford, up to 120 feet above ground level.",
+ "summary_of": "2bedc6b92e6a",
+ "text": "UAS OPR BEYOND VISUAL LINE OF SIGHT (BVLOS) WI AREA BOUNDED BY\n513420N 0001012E - 513428N 0001050E - 513426N 0001052E - \n513423N 0001037E - 513421N 0001036E - 513420N 0001032E - \n513421N 0001030E - 513418N 0001013E - 513420N 0001012E (ROMFORD). \nATYPICAL UAS OPR MAX HGT 120FT AGL. FOR INFO 01912 961024. \nAR-2026-11830/04.",
+ "to": "2027-03-31T15:00Z",
+ "type": "N",
+ "upper": "200FT AMSL"
+}
