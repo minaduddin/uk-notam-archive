@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5833,
+  0.9333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-25T08:53Z",
+ "from": "2026-12-25T08:00Z",
+ "id": "A5042/26",
+ "loc": [
+  "EGMC"
+ ],
+ "lower": "",
+ "q": "AECD",
+ "radius": 22,
+ "removed": null,
+ "sched": "",
+ "summary": "Southend airspace restrictions deactivated and aerodrome closed, with no air traffic services available within 22 nautical miles.",
+ "summary_of": "e1145bdc67d8",
+ "text": "SOUTHEND CTA, CTR, ATZ DEACTIVATED. AD CLSD. ATS NOT AVBL.",
+ "to": "2026-12-25T08:30Z",
+ "type": "N",
+ "upper": ""
+}
