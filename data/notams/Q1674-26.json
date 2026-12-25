@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.1,
+  -0.1667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-25T21:30Z",
+ "from": "2026-12-25T19:17Z",
+ "id": "Q1674/26",
+ "loc": [
+  "EGXC"
+ ],
+ "lower": "",
+ "q": "ICXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Misalignment of the instrument landing system for runway 25 at EGXC, with the runway heading 251 degrees and the approach course 253 degrees.",
+ "summary_of": "c7b2aef5a73d",
+ "text": "ILS/DME Z RWY 25, MISALIGNMENT BTN RWY QFU (251 DEG) AND LOC\nCOURSE DIRECTION (253 DEG)",
+ "to": "2026-12-31T23:59Z",
+ "type": "N",
+ "upper": ""
+}
