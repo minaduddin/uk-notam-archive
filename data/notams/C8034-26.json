@@ -14,7 +14,7 @@
  "lower": "",
  "q": "AECD",
  "radius": 18,
- "removed": null,
+ "removed": "2026-12-26T08:30Z",
  "sched": "MON-FRI 2300-0600 EXC 04 05, 05 0010-0600, SAT-SUN 2359-0600",
  "summary": "Leeds Bradford controlled airspace deactivated and aerodrome closed overnight, reverting to uncontrolled Class G airspace.",
  "summary_of": "c97e61e88104",

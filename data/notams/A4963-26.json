@@ -14,7 +14,7 @@
  "lower": "",
  "q": "FALC",
  "radius": 5,
- "removed": null,
+ "removed": "2026-12-26T08:30Z",
  "sched": "24 2100-2359, 25 0000-0800 1200-1600 2100-2359, 26 0000-0500",
  "summary": "Aerodrome EGFF closed during set daily hours, with unverified weather observations and a fire service contact for emergencies.",
  "summary_of": "323ca49000c2",

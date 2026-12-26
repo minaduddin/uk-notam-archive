@@ -1,0 +1,25 @@
+{
+ "coord": [
+  58.95,
+  -2.9
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-26T08:30Z",
+ "from": "2027-01-02T07:15Z",
+ "id": "I7952/26",
+ "loc": [
+  "EGPA"
+ ],
+ "lower": "",
+ "q": "AZCD",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Kirkwall aerodrome traffic zone deactivated; aerodrome closed; normal call-out procedures apply for ambulance, search and rescue and emergency flights.",
+ "summary_of": "40dee8a01b6f",
+ "text": "KIRKWALL ATZ DEACTIVATED. AD/ATC/AFIS/MET CLSD. NORMAL CALLOUT \nPROCEDURES APPLY FOR AMBULANCE, SAR AND EMERGENCY FLIGHTS.",
+ "to": "2027-01-02T14:00Z",
+ "type": "N",
+ "upper": ""
+}
