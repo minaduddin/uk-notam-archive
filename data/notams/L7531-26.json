@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6,
+  -4.0667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-26T15:11Z",
+ "from": "2027-01-02T10:00Z",
+ "id": "L7531/26",
+ "loc": [
+  "EGFH"
+ ],
+ "lower": "SFC",
+ "q": "WMLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "02-04 10-11 1000-1600",
+ "summary": "Model rocket firing up to 2,300 feet above mean sea level within 1 nautical mile of Swansea aerodrome.",
+ "summary_of": "a825749efcda",
+ "text": "MODEL ROCKET FIRING WI 1NM RADIUS OF 513609N 0040405W (SWANSEA \nAD). FOR INFO 07970 553328 / 01792 687042. AR-2026-11270/01.",
+ "to": "2027-01-11T16:00Z",
+ "type": "N",
+ "upper": "2300FT AMSL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.05,
+  -5.9833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-26T15:11Z",
+ "from": "2027-01-02T12:45Z",
+ "id": "L7742/26",
+ "loc": [
+  "EGHC"
+ ],
+ "lower": "",
+ "q": "AZCA",
+ "radius": 21,
+ "removed": null,
+ "sched": "",
+ "summary": "Land's End radio mandatory zone and aerodrome traffic zone activated, with air traffic services and the aerodrome open.",
+ "summary_of": "d3e0f35d0002",
+ "text": "LAND'S END RADIO MANDATORY ZONE AND ATZ ACTIVATED. ATS AND AD\nOPEN.",
+ "to": "2027-01-02T17:30Z",
+ "type": "N",
+ "upper": ""
+}

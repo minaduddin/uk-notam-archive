@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.0167,
+  -4.6333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-26T15:11Z",
+ "from": "2026-12-26T10:20Z",
+ "id": "C8459/26",
+ "loc": [
+  "EGNS"
+ ],
+ "lower": "",
+ "q": "SPCF",
+ "radius": 21,
+ "removed": null,
+ "sched": "",
+ "summary": "Ronaldsway approach frequency 135.905 is out of service; Ronaldsway radar on 120.855 is in use.",
+ "summary_of": "18e5af85829f",
+ "text": "RONALDSWAY APCH CH135.905 U/S. RONALDSWAY RADAR CH120.855 IN USE.",
+ "to": "2027-01-25T20:45Z",
+ "type": "R",
+ "upper": ""
+}

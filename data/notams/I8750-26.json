@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.0333,
+  -1.6833
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-26T15:11Z",
+ "from": "2026-12-26T19:00Z",
+ "id": "I8750/26",
+ "loc": [
+  "EGNT"
+ ],
+ "lower": "",
+ "q": "FMLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Automated weather reports in use at EGNT because no accredited weather observers are on duty, so they should be treated with caution.",
+ "summary_of": "aa8147952a6d",
+ "text": "AUTO METAR IN USE DUE NO ACCREDITED MET OBSERVERS ON DUTY. METARS\nSHOULD BE TREATED WITH CAUTION DUE TO LIMITATIONS OF SENSORS.",
+ "to": "2026-12-27T07:00Z",
+ "type": "N",
+ "upper": ""
+}

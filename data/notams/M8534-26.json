@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.2667,
+  -5.8167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-26T15:11Z",
+ "from": "2027-01-02T11:15Z",
+ "id": "M8534/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "FL195",
+ "q": "RMCA",
+ "radius": 124,
+ "removed": null,
+ "sched": "",
+ "summary": "Temporary reserved airspace TRA 001 activated between 19,500 and 24,500 feet, within 124 nautical miles of EGTT.",
+ "summary_of": "e473c2f6eedc",
+ "text": "TRA 001 ACTIVATED",
+ "to": "2027-01-02T14:30Z",
+ "type": "N",
+ "upper": "FL245"
+}
