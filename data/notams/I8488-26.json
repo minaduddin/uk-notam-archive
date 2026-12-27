@@ -14,7 +14,7 @@
  "lower": "",
  "q": "FALT",
  "radius": 5,
- "removed": null,
+ "removed": "2026-12-27T10:02Z",
  "sched": "MON 0200-0330, TUE 0130-0330, WED 0130-0330 0730-1430, THU \n0130-0330 0730-1200 1600-2359, FRI 0000-2359, SAT 0000-0330, SUN \n0230-0330",
  "summary": "EGPK stands available for refuelling and departure to diverted passenger flights at set times, but no passenger handling or terminal services.",
  "summary_of": "42085dc528cc",

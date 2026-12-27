@@ -14,7 +14,7 @@
  "lower": "",
  "q": "FALC",
  "radius": 5,
- "removed": null,
+ "removed": "2026-12-27T10:02Z",
  "sched": "24 1200-1800, 25-27 0800-1800, 28 0800-0900",
  "summary": "Airfield EGLD closed, with no air traffic services available, at set times.",
  "summary_of": "35a4374f12d7",

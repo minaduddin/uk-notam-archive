@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.4667,
+  -2.3833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-27T10:02Z",
+ "from": "2026-12-27T08:53Z",
+ "id": "L8062/26",
+ "loc": [
+  "EGCB"
+ ],
+ "lower": "",
+ "q": "MDCH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 08L/26R at EGCB has reduced usable length of 577 metres due to surface conditions.",
+ "summary_of": "3adc1352fffb",
+ "text": "RWY 08L/26R REDUCED DECLARED DISTANCES DUE SFC COND:\nTORA - 577M\nASDA - 577M\nLDA - 577M\nTODA (RWY 08L) - 577M\nTODA (RWY 26R) - 641M\nBLACK AND WHITE MARKER BOARDS INDICATE THE NEW RUNWAY 08L\nTHRESHOLD.\nAIRCRAFT MUST NOT ENTER THE PORTION OF RUNWAY WEST OF THE BLACK AND\nWHITE MARKER BOARDS.\nINCREASED DISTANCE BETWEEN THE BLACK AND WHITE MARKER BOARDS DUE\nPARALLEL RUNWAY.",
+ "to": "2026-12-28T16:00Z",
+ "type": "N",
+ "upper": ""
+}

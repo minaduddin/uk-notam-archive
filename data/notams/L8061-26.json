@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.35,
+  0.5
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-27T10:02Z",
+ "from": "2026-12-27T15:45Z",
+ "id": "L8061/26",
+ "loc": [
+  "EGTO"
+ ],
+ "lower": "",
+ "q": "AZCD",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Rochester aerodrome closed except to emergency aircraft, its surrounding airspace restriction removed, and no radio information service available.",
+ "summary_of": "e8a031e5b81f",
+ "text": "ROCHESTER ATZ DEACTIVATED. AD CLSD EXC EMERG SER ACFT. AFIS NOT\nAVBL",
+ "to": "2026-12-27T17:30Z",
+ "type": "N",
+ "upper": ""
+}

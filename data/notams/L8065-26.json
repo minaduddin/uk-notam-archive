@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.4667,
+  -2.3833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-27T10:02Z",
+ "from": "2026-12-27T09:15Z",
+ "id": "L8065/26",
+ "loc": [
+  "EGCB"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway B at EGCB closed between points B4 and exit T1.",
+ "summary_of": "0882eb37d6ea",
+ "text": "TWY B CLSD BTN B4 AND EXIT T1",
+ "to": "2026-12-29T16:00Z",
+ "type": "N",
+ "upper": ""
+}
