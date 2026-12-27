@@ -1,0 +1,26 @@
+{
+ "coord": [
+  54.4333,
+  -4.0167
+ ],
+ "est": false,
+ "fir": "EGXX",
+ "first_seen": "2026-12-27T16:54Z",
+ "from": "2027-01-03T11:20Z",
+ "id": "M8535/26",
+ "loc": [
+  "EGTT",
+  "EGPX"
+ ],
+ "lower": "FL195",
+ "q": "RMCA",
+ "radius": 52,
+ "removed": null,
+ "sched": "",
+ "summary": "Temporary reserved area 004 activated between flight levels 195 and 245, within 52 nautical miles of EGTT and EGPX.",
+ "summary_of": "5dc116025fff",
+ "text": "TRA 004 ACTIVATED",
+ "to": "2027-01-03T14:20Z",
+ "type": "N",
+ "upper": "FL245"
+}

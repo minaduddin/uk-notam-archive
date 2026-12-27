@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.65,
+  -6.35
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-27T16:54Z",
+ "from": "2027-01-03T11:00Z",
+ "id": "H8148/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "FL250",
+ "q": "WFLW",
+ "radius": 62,
+ "removed": null,
+ "sched": "",
+ "summary": "Activity in area 12, between flight levels 250 and 280, within 62 nautical miles of EGTT.",
+ "summary_of": "65fdeb285206",
+ "text": "AAR WILL TAKE PLACE IN AREA 12",
+ "to": "2027-01-03T14:00Z",
+ "type": "N",
+ "upper": "FL280"
+}

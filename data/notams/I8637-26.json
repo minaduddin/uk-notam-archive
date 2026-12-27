@@ -1,0 +1,25 @@
+{
+ "coord": [
+  58.2167,
+  -6.3333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-27T16:54Z",
+ "from": "2027-01-03T12:45Z",
+ "id": "I8637/26",
+ "loc": [
+  "EGPO"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "SUN 1245-1745",
+ "summary": "Opening hours at EGPO have changed to 1315 to 1715 on Sundays.",
+ "summary_of": "8df9f8cff0dd",
+ "text": "OPENING HOURS ARE NOW: SUNDAY 1315-1715",
+ "to": "2027-03-28T17:45Z",
+ "type": "N",
+ "upper": ""
+}
