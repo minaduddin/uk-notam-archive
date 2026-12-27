@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.9,
+  -1.4333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-27T21:21Z",
+ "from": "2027-01-03T18:00Z",
+ "id": "C8201/26",
+ "loc": [
+  "EGHI"
+ ],
+ "lower": "SFC",
+ "q": "WZLW",
+ "radius": 1,
+ "removed": null,
+ "sched": "03 06 1800-1815",
+ "summary": "Fireworks within 0.5 nautical miles of Southampton, up to 300 feet above sea level.",
+ "summary_of": "3666b1259e05",
+ "text": "FIREWORKS WI 0.5NM RADIUS OF 505416N 0012540W (SOUTHAMPTON). FOR\nINFO 07956 203092 / 01462 817640. AR-2026-11504/01.",
+ "to": "2027-01-06T18:15Z",
+ "type": "N",
+ "upper": "300FT AMSL"
+}

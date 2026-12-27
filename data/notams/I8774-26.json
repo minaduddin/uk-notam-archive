@@ -1,0 +1,25 @@
+{
+ "coord": [
+  59.8833,
+  -1.3
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-27T21:21Z",
+ "from": "2026-12-27T17:54Z",
+ "id": "I8774/26",
+ "loc": [
+  "EGPB"
+ ],
+ "lower": "",
+ "q": "ICAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Instrument landing system for runway 27 unavailable at EGPB.",
+ "summary_of": "510e7b70f30b",
+ "text": "ILS RWY 27 NOT AVBL.",
+ "to": "2026-12-31T20:00Z",
+ "type": "R",
+ "upper": ""
+}

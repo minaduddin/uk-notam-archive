@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5,
+  0.05
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-27T21:21Z",
+ "from": "2026-12-27T22:00Z",
+ "id": "C8468/26",
+ "loc": [
+  "EGLC"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGLC opening hours extended.",
+ "summary_of": "f580878159f7",
+ "text": "AERODROME OPENING HOURS EXTENDED.",
+ "to": "2026-12-27T22:30Z",
+ "type": "N",
+ "upper": ""
+}

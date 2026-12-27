@@ -1,0 +1,26 @@
+{
+ "coord": [
+  49.5167,
+  -2.5
+ ],
+ "est": false,
+ "fir": "EGXX",
+ "first_seen": "2026-12-27T21:21Z",
+ "from": "2026-12-27T20:58Z",
+ "id": "B2114/26",
+ "loc": [
+  "EGTT",
+  "LFRR"
+ ],
+ "lower": "",
+ "q": "ATCA",
+ "radius": 45,
+ "removed": null,
+ "sched": "",
+ "summary": "Channel Islands airspace activated and air traffic service operating hours extended.",
+ "summary_of": "04dfdb6f0d16",
+ "text": "ALL CHANNEL ISLANDS TMA, CTA, CTR ACTIVATED, ATS OPR HR EXTD.",
+ "to": "2026-12-27T21:30Z",
+ "type": "N",
+ "upper": ""
+}
