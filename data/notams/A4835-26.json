@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.3667,
+  -2.2667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-28T01:35Z",
+ "from": "2027-01-04T00:00Z",
+ "id": "A4835/26",
+ "loc": [
+  "EGCC"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Lit crane up to 179 ft above ground, 414 ft above sea level, operating near Manchester Airport.",
+ "summary_of": "694f459f89c6",
+ "text": "LIT CRANE OPERATING 532156N 0021551W (1495M, 028.2343 DEG MAG FM\nMANCHESTER ARP). MAX HGT 414FT AMSL, 179FT AGL",
+ "to": "2027-04-04T23:59Z",
+ "type": "N",
+ "upper": ""
+}

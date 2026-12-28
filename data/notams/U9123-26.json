@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.0,
+  -2.65
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-28T01:35Z",
+ "from": "2027-01-04T00:00Z",
+ "id": "U9123/26",
+ "loc": [
+  "EGDY"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGDY hours revised: closed Mondays, 10:00 to 21:30 Tuesday to Thursday, and 09:00 to 14:00 Fridays.",
+ "summary_of": "a9305e7a7516",
+ "text": "REVISED AD OPERATING HOURS:\nMON      CLOSED\nTUE-THU  1000-2130\nFRI      0900-1400",
+ "to": "2027-01-08T23:59Z",
+ "type": "N",
+ "upper": ""
+}

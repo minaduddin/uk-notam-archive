@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.9667,
+  -2.9333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-28T01:35Z",
+ "from": "2027-01-04T00:00Z",
+ "id": "U9125/26",
+ "loc": [
+  "EGDI"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGDI hours revised: closed Mondays and Fridays, open 10:45 to 16:15 and 17:15 to 21:15 Tuesday to Thursday.",
+ "summary_of": "6b37583e3d20",
+ "text": "REVISED AD HOURS OF OPERATION:\nMON      CLSD\nTUE-THU  1045-1615 AND 1715-2115\nFRI      CLSD",
+ "to": "2027-01-08T23:59Z",
+ "type": "N",
+ "upper": ""
+}

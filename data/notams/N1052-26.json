@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.0333,
+  -1.1167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-28T01:35Z",
+ "from": "2027-01-04T00:00Z",
+ "id": "N1052/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Lit crane at Turweston, Buckinghamshire, within low flying area 4, up to 119 ft above ground.",
+ "summary_of": "72f6646708e2",
+ "text": "LIT CRANE AT PSN 520225N 0010727W (TURWESTON, BUCKINGHAMSHIRE)\nIN LOW FLYING AREA 4 AND NIGHT ROTORY REGION 4C \nHGT 119FT AGL/569FT AMSL. 26/12/083/LFC",
+ "to": "2027-04-04T23:59Z",
+ "type": "N",
+ "upper": ""
+}
