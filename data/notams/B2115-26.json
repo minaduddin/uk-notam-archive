@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.0,
+  -3.8333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-28T19:56Z",
+ "from": "2026-12-29T12:00Z",
+ "id": "B2115/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "",
+ "q": "PTXX",
+ "radius": 120,
+ "removed": null,
+ "sched": "",
+ "summary": "Low pressure forecast within 120 nautical miles of EGPX; pilots at Glasgow, Edinburgh and other named airports must exercise caution in climb or descent.",
+ "summary_of": "57b8d2d8b7e2",
+ "text": "CAUTION - LOW ATMOSPHERIC PRESSURE IS FORECAST. ALL PILOTS, \nESPECIALLY THOSE INBD TO OR OUBD FM GLASGOW, EDINBURGH, PRESTWICK, \nABERDEEN, NEWCASTLE, BELFAST ALDERGROVE AND BELFAST CITY ARE TO EXER \nCTN WHEN DES OR CMB THROUGH THE TRL/ALT DUE TO THE SIG DIFFERENCE \nBTN THE AD QNH AND THE STD PRESSURE SETTING.",
+ "to": "2026-12-29T23:59Z",
+ "type": "N",
+ "upper": ""
+}

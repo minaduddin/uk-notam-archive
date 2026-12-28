@@ -1,0 +1,27 @@
+{
+ "coord": [
+  52.3,
+  -14.85
+ ],
+ "est": false,
+ "fir": "EGXX",
+ "first_seen": "2026-12-28T19:56Z",
+ "from": "2026-12-28T09:00Z",
+ "id": "V40/26",
+ "loc": [
+  "EGTT",
+  "EGPX",
+  "EGGX"
+ ],
+ "lower": "SFC",
+ "q": "ROXX",
+ "radius": 999,
+ "removed": null,
+ "sched": "",
+ "summary": "Security warning advising UK registered operators not to enter Havana airspace in Cuba, citing risk from anti-aircraft weapons.",
+ "summary_of": "597298a3e12e",
+ "text": "SECURITY - HAZARDOUS SITUATION IN CUBA. UK REGISTERED AIR\nOPERATORS ARE RECOMMENDED NOT TO ENTER FIR HAVANA (MUFH).\nPOTENTIAL RISK FROM ANTI-AIRCRAFT WEAPONRY AND HEIGHTENED\nMILITARY ACTIVITY. AR-2026-11894/01.",
+ "to": "2027-01-04T09:00Z",
+ "type": "N",
+ "upper": "UNL"
+}

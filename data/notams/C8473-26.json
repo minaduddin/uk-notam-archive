@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.4333,
+  -5.0
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-28T19:56Z",
+ "from": "2026-12-28T19:00Z",
+ "id": "C8473/26",
+ "loc": [
+  "EGHQ"
+ ],
+ "lower": "",
+ "q": "AZCD",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Newquay aerodrome is closed and its aerodrome traffic zone deactivated, though search and rescue and air ambulance flights may still operate.",
+ "summary_of": "a35b3a0809f0",
+ "text": "NEWQUAY ATZ DEACTIVATED. AD CLSD. SAR AND HELIMED FLIGHTS MAY\nSTILL OPERATE",
+ "to": "2026-12-28T19:30Z",
+ "type": "N",
+ "upper": ""
+}

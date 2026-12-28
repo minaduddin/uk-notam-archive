@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.9,
+  0.45
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-28T19:56Z",
+ "from": "2026-12-28T10:12Z",
+ "id": "L8075/26",
+ "loc": [
+  "EGSL"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGSL closed to visitors.",
+ "summary_of": "546dea72f263",
+ "text": "AD CLOSED TO VISITORS",
+ "to": "2027-01-01T21:00Z",
+ "type": "N",
+ "upper": ""
+}

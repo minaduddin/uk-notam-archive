@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4833,
+  -0.4667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-28T19:56Z",
+ "from": "2026-12-30T15:00Z",
+ "id": "B2122/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "PTXX",
+ "radius": 100,
+ "removed": null,
+ "sched": "",
+ "summary": "Low pressure forecast within 100 nautical miles of EGTT; pilots at London and Birmingham airports must exercise extreme caution climbing or descending through transition level.",
+ "summary_of": "8f866d9d4496",
+ "text": "LOW ATMOSPHERIC PRESSURE IS FCST. ALL PILOTS ARE TO EXER CTN, \nESPECIALLY THOSE INBD TO OR OUBD FM HEATHROW, GATWICK, LUTON, \nSTANSTED, LONDON CITY, BIRMINGHAM, BIGGIN HILL, SOUTHEND , OXFORD, \nFARNBOROUGH AND SOUTHAMPTON ARE TO EXER EXTREME CTN WHEN CLIMBING OR \nDESCENDING THROUGH THE TRL DUE TO SIG DIFFERENCE BTN THE AD QNH AND \nTHE STD ATMOSPHERIC PRESSURE SETTING.",
+ "to": "2026-12-31T23:59Z",
+ "type": "N",
+ "upper": ""
+}

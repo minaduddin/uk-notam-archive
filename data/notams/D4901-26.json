@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.0333,
+  -1.0167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-28T19:56Z",
+ "from": "2027-01-04T08:30Z",
+ "id": "D4901/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "RDCA",
+ "radius": 1,
+ "removed": null,
+ "sched": "04 05 06 0830-1600",
+ "summary": "Strensall danger area EGD410 activated up to 1,000 ft above sea level on the 4th to 6th of the month, 08:30 to 16:00.",
+ "summary_of": "b63670f3151c",
+ "text": "DANGER AREA EGD410 STRENSALL ACTIVATED",
+ "to": "2027-01-06T16:00Z",
+ "type": "N",
+ "upper": "1000FT AMSL"
+}

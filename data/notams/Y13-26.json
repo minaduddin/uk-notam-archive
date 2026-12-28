@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.3667,
+  0.4833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-28T19:56Z",
+ "from": "2027-01-04T08:00Z",
+ "id": "Y13/26",
+ "loc": [
+  "EGUN"
+ ],
+ "lower": "",
+ "q": "FAHW",
+ "radius": 5,
+ "removed": null,
+ "sched": "MON-FRI 0800-1700",
+ "summary": "Surveys with personnel and equipment on infield north of taxiway Alpha at EGUN, weekdays 0800 to 1700.",
+ "summary_of": "426887bf0d75",
+ "text": "PERSONNEL AND EQPT LOCATED IN THE INFIELD NORTH OF TWY ALPHA BTN \nHARDSTAND 8 AND TWY ECHO DUE SURVEYS. CAN VACATE WITH 5 MINUTE PRIOR \nNOTICE TO ATC.",
+ "to": "2027-01-29T17:00Z",
+ "type": "N",
+ "upper": ""
+}

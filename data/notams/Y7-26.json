@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6833,
+  -1.7833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-28T19:56Z",
+ "from": "2027-01-04T08:00Z",
+ "id": "Y7/26",
+ "loc": [
+  "EGVA"
+ ],
+ "lower": "",
+ "q": "ICAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Instrument landing system for runway 27 out of service at EGVA; runway 09 landing aid for emergency use only, one hour's notice needed.",
+ "summary_of": "a514c5852d4c",
+ "text": "ILS RWY 27 U/S, RWY 09 LOC AVBL FOR EMERGENCY ONLY AND REQUIRES 1\nHR ADVANCE NOTICE",
+ "to": "2027-01-04T17:00Z",
+ "type": "N",
+ "upper": ""
+}

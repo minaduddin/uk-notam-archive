@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.6,
+  -1.0333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-28T19:56Z",
+ "from": "2026-12-31T10:00Z",
+ "id": "L8077/26",
+ "loc": [
+  "EGBG"
+ ],
+ "lower": "SFC",
+ "q": "WPLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Dropping of articles within 2 nautical miles of Leicester Aerodrome, up to 2,469 feet above sea level.",
+ "summary_of": "608c8bac15b8",
+ "text": "DROPPING OF ARTICLES WILL TAKE PLACE WI 2NM RADIUS OF PSN \n523625N 0010153W (LEICESTER AD).",
+ "to": "2026-12-31T15:00Z",
+ "type": "N",
+ "upper": "2469FT AMSL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.7667,
+  -3.0333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-28T19:56Z",
+ "from": "2027-01-04T08:00Z",
+ "id": "C7964/26",
+ "loc": [
+  "EGNH"
+ ],
+ "lower": "",
+ "q": "ICAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Instrument landing system for runway 28 at EGNH is out of service for maintenance, and associated approaches are unavailable.",
+ "summary_of": "aefc0cd04533",
+ "text": "ILS RWY 28 U/S DUE MAINT. ALL ASSOCIATED APPROACHES NOT AVBL.",
+ "to": "2027-01-04T10:30Z",
+ "type": "N",
+ "upper": ""
+}

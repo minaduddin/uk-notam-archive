@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.7833,
+  1.2
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-28T19:56Z",
+ "from": "2027-01-04T08:07Z",
+ "id": "H8209/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 4,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Drone operations beyond visual line of sight in an area at Aylsham, up to 400 ft above ground level, sunrise to sunset.",
+ "summary_of": "89836a4a1733",
+ "text": "UAS OPR BEYOND VISUAL LINE OF SIGHT UTILISING VISUAL OBSERVERS \n(EXTENDED LINE OF SIGHT) WI AREA BOUNDED BY 524711N 0010727E - \n524934N 0011556E - 524814N 0011657E - 524520N 0010720E - \n524711N 0010727E (AYLSHAM). MAX HGT 400FT AGL. \nFOR INFO 02045 743019. AR-2026-11870/01.",
+ "to": "2027-01-08T15:59Z",
+ "type": "N",
+ "upper": "600FT AMSL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.9167,
+  0.6833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-28T19:56Z",
+ "from": "2027-01-04T15:00Z",
+ "id": "L7382/26",
+ "loc": [
+  "EGSR"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Airfield EGSR closed due to staff training.",
+ "summary_of": "0ea14be78bc2",
+ "text": "AIRFIELD CLOSED DUE STAFF TRAINING",
+ "to": "2027-01-04T18:00Z",
+ "type": "N",
+ "upper": ""
+}

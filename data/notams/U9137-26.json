@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.25,
+  -4.5333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-28T19:56Z",
+ "from": "2027-01-04T08:30Z",
+ "id": "U9137/26",
+ "loc": [
+  "EGOV"
+ ],
+ "lower": "",
+ "q": "SPAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Valley aerodrome and air traffic service hours at EGOV: Monday 0850 to 1945, Friday 0850 to 1700, closed Saturday and Sunday.",
+ "summary_of": "d34433e39de8",
+ "text": "VALLEY ATS AND AD OPR HR:\nMON - 0850 - 1945\nFRI - 0850-1700\nSAT-SUN - CLSD",
+ "to": "2027-01-10T17:00Z",
+ "type": "N",
+ "upper": ""
+}

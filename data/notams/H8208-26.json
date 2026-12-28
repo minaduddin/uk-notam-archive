@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.7333,
+  1.0667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-28T19:56Z",
+ "from": "2027-01-04T08:07Z",
+ "id": "H8208/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 4,
+ "removed": null,
+ "sched": "SR-SS",
+ "summary": "Drone operations beyond visual line of sight in an area at Sparham, up to 400 ft above ground level, sunrise to sunset.",
+ "summary_of": "9e35f7cf9285",
+ "text": "UAS OPR BEYOND VISUAL LINE OF SIGHT UTILISING VISUAL OBSERVERS \n(EXTENDED LINE OF SIGHT) WI AREA BOUNDED BY 524238N 0005914E - \n524638N 0010527E - 524711N 0010730E - 524519N 0010721E - \n524144N 0010034E - 524238N 0005914E (SPARHAM). MAX HGT 400FT AGL. \nFOR INFO 02045 743019. AR-2026-11869/01.",
+ "to": "2027-01-08T16:00Z",
+ "type": "N",
+ "upper": "600FT AMSL"
+}
