@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.2167,
+  0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-28T08:49Z",
+ "from": "2027-01-04T07:30Z",
+ "id": "A4796/26",
+ "loc": [
+  "EGSC"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone operations within 0.4 nautical miles of Cambridge, from ground level to 403 ft above sea level.",
+ "summary_of": "ad1576564e92",
+ "text": "UAS OPR WI 0.4NM RADIUS OF PSN 521300N 0001050E (CAMBRIDGE) SFC TO\n403FT AMSL/ 400FT AGL.",
+ "to": "2027-01-04T07:50Z",
+ "type": "N",
+ "upper": "403FT AMSL"
+}

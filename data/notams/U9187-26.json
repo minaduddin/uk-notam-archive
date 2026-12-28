@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6833,
+  -1.7833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-28T08:49Z",
+ "from": "2026-12-28T07:32Z",
+ "id": "U9187/26",
+ "loc": [
+  "EGVA"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway Bravo beside hardstand 54 at EGVA is closed to all aircraft; passing aircraft are limited to a 137 ft wingspan.",
+ "summary_of": "b516c3c163d4",
+ "text": "AIRCREW BE ADVISED, TWY BRAVO ADJ TO HARDSTAND 54 IS CLSD FOR ALL \nACFT OPS. ACFT ON HARDSTAND 54 VIOLATES THE TRANSITIONAL SFC AND \nWINGTIP CLEARANCE. TAXI OR TOW PAST HARDSTAND 54 VIA THE\nSOUTHWEST LOOP ONLY AND ARE RESTRICTED TO ACFT WITH A WINGSPAN OF\n137FT OR SMALLER",
+ "to": "2026-12-28T10:00Z",
+ "type": "N",
+ "upper": ""
+}

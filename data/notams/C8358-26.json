@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.7333,
+  -1.8333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-28T08:49Z",
+ "from": "2027-01-04T06:00Z",
+ "id": "C8358/26",
+ "loc": [
+  "EGHH"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "0600-1800",
+ "summary": "Crane operating near Bournemouth, maximum jib height 157 ft above ground level, daily 0600 to 1800.",
+ "summary_of": "0a45acb0d3ca",
+ "text": "CRANE OPR PSN 504407N 0015018W (176.6T 4981M FM BOURNEMOUTH AD \nARP). MAX JIB HGT 157FT AGL / 267FT AMSL.",
+ "to": "2027-03-28T18:00Z",
+ "type": "N",
+ "upper": ""
+}

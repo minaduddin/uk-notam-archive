@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.9833,
+  -3.1833
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-28T08:49Z",
+ "from": "2027-01-04T07:00Z",
+ "id": "I8674/26",
+ "loc": [
+  "EGPH"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Crane at Leith Docks up to 610 ft above ground level, not lowered during low visibility procedures.",
+ "summary_of": "d470ce97424e",
+ "text": "CRANE OPR PSN 555926N 0031058W (LEITH DOCKS) MAX HGT 610FT AGL,\n612FT AMSL CRANE WILL NOT BE LOWERED DURING LVP",
+ "to": "2027-03-28T23:00Z",
+ "type": "N",
+ "upper": ""
+}

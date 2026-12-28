@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.3667,
+  0.4833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-28T08:49Z",
+ "from": "2027-01-04T07:00Z",
+ "id": "Y16/26",
+ "loc": [
+  "EGUN"
+ ],
+ "lower": "",
+ "q": "MRXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "MON-FRI 0700-1600",
+ "summary": "Personnel and equipment working near the runway 10 clear zone at EGUN, weekdays 0700 to 1600, with equipment up to 10 ft high.",
+ "summary_of": "0ce52e34e644",
+ "text": "CAUTION: PERSONNEL AND EQPT WORKING WI RWY 10 CLEAR ZONE. MAX \nEQPT HGT: 10FT AGL/47FT AMSL.",
+ "to": "2027-03-26T16:00Z",
+ "type": "N",
+ "upper": ""
+}

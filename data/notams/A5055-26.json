@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5667,
+  0.7
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-28T08:49Z",
+ "from": "2026-12-28T07:50Z",
+ "id": "A5055/26",
+ "loc": [
+  "EGMC"
+ ],
+ "lower": "",
+ "q": "FFCG",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome fire cover at EGMC downgraded to category 5, which is available for commercial movements.",
+ "summary_of": "6c51f03b96d3",
+ "text": "RFFS DOWNGRADED TO CATEGORY 5. RFFS CAT 5 AVBL FOR COMMERCIAL \nMOVEMENTS",
+ "to": "2026-12-28T09:00Z",
+ "type": "N",
+ "upper": ""
+}

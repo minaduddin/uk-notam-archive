@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.9833,
+  -1.3833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-28T08:49Z",
+ "from": "2027-01-04T07:00Z",
+ "id": "C8235/26",
+ "loc": [
+  "EGHI"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Crane operating at Chandlers Ford, Eastleigh, up to 102 ft above ground level.",
+ "summary_of": "3397e3fdeaa0",
+ "text": "CRANE OPR PSN 505852N 0012306W (CHANDLERS FORD, EASTLEIGH) \nMAX HGT 102FT AGL/210FT AMSL",
+ "to": "2027-01-08T17:00Z",
+ "type": "N",
+ "upper": ""
+}
