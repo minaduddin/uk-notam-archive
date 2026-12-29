@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.0833,
+  0.4833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-29T18:42Z",
+ "from": "2027-01-05T11:00Z",
+ "id": "B2118/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "AECS",
+ "radius": 10,
+ "removed": null,
+ "sched": "",
+ "summary": "Temporary control area 3 installed from flight level 90 to flight level 195, controlled by Marham air traffic control and Scottish Control.",
+ "summary_of": "626b4ac6ddf0",
+ "text": "TEMPO CTA (CTA 3) CLASS INSTALLED WI AREA BOUNDED BY: \n531027N 0001836E - 530833N 0003556E - 525834N 0003856E - \n525645N 0002330E - 531027N 0001836E. FL090/FL195. \nCONTROLLING AUTHORITIES: MARHAM ATC/SCOTTISH CONTROL. \nAR-2026-11755/03.",
+ "to": "2027-01-05T12:02Z",
+ "type": "N",
+ "upper": ""
+}

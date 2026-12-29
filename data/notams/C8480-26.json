@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.7333,
+  -3.4167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-29T18:42Z",
+ "from": "2026-12-29T11:45Z",
+ "id": "C8480/26",
+ "loc": [
+  "EGTE"
+ ],
+ "lower": "",
+ "q": "MRLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "At EGTE, Code Delta and Echo aircraft not accepted to land or touch and go when runway 26 is in use, except in emergencies.",
+ "summary_of": "8615f0e2448d",
+ "text": "CODE DELTA AND ECHO ACFT NOT ACCEPTED TO LAND OR FOR TOUCH AND \nGOES WHEN RWY 26 IN USE, EXCEPT IN AN EMERGENCY",
+ "to": "2027-01-12T23:59Z",
+ "type": "N",
+ "upper": ""
+}

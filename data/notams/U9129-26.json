@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.1,
+  -0.1667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-29T18:42Z",
+ "from": "2027-01-05T11:45Z",
+ "id": "U9129/26",
+ "loc": [
+  "EGXC"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "TUE 1145-1230, THU 1245-1330",
+ "summary": "Diversion requests from non-based aircraft at EGXC limited to visual flight rules only with prior air traffic control approval, Tuesdays 1145-1230 and Thursdays 1245-1330.",
+ "summary_of": "93c570f6b5e2",
+ "text": "DIVERSION REQUESTS FM NON-STN BASED ACFT LIMITED/RESTRICTED TO \nVFR ONLY AND SUBJ ATC PRIOR APPROVAL DUE TO STAFFING RESTRICTIONS",
+ "to": "2027-01-07T13:30Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.0667,
+  -0.6167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-29T18:42Z",
+ "from": "2026-12-29T17:30Z",
+ "id": "L8090/26",
+ "loc": [
+  "EGTC"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome closed at EGTC.",
+ "summary_of": "06e336c8ff0a",
+ "text": "AD CLSD",
+ "to": "2026-12-29T18:30Z",
+ "type": "N",
+ "upper": ""
+}

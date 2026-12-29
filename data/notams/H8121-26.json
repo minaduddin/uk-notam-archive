@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.3667,
+  -1.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-29T18:42Z",
+ "from": "2027-01-05T16:00Z",
+ "id": "H8121/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Unmanned aircraft swarm of 300 aircraft operating within 0.2 nautical miles of Rugby, up to 800 feet above ground level.",
+ "summary_of": "cd24c277ea4d",
+ "text": "UAS SWARM OPR WI 0.2NM RADIUS OF 522200N 0011115W (RUGBY). SWARM\nMADE UP OF 300 UAS. MAX HGT 800FT AGL. FOR INFO 07970017256.\nAR-2026-11713/01.",
+ "to": "2027-01-09T22:00Z",
+ "type": "N",
+ "upper": "1200FT AMSL"
+}

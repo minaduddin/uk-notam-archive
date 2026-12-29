@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.05,
+  -7.1667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-29T18:42Z",
+ "from": "2026-12-29T11:56Z",
+ "id": "I8791/26",
+ "loc": [
+  "EGAE"
+ ],
+ "lower": "",
+ "q": "FAHX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Flocks of migrating swans and geese around Lough Foyle and surrounding farmland; runway changes possible during sunrise and sunset activity.",
+ "summary_of": "b1b800825401",
+ "text": "FLOCKS OF MIGRATING SWANS AND GEESE AROUND THE LOUGH FOYLE AREA\nAND SURROUNDING FARMLAND. INCREASED ACTIVITY AROUND SUNRISE AND \nSUNSET. ATC MAY VARY THE DEP AND ARR RWY BASED ON ACTIVITY. AIRCREW \nARE ADVISED TO EXER CTN ON APCH AND DEP",
+ "to": "2027-01-31T23:59Z",
+ "type": "R",
+ "upper": ""
+}

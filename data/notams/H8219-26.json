@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.3167,
+  -2.7167
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-29T18:42Z",
+ "from": "2026-12-31T13:00Z",
+ "id": "H8219/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Unmanned aircraft swarm of 200 aircraft operating within 1 nautical mile of St Andrews, Fife, up to 394 feet above ground level.",
+ "summary_of": "c159b43691ed",
+ "text": "UAS SWARM OPR WI 1NM RADIUS OF 561916N 0024326W (ST ANDREWS, \nFIFE). SWARM MADE UP OF 200 UAS. MAX HGT 394FT AGL. FOR INFO\n07904547596. AR-2026-11895/01.",
+ "to": "2027-01-01T01:00Z",
+ "type": "N",
+ "upper": "800FT AMSL"
+}

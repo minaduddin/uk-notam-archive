@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.0,
+  0.8833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-29T18:42Z",
+ "from": "2027-01-05T12:00Z",
+ "id": "B1740/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "NDAS",
+ "radius": 25,
+ "removed": null,
+ "sched": "",
+ "summary": "Lydd distance measuring equipment, 114.05 megahertz channel 087Y, is out of service.",
+ "summary_of": "17dcbdbe636e",
+ "text": "DME LYD/LYDD 114.05MHZ CH087Y U/S",
+ "to": "2027-01-05T15:00Z",
+ "type": "N",
+ "upper": ""
+}

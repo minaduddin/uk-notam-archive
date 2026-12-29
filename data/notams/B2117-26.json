@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.85,
+  0.55
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-29T18:42Z",
+ "from": "2027-01-05T11:00Z",
+ "id": "B2117/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "AECS",
+ "radius": 9,
+ "removed": null,
+ "sched": "",
+ "summary": "Temporary Class D control area 2 installed from 3,500 feet to flight level 195, controlled by Marham air traffic control.",
+ "summary_of": "78bd47305daf",
+ "text": "TEMPO CTA (CTA 2) CLASS D INSTALLED WI AREA BOUNDED BY: \n525834N 0003856E - 524845N 0004153E - 524312N 0002820E - \n525645N 0002330E - 525834N 0003856E. 3500FT AMSL/FL195. \nCONTROLLING AUTHORITY: MARHAM ATC. AR-2026-11755/02.",
+ "to": "2027-01-05T12:02Z",
+ "type": "N",
+ "upper": ""
+}

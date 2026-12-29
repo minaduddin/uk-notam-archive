@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.1667,
+  0.1333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-29T18:42Z",
+ "from": "2026-12-31T07:00Z",
+ "id": "A5061/26",
+ "loc": [
+  "EGSC"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Unmanned aircraft operations within 0.2 nautical miles of a point at Trumpington, from surface up to 207 feet above sea level.",
+ "summary_of": "a08023668ec6",
+ "text": "UAS OPR WI 0.2NM RADIUS OF PSN 521028N 0000745E (TRUMPINGTON) SFC\nTO 207FT AMSL/200FT AGL",
+ "to": "2026-12-31T08:00Z",
+ "type": "N",
+ "upper": "207FT AMSL"
+}
