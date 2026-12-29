@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.0167,
+  -4.6333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-29T02:53Z",
+ "from": "2027-01-04T19:00Z",
+ "id": "C8439/26",
+ "loc": [
+  "EGNS"
+ ],
+ "lower": "",
+ "q": "AECD",
+ "radius": 21,
+ "removed": null,
+ "sched": "04 05 12 13 20 29 1900-1935, 07 08 15 16 0800-0835 1900-1935, 11 \n23 31 0800-0835",
+ "summary": "Isle of Man control zone, control area and air traffic zone deactivated, with the aerodrome, tower and approach control closed.",
+ "summary_of": "06122dd10246",
+ "text": "ISLE OF MAN CTA/CTR/ATZ DEACTIVATED. AD, TWR AND APP CLSD. LAST\nRWY MOVEMENT 15 MIN BEFORE CLOSURE.",
+ "to": "2027-01-31T08:35Z",
+ "type": "N",
+ "upper": ""
+}

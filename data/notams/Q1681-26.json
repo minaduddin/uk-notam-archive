@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.3667,
+  0.4833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-29T02:53Z",
+ "from": "2026-12-28T23:22Z",
+ "id": "Q1681/26",
+ "loc": [
+  "EGUN"
+ ],
+ "lower": "",
+ "q": "MRXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 10/28 at EGUN has wet concrete and asphalt, with standing water less than one-tenth of an inch deep.",
+ "summary_of": "d9d73d301755",
+ "text": "RWY 10/28 SURFACE CONDITION: CONCRETE-WET ASPHALT-WET WITH LESS \nTHAN 1/10TH INCH STANDING WATER",
+ "to": "2026-12-30T23:59Z",
+ "type": "R",
+ "upper": ""
+}
