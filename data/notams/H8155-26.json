@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5667,
+  -2.7667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-29T10:44Z",
+ "from": "2027-01-05T09:00Z",
+ "id": "H8155/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WMLW",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Live firing within 1 nautical mile of Severn Tunnel Junction station, up to 900 feet above sea level.",
+ "summary_of": "e9240be0c5ba",
+ "text": "LIVE FIRING WI 1NM RADIUS OF 513429N 0024608W (SEVERN TUNNEL \nJUNCTION STATION). INCREASE TO AIR DANGER HGT. FOR INFO \n01874 635599. AR-2026-11787/01.",
+ "to": "2027-03-31T15:00Z",
+ "type": "N",
+ "upper": "900FT AMSL"
+}

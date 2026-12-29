@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6833,
+  -1.7833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-29T10:44Z",
+ "from": "2027-01-05T08:00Z",
+ "id": "Y6/26",
+ "loc": [
+  "EGVA"
+ ],
+ "lower": "",
+ "q": "NNAS",
+ "radius": 25,
+ "removed": null,
+ "sched": "",
+ "summary": "Tactical air navigation beacon at Fairford, EGVA, out of service for preventive maintenance.",
+ "summary_of": "10f29c4c0fdd",
+ "text": "TACAN FFA/FAIRFORD FREQ 113.4MHZ CH81X U/S FOR PREVENTIVE \nMAINTENANCE",
+ "to": "2027-01-05T17:00Z",
+ "type": "N",
+ "upper": ""
+}

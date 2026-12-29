@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.1,
+  -0.1667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-29T10:44Z",
+ "from": "2027-01-05T08:00Z",
+ "id": "U9130/26",
+ "loc": [
+  "EGXC"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Opening hours of aerodrome EGXC are published for Tuesday to Friday, and aircraft may operate outside them by prior agreement.",
+ "summary_of": "10f30984ea46",
+ "text": "AD OPENING HR:\nTUE-0915-1715\nWED-0900-1715\nTHU-0900-1715\nFRI-0900-1300\nAIRCRAFT MAY OPERATE OUTSIDE THE PUBLISHED TIMING BY PRIOR AGREEMENT",
+ "to": "2027-01-08T17:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4333,
+  -0.5
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-29T10:44Z",
+ "from": "2027-01-05T08:00Z",
+ "id": "A4998/26",
+ "loc": [
+  "EGLL"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Crane operating near Staines, up to 262 feet above ground level; no crane operations during low visibility procedures.",
+ "summary_of": "fb033619d3ff",
+ "text": "LIT CRANE OPR WI AREA BOUNDED BY:\n512611N 0003030W - 512612N 0003026W - 512610N 0003026W -\n512609N 0003029W - 512611N 0003030W (STAINES). MAX HGT 262FT AGL/ \n315FT AMSL. NO CRANE OPR IN LVP. CRANE REF 20261215157.",
+ "to": "2027-01-29T17:00Z",
+ "type": "N",
+ "upper": ""
+}

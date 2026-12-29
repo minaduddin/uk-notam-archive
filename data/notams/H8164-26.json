@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.2,
+  0.05
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-29T10:44Z",
+ "from": "2027-01-05T09:00Z",
+ "id": "H8164/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WMLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "05-07 0900-1530, 08 0900-1230, 09 0900-1530, 10 0900-1400",
+ "summary": "Live firing within 2 nautical miles of Barton Range, Cambridge, up to 1,000 feet above sea level.",
+ "summary_of": "0dbbf82c85be",
+ "text": "LIVE FIRING WI 2NM RADIUS OF 521147N 0000317E (BARTON RANGE,\nCAMBRIDGE). INCREASE TO AIR DANGER HEIGHT. FOR INFO 07818 900806.\nAR-2026-11688/01.",
+ "to": "2027-01-10T14:00Z",
+ "type": "N",
+ "upper": "1000FT AMSL"
+}

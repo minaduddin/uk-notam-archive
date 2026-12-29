@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.7667,
+  -3.0333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-29T10:44Z",
+ "from": "2027-01-05T08:00Z",
+ "id": "C8208/26",
+ "loc": [
+  "EGNH"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Inbound and outbound aircraft at EGNH may face minor delays due to an instrument landing system calibration flight on runway 10/28.",
+ "summary_of": "842653d577d6",
+ "text": "INBOUND AND OUTBOUND ACFT MAY BE SUBJ MINOR DELAYS DUE ILS \nCALIBRATION FLIGHT ON RWY 10/28",
+ "to": "2027-01-05T16:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.2833,
+  -0.6833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-29T10:44Z",
+ "from": "2027-01-05T08:30Z",
+ "id": "D4895/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "RDCA",
+ "radius": 3,
+ "removed": null,
+ "sched": "05 06 08 12 13 0830-1630",
+ "summary": "Danger area EGD132 at Ash Ranges activated, from ground level to 850 feet above sea level.",
+ "summary_of": "68deb67b0f0c",
+ "text": "DANGER AREA EGD132 ASH RANGES ACTIVATED",
+ "to": "2027-01-13T16:30Z",
+ "type": "N",
+ "upper": "850FT AMSL"
+}

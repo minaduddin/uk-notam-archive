@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.45,
+  -2.2
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-29T10:44Z",
+ "from": "2027-01-05T07:00Z",
+ "id": "J4099/26",
+ "loc": [
+  "EGCC"
+ ],
+ "lower": "SFC",
+ "q": "RDCS",
+ "radius": 1,
+ "removed": null,
+ "sched": "TUE-FRI 0700-2359, SAT 1300-2359",
+ "summary": "Temporary danger area EGD392E at Crowcroft Park, Manchester, for drone flights beyond visual line of sight, up to 200 feet above ground.",
+ "summary_of": "5cea2e3a48ed",
+ "text": "TEMPO DANGER AREA (TDA) EGD392E INSTALLED WI AREA BOUNDED BY\n532701N 0021147W - 532703N 0021146W - 532706N 0021146W -\n532710N 0021147W - 532719N 0021151W - 532720N 0021150W -\n532715N 0021147W - 532708N 0021144W - 532705N 0021143W -\n532701N 0021142W - 532701N 0021147W (CROWCROFT PARK, MANCHESTER).\nBEYOND VISUAL LINE OF SIGHT (BVLOS) UAS OPS WITHOUT VISUAL\nOBSERVERS CONTAINED WHOLLY WI THE TDA. MAX HGT 200FT AGL. EMERG \nSERVICES ACFT MAY ENTER THE AIRSPACE IN ACCORDANCE WITH LOCAL \nDECONFLICTION AGREEMENTS. FOR INFO 07484 424457. AR-2026-9946/04.",
+ "to": "2027-01-30T23:59Z",
+ "type": "N",
+ "upper": "400FT AMSL"
+}

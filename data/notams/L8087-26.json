@@ -1,0 +1,25 @@
+{
+ "coord": [
+  49.95,
+  -6.3333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-29T10:44Z",
+ "from": "2026-12-29T09:50Z",
+ "id": "L8087/26",
+ "loc": [
+  "EGHT"
+ ],
+ "lower": "",
+ "q": "MDCH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Declared distances for runway 08/26 at EGHT reduced to 280 metres due to 80 metres of saturated surface.",
+ "summary_of": "575903037e4d",
+ "text": "AMENDED DECLARED DISTANCES RWY 08/26 DUE TO 80M SATURATED SURFACE\nRWY 08: TODAH 280M, RTODAH 280M, LDAH 280M.\nRWY 26: TODAH 280M, RTODAH 280M, LDAH 280M.",
+ "to": "2027-01-07T08:30Z",
+ "type": "N",
+ "upper": ""
+}

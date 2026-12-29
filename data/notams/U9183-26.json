@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.7,
+  -3.3333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-29T10:44Z",
+ "from": "2027-01-05T09:00Z",
+ "id": "U9183/26",
+ "loc": [
+  "EGQS"
+ ],
+ "lower": "",
+ "q": "ICAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 23 landing aid unserviceable at EGQS due to maintenance.",
+ "summary_of": "0cb1d9f7ff55",
+ "text": "RWY 23 ILS U/S DUE TO MAINT",
+ "to": "2027-01-05T13:00Z",
+ "type": "N",
+ "upper": ""
+}

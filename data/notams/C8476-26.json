@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.5167,
+  -1.4333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-29T10:44Z",
+ "from": "2026-12-29T10:15Z",
+ "id": "C8476/26",
+ "loc": [
+  "EGNV"
+ ],
+ "lower": "",
+ "q": "FFCG",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Airport rescue and firefighting service downgraded to category 4 at EGNV.",
+ "summary_of": "69d895d98f75",
+ "text": "RFFS DOWNGRADED TO CAT 4",
+ "to": "2026-12-29T16:10Z",
+ "type": "N",
+ "upper": ""
+}
