@@ -1,0 +1,25 @@
+{
+ "coord": [
+  58.2167,
+  -6.3333
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-30T21:37Z",
+ "from": "2026-12-30T19:46Z",
+ "id": "I8817/26",
+ "loc": [
+  "EGPO"
+ ],
+ "lower": "",
+ "q": "AZCA",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Stornoway aerodrome traffic zone active; aerodrome, flight information and meteorological services operating, with category 3 rescue and firefighting available.",
+ "summary_of": "cd2a2b848f13",
+ "text": "STORNOWAY ATZ ACTIVE. AD/FIS/MET SER OPN. RFFS CAT 3 AVBL.",
+ "to": "2026-12-30T23:00Z",
+ "type": "N",
+ "upper": ""
+}

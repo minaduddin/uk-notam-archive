@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.3833,
+  -3.1667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-30T21:37Z",
+ "from": "2026-12-31T00:00Z",
+ "id": "A5067/26",
+ "loc": [
+  "EGFF"
+ ],
+ "lower": "",
+ "q": "AECD",
+ "radius": 22,
+ "removed": null,
+ "sched": "",
+ "summary": "Cardiff control area, control zone and aerodrome traffic zone deactivated; air traffic services unavailable and aerodrome closed.",
+ "summary_of": "a6fe1e6cff02",
+ "text": "CARDIFF CTA, CTR AND ATZ DEACTIVATED. ATS NOT AVBL, AD CLSD, AUTO \nMET OBS UNVERIFIED. IN THE EVENT OF AN EMERG, CTC AD FIRE SER ON \n01446 712505",
+ "to": "2026-12-31T05:30Z",
+ "type": "N",
+ "upper": ""
+}

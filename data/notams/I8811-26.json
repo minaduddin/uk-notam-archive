@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.4333,
+  -5.6833
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-30T21:37Z",
+ "from": "2026-12-30T17:30Z",
+ "id": "I8811/26",
+ "loc": [
+  "EGEC"
+ ],
+ "lower": "",
+ "q": "LRXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome ground lighting available at EGEC, with brilliancy settings limited to 100, 30 and 10 percent only.",
+ "summary_of": "7db53fed52e7",
+ "text": "AD GROUND LIGHTING AVBL BRILLIANCY SETTINGS LIMITED TO 100,\n30 AND 10 PERCENT ONLY.",
+ "to": "2027-01-31T23:59Z",
+ "type": "R",
+ "upper": ""
+}

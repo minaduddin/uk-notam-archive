@@ -1,0 +1,25 @@
+{
+ "coord": [
+  57.4833,
+  -7.3667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-30T21:37Z",
+ "from": "2026-12-30T16:30Z",
+ "id": "I8810/26",
+ "loc": [
+  "EGPL"
+ ],
+ "lower": "",
+ "q": "STXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Air traffic operational telephone network unserviceable at EGPL.",
+ "summary_of": "7987373cba8a",
+ "text": "AIR TRAFFIC OPERATIONAL TELEPHONE NETWORK (ATOTN) U/S. CTC ATC\nON 01870 604830",
+ "to": "2027-01-08T16:30Z",
+ "type": "R",
+ "upper": ""
+}

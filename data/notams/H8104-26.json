@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.85,
+  0.7667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-30T21:37Z",
+ "from": "2027-01-06T19:45Z",
+ "id": "H8104/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WPLW",
+ "radius": 17,
+ "removed": null,
+ "sched": "1945-2130",
+ "summary": "High-level parachuting exercise near Sculthorpe up to 18,000 ft above mean sea level, with a 16 nautical mile radius.",
+ "summary_of": "e2d45055e6da",
+ "text": "HIGH LEVEL PARACHUTING EXCERCISE WI 16NM RADIUS OF 525102N \n0004619E (SCULTHORPE). DROP CONTAINED WI CONE (ALL HGT AMSL): \nSFC-5000FT AMSL - 4NM RADIUS,\n5000-10000FT AMSL - 8NM RADIUS,\n10000-15000FT AMSL - 12NM RADIUS,\n15000-18000FT AMSL - 16NM RADIUS,\nACN AR 2026-10677 REFERS. FOR INFO 01993 895052. AR-2026-11627/01.",
+ "to": "2027-01-08T21:30Z",
+ "type": "N",
+ "upper": "18000FT AMSL"
+}

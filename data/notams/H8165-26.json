@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.85,
+  0.7667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-30T21:37Z",
+ "from": "2027-01-06T18:00Z",
+ "id": "H8165/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "XXLW",
+ "radius": 6,
+ "removed": null,
+ "sched": "1800-2359",
+ "summary": "Military aircraft conducting tactical landings within 5 nautical miles of Sculthorpe, from surface to 3,400 ft above mean sea level.",
+ "summary_of": "159929e2e061",
+ "text": "MIL ACFT WILL CONDUCT TACTICAL LANDINGS WI 5NM RADIUS OF \n525045N 0004556E (SCULTHORPE).  FOR INFO 01993 896789. \nAR-2026-11736/01.",
+ "to": "2027-01-07T23:59Z",
+ "type": "N",
+ "upper": "3400FT AMSL"
+}

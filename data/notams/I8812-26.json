@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.5167,
+  -4.6
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-30T21:37Z",
+ "from": "2026-12-30T18:15Z",
+ "id": "I8812/26",
+ "loc": [
+  "EGPK"
+ ],
+ "lower": "",
+ "q": "FAHX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "High bird activity on and around EGPK aerodrome due to migratory birds.",
+ "summary_of": "ad00f07466bf",
+ "text": "HIGH BIRD ACT ON AND AROUND THE AD DUE TO MIGRATORY BIRDS",
+ "to": "2026-12-31T12:00Z",
+ "type": "N",
+ "upper": ""
+}
