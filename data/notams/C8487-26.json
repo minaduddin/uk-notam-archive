@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.7333,
+  -3.4167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-30T00:22Z",
+ "from": "2026-12-29T20:48Z",
+ "id": "C8487/26",
+ "loc": [
+  "EGTE"
+ ],
+ "lower": "",
+ "q": "AZCD",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Exeter airspace restriction is deactivated and air traffic services are closed, though based emergency helicopters may still operate.",
+ "summary_of": "3fa10363e2cc",
+ "text": "EXETER ATZ DEACTIVATED. ATS CLSD. BASED EMERG ROTARY ACFT MAY \nSTILL OPR.",
+ "to": "2026-12-30T02:00Z",
+ "type": "N",
+ "upper": ""
+}
