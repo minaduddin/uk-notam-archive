@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.65,
+  0.55
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-30T07:07Z",
+ "from": "2027-01-05T11:00Z",
+ "id": "U9191/26",
+ "loc": [
+  "EGYM"
+ ],
+ "lower": "",
+ "q": "ACCS",
+ "radius": 6,
+ "removed": null,
+ "sched": "",
+ "summary": "Temporary Class D airspace control zone installed around Marham Aerodrome, 5 nautical miles radius, surface to 6,500 feet.",
+ "summary_of": "005541e7cd07",
+ "text": "TEMPO CTR CLASS D INSTALLED WI 5NM RADIUS OF 523854N 0003302E\n(MARHAM AD). SFC/FL065. CONTROLLING AUTHORITY: MARHAM ATC. \nAR-2026-11755/04.",
+ "to": "2027-01-05T12:02Z",
+ "type": "N",
+ "upper": ""
+}
