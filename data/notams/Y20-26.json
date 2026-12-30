@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6833,
+  -1.7833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-30T15:29Z",
+ "from": "2027-01-01T06:00Z",
+ "id": "Y20/26",
+ "loc": [
+  "EGVA"
+ ],
+ "lower": "",
+ "q": "PDAU",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Standard departure routes MAXOB2A and MAXOB2B at EGVA are not available.",
+ "summary_of": "0b7e5cb967ad",
+ "text": "SID MAXOB2A AND MAXOB2B NOT AVBL.",
+ "to": "2027-02-28T18:00Z",
+ "type": "N",
+ "upper": ""
+}

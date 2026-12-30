@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.5167,
+  -4.6
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-30T15:29Z",
+ "from": "2026-12-30T08:30Z",
+ "id": "I8800/26",
+ "loc": [
+  "EGPK"
+ ],
+ "lower": "",
+ "q": "ICAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Instrument landing system on runway 12/30 at EGPK is out of service.",
+ "summary_of": "99d8deeb3531",
+ "text": "ILS RWY 12/30 U/S",
+ "to": "2027-01-14T17:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.7833,
+  -1.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-30T15:29Z",
+ "from": "2027-01-06T14:15Z",
+ "id": "C8227/26",
+ "loc": [
+  "EGNM"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone operations within 0.2 nautical miles of Elland Road, Beeston, up to 500 feet above ground level.",
+ "summary_of": "a1e2cee50ad9",
+ "text": "UAS OPR WI 0.2NM RADIUS OF 534647N 0013428W (ELLAND ROAD,\nBEESTON). MAX HGT 500FT AGL. FOR INFO 01992 924779.\nAR-2026-11678/01.",
+ "to": "2027-01-06T23:30Z",
+ "type": "N",
+ "upper": "700FT AMSL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4667,
+  -0.2333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-30T15:29Z",
+ "from": "2027-01-06T13:30Z",
+ "id": "L7813/26",
+ "loc": [
+  "EGLW"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Uncrewed aircraft operations within 0.3 nautical miles of Barnes, with a maximum height of 500 ft above ground level.",
+ "summary_of": "ad471f31cc2b",
+ "text": "UAS OPR WI 0.3NM RADIUS OF 512825N 0001335W (BARNES). MAX HGT\n500FT AGL. FOR INFO 01992 924779. AR-2026-11675/01.",
+ "to": "2027-01-06T23:30Z",
+ "type": "N",
+ "upper": "600FT AMSL"
+}

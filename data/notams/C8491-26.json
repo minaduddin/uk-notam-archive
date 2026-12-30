@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.4333,
+  -5.0
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-30T15:29Z",
+ "from": "2026-12-31T17:00Z",
+ "id": "C8491/26",
+ "loc": [
+  "EGHQ"
+ ],
+ "lower": "",
+ "q": "SPLT",
+ "radius": 3,
+ "removed": null,
+ "sched": "",
+ "summary": "Newquay radar services are not available due to staff sickness.",
+ "summary_of": "0fb1d81dd1e3",
+ "text": "NEWQUAY RADAR SERVICES NOT AVBL DUE STAFF SICKNESS",
+ "to": "2026-12-31T19:30Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.2833,
+  -0.95
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-30T15:29Z",
+ "from": "2027-01-06T09:00Z",
+ "id": "L7895/26",
+ "loc": [
+  "EGNE"
+ ],
+ "lower": "",
+ "q": "MRLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "0900-1530",
+ "summary": "At EGNE, runway 02/20 is closed to aircraft without written airport manager approval, daily from 0900 to 1530; unlicensed runway 14/32 is available.",
+ "summary_of": "16ea5e3e3d20",
+ "text": "RWY 02/20 NOT AVBL FOR ACFT OTHER THAN THOSE WITH SPECIFIC\nWRITTEN AUTHORISATION FROM THE AIRPORT MANAGER. UNLICENSED RWY\n14/32 AVBL. MORE INFORMATION ON +441777 838521",
+ "to": "2027-01-07T15:30Z",
+ "type": "N",
+ "upper": ""
+}

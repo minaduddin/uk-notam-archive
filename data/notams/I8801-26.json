@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.5167,
+  -4.6
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-30T15:29Z",
+ "from": "2026-12-30T10:24Z",
+ "id": "I8801/26",
+ "loc": [
+  "EGPK"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "WED 1000-1430, THU 0130-0330, FRI 0030-0330, SAT 0200-0330, SUN \n0230-0330",
+ "summary": "EGPK accepts diverted passenger flights for fuel and parking on set days and hours, with no passenger handling or terminal services.",
+ "summary_of": "b099e0c7e09b",
+ "text": "COMMERCIAL PASSENGER ACFT DIVERSION: ACFT STANDS AVBL FOR FUEL AND\nGO, HOWEVER NO PASSENGER HANDLING OR TERMINAL BUILDING SERVICES \nAVBL.",
+ "to": "2027-01-03T03:30Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6833,
+  -1.7833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-30T15:29Z",
+ "from": "2027-01-01T06:00Z",
+ "id": "Y19/26",
+ "loc": [
+  "EGVA"
+ ],
+ "lower": "",
+ "q": "LIAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 27 end identifier lights at EGVA are unserviceable.",
+ "summary_of": "6c1299d4bfda",
+ "text": "RWY 27 RWY END IDENTIFIER LIGHTS U/S",
+ "to": "2027-02-28T18:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.45,
+  -2.75
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-30T15:29Z",
+ "from": "2027-01-06T08:00Z",
+ "id": "H8105/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "SFC",
+ "q": "WMLW",
+ "radius": 3,
+ "removed": null,
+ "sched": "JAN 06-MAR 27 0800-2359, MAR 28-APR 04 0700-2259",
+ "summary": "Live firing within 3 nautical miles of EGPX up to 800 feet above sea level, daily 8am to midnight until 27 March.",
+ "summary_of": "f5b6abecce3b",
+ "text": "LIVE FIRING WI AREA BOUNDED BY 562741N 0024748W - 562743N \n0024129W - 562721N 0024128W - 562718N 0024748W - 562741N 0024748W \n(ADJ TO EGD604). FOR INFO 07990 778961 / 07717 542336.\nAR-2026-11594/01.",
+ "to": "2027-04-04T22:59Z",
+ "type": "N",
+ "upper": "800FT AMSL"
+}

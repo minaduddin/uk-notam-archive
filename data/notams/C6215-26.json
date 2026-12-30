@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.8,
+  -1.25
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-30T15:29Z",
+ "from": "2027-01-06T10:00Z",
+ "id": "C6215/26",
+ "loc": [
+  "EGNX"
+ ],
+ "lower": "",
+ "q": "AECD",
+ "radius": 28,
+ "removed": null,
+ "sched": "JAN 06 13 20 27 1000-1800, FEB 03 10 1000-1800",
+ "summary": "East Midlands airspace is deactivated and the aerodrome closed on selected January and February days, 10am to 6pm.",
+ "summary_of": "b5cb00de5ac1",
+ "text": "EAST MIDLANDS CTA/CTR/ATZ DEACTIVATED. AD CLSD",
+ "to": "2027-02-10T18:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.6667,
+  -4.1
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-30T15:29Z",
+ "from": "2026-12-31T08:49Z",
+ "id": "H8220/26",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "FL100",
+ "q": "WGLW",
+ "radius": 107,
+ "removed": null,
+ "sched": "",
+ "summary": "Gliders operating without a radar transponder over a large area of Scottish airspace, between 10,000 and 19,500 feet.",
+ "summary_of": "b4f7d6ff7eea",
+ "text": "GLD FLY WO SSR TRANSPONDER WI AREA BOUNDED BY 550000N 0050000W - \n560000N 0070000W - 580000N 0040000W - 580000N 0020000W - \n560700N 0020000W - 560703N 0040000W - 561400N 0040926W - \n555330N 0050000W - 550000N 0050000W. (SCOTTISH FIR)",
+ "to": "2026-12-31T15:44Z",
+ "type": "N",
+ "upper": "FL195"
+}

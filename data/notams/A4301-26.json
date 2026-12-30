@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4833,
+  -0.4667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-30T15:29Z",
+ "from": "2027-01-06T10:00Z",
+ "id": "A4301/26",
+ "loc": [
+  "EGLL"
+ ],
+ "lower": "",
+ "q": "SAAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Recorded information broadcast for Heathrow on 117.000 megahertz is not available.",
+ "summary_of": "e0d20fad50b9",
+ "text": "ATIS HEATHROW INFO 117.000MHZ BROADCAST ON VOR SFD/SEAFORD NOT \nAVBL.",
+ "to": "2027-01-06T15:00Z",
+ "type": "N",
+ "upper": ""
+}
