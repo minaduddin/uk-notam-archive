@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.15,
+  -0.1833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-31T17:28Z",
+ "from": "2026-12-31T09:08Z",
+ "id": "A5072/26",
+ "loc": [
+  "EGKK"
+ ],
+ "lower": "",
+ "q": "LCAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 26L centreline lights out of service at EGKK; all aircraft need a leader vehicle escort to cross the runway.",
+ "summary_of": "7ce1b307cd96",
+ "text": "GREEN CENTRELINE LIGHTS U/S BTN RWY 26L HOLDING POINT CHARLIE 1 \nAND YANKEE 1. ALL ACFT REQUIRE LEADER VEHCILE ESCORT FOR ALL RWY\nCROSSINGS",
+ "to": "2027-01-03T05:00Z",
+ "type": "N",
+ "upper": ""
+}

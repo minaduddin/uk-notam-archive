@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4833,
+  -0.4667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-31T17:28Z",
+ "from": "2027-01-01T06:00Z",
+ "id": "A5076/26",
+ "loc": [
+  "EGLL"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Ad-hoc slots blocked at EGLL; requests are considered case by case by the aerodrome duty manager.",
+ "summary_of": "58e7e5cc5255",
+ "text": "AD-HOC SLOTS BLOCKED. ANY REQUESTS ON CASE-BY-CASE BASIS BY THE\nAD OPR DUTY MANAGER.",
+ "to": "2027-01-01T23:30Z",
+ "type": "N",
+ "upper": ""
+}

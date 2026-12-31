@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.5833,
+  -5.7
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-31T17:28Z",
+ "from": "2027-01-01T09:00Z",
+ "id": "I8844/26",
+ "loc": [
+  "EGAD"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome at EGAD not available to aircraft needing a licensed aerodrome, due to no rescue and firefighting cover and no fuel.",
+ "summary_of": "9569b992e82d",
+ "text": "AD NOT AVBL FOR ACFT REQUIRING USE OF A LICENSED AD DUE NO RFFS. \nNO FUEL AVBL",
+ "to": "2027-01-01T17:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.45,
+  -2.2833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-31T17:28Z",
+ "from": "2027-01-07T14:00Z",
+ "id": "A4946/26",
+ "loc": [
+  "EGCC"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone activity within 0.2 nautical miles of Old Trafford, Manchester, with a maximum height of 500 feet above ground.",
+ "summary_of": "4d7477b11239",
+ "text": "UAS OPR WI 0.2NM RADIUS OF 532723N 0021713W (OLD TRAFFORD,\nMANCHESTER). MAX HGT 500FT AGL. FOR INFO 01992 924779.\nAR-2026-11680/01.",
+ "to": "2027-01-07T23:30Z",
+ "type": "N",
+ "upper": "600FT AMSL"
+}

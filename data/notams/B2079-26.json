@@ -1,0 +1,26 @@
+{
+ "coord": [
+  59.4,
+  -7.0667
+ ],
+ "est": false,
+ "fir": "EGXX",
+ "first_seen": "2026-12-31T17:28Z",
+ "from": "2027-01-07T14:00Z",
+ "id": "B2079/26",
+ "loc": [
+  "EGTT",
+  "EGPX"
+ ],
+ "lower": "",
+ "q": "CACF",
+ "radius": 132,
+ "removed": null,
+ "sched": "",
+ "summary": "Scottish flight information service frequency 128.675 MHz unavailable for maintenance at EGTT and EGPX; alternative frequency 125.950 MHz listed.",
+ "summary_of": "57e0eac04019",
+ "text": "SCOTTISH FIS FREQ 128.675MHZ (AREA F) NOT AVBL DUE MAINT. PILOTS \nARE REQ TO USE ALTN FREQ 125.950MHZ",
+ "to": "2027-01-07T15:00Z",
+ "type": "N",
+ "upper": ""
+}

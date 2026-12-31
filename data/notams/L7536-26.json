@@ -14,7 +14,7 @@
  "lower": "",
  "q": "IGXX",
  "radius": 5,
- "removed": null,
+ "removed": "2026-12-31T17:28Z",
  "sched": "",
  "summary": "Instrument landing system glide path for runway 04 at EGNR may not maintain full-scale fly-up below the glide path, 8 degrees right of centreline.",
  "summary_of": "0ea35248c8c9",

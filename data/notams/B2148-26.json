@@ -1,0 +1,26 @@
+{
+ "coord": [
+  55.6333,
+  -4.2
+ ],
+ "est": false,
+ "fir": "EGXX",
+ "first_seen": "2026-12-31T17:28Z",
+ "from": "2027-01-01T08:00Z",
+ "id": "B2148/26",
+ "loc": [
+  "EGPX",
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "CACF",
+ "radius": 122,
+ "removed": null,
+ "sched": "0800-1030 1730-2000",
+ "summary": "Scottish flight information service frequency 119.875 MHz closed and unmonitored at 0800-1030 and 1730-2000 at EGPX and EGTT.",
+ "summary_of": "274d9c12b1a0",
+ "text": "SCOTTISH FIS FREQUENCY 119.875MHZ (AREA A) CLOSED AND NOT \nMONITORED. THE FLW ALTN FREQ LISTED IN ENR 6-33 ARE AVBL.\nAREA E 127.275MHZ\nAREA G 123.775MHZ\nAREA H 124.500MHZ\nALERTING AND DISTRESS SERVICE ALSO AVBL ON 121.5MHZ",
+ "to": "2027-01-01T20:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.5667,
+  -1.55
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-31T17:28Z",
+ "from": "2026-12-31T13:20Z",
+ "id": "N1073/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Unlit crane up to 270 ft high at Atherstone, North Warwickshire, within low flying area 8 and night sector 5F.",
+ "summary_of": "68165fe90681",
+ "text": "UNLIT CRANE AT PSN 523425N 0013257W (ATHERSTONE, NORTH \nWARWICKSHIRE) IN LOW FLYING AREA 8 AND NIGHT SECTOR 5F. HGT 270FT \nAGL 600FT AMSL. 26/11/147/LFC",
+ "to": "2027-02-22T23:59Z",
+ "type": "N",
+ "upper": ""
+}

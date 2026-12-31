@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.0167,
+  0.1167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-31T17:28Z",
+ "from": "2027-01-07T10:00Z",
+ "id": "B1795/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "NMAS",
+ "radius": 25,
+ "removed": null,
+ "sched": "",
+ "summary": "Navigation beacon May/Mayfield on 117.9 MHz out of service at EGTT.",
+ "summary_of": "43b9f78d82d7",
+ "text": "VOR/DME MAY/MAYFIELD 117.9MHZ CH126X BOTH PARTS U/S",
+ "to": "2027-01-07T15:00Z",
+ "type": "N",
+ "upper": ""
+}

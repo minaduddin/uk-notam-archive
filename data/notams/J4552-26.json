@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.3333,
+  -0.3667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-31T17:28Z",
+ "from": "2027-01-07T09:00Z",
+ "id": "J4552/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "RDCA",
+ "radius": 2,
+ "removed": null,
+ "sched": "0900-SS PLUS30",
+ "summary": "Temporary danger area EGD191 active at EGTT from 0900 until 30 minutes after sunset daily, ground level to 700 ft above sea level, within 2 nautical miles.",
+ "summary_of": "5e5197e94410",
+ "text": "TEMPO DANGER AREA EGD191 ACTIVATED. AIP SUP 091/2026 REFERS. \nEMERG SER ACCESS CTC RUSHETT FARM TRAFFIC CH135.480. \nFOR INFO 0208 058 2586.\nFURTHER DETAILS VIA: WWW.NATS-UK.EAD-IT.COM/ \nAR-2026-6161/57.",
+ "to": "2027-01-07T16:41Z",
+ "type": "N",
+ "upper": "700FT AMSL"
+}

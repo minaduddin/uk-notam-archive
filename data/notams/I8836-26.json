@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.5,
+  -6.8667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-31T17:28Z",
+ "from": "2026-12-31T11:06Z",
+ "id": "I8836/26",
+ "loc": [
+  "EGPU"
+ ],
+ "lower": "",
+ "q": "FMLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Automatic weather reports unavailable at EGPU.",
+ "summary_of": "ccdd088fd59b",
+ "text": "AUTO METARS NOT AVBL.",
+ "to": "2027-01-31T12:00Z",
+ "type": "R",
+ "upper": ""
+}

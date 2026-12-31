@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.7833,
+  -1.85
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-31T17:28Z",
+ "from": "2027-01-06T11:00Z",
+ "id": "C8504/26",
+ "loc": [
+  "EGHH"
+ ],
+ "lower": "",
+ "q": "STXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Tower and radar equipment out of service at EGHH during an upgrade.",
+ "summary_of": "8d8cc04b184e",
+ "text": "EMBARK UPGRADE. TOWER-2502 AND RADAR-3503 U/S. ALTERNATIVE NUMBERS\nTOWER 01202 364152, RADAR 01202 364327, 01202 577545",
+ "to": "2027-01-06T13:30Z",
+ "type": "N",
+ "upper": ""
+}

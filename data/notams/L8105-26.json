@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.0833,
+  0.1333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-31T17:28Z",
+ "from": "2027-01-01T10:00Z",
+ "id": "L8105/26",
+ "loc": [
+  "EGSU"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGSU is available to based operators only.",
+ "summary_of": "c1a9b82ec894",
+ "text": "AD AVBL FOR BASED OPERATORS ONLY",
+ "to": "2027-01-01T16:00Z",
+ "type": "N",
+ "upper": ""
+}
