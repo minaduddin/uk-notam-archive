@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.95,
+  -3.2667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-31T01:55Z",
+ "from": "2026-12-30T22:17Z",
+ "id": "I8821/26",
+ "loc": [
+  "EGPH"
+ ],
+ "lower": "",
+ "q": "OLAS",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Obstruction light unserviceable on Corstorphine Hill radio transmitter mast, 660 ft above sea level.",
+ "summary_of": "013a775d1e4f",
+ "text": "OBSTRUCTION LIGHT U/S PSN 555702.977N 0031622.426W (CORSTORPHINE \nHILL RADIO TRANSMITTER MAST) 660FT AMSL 120FT AGL",
+ "to": "2027-02-23T22:07Z",
+ "type": "N",
+ "upper": ""
+}

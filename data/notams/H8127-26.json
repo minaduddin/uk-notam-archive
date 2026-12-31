@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.9667,
+  -2.8833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-31T01:55Z",
+ "from": "2027-01-06T23:45Z",
+ "id": "H8127/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WPLW",
+ "radius": 17,
+ "removed": null,
+ "sched": "2345-0130",
+ "summary": "Parachute exercise near Pontrilas, with drops from the surface to 18,000 ft within a 16 nautical mile radius, late at night.",
+ "summary_of": "c691f1f1532f",
+ "text": "HIGH LEVEL PARACHUTE EXER WI 16NM RADIUS OF 515808N 0025315W\n(PONTRILAS, EGD147). DROP CONTAINED WI CONE (ALL HGT AMSL):\nSFC-5000FT 4NM RADIUS, 5001FT-10000FT 8NM RADIUS, 10001FT-15000FT\n12NM RADIUS, 15001FT-18000FT 16NM RADIUS. ACN AR 2026-10677\nREFERS. FOR INFO 07713 479300 / 01993 895052. AR-2026-11719/01.",
+ "to": "2027-01-09T01:30Z",
+ "type": "N",
+ "upper": "18000FT AMSL"
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.35,
+  -2.2667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-31T01:55Z",
+ "from": "2027-01-07T00:00Z",
+ "id": "A5065/26",
+ "loc": [
+  "EGCC"
+ ],
+ "lower": "",
+ "q": "NVXX",
+ "radius": 25,
+ "removed": null,
+ "sched": "",
+ "summary": "Possible bearing fluctuations on the Manchester navigation beacon within the 345 to 025 degree radials, caused by a temporary crane nearby.",
+ "summary_of": "d75742248cfd",
+ "text": "VOR/DME MCT/MANCHESTER 113.55 MHZ CH82Y THERE MAY BE OBSERVATIONS\nOF DVOR BEARING FLUCTUATIONS WITHIN THE 345-025 DEG MAG SECTOR\nRADIALS FROM THE MANCHESTER VOR/DME STATION DUE TO A TEMPO CRANE IN \nTHE VCY",
+ "to": "2027-03-04T23:59Z",
+ "type": "N",
+ "upper": ""
+}

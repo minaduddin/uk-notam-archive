@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4833,
+  0.0667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-31T01:55Z",
+ "from": "2027-01-01T00:00Z",
+ "id": "C8493/26",
+ "loc": [
+  "EGLC"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Four lit tower cranes at Woolwich, up to 489 ft above sea level and 406 ft above ground.",
+ "summary_of": "bd7b1026f2f8",
+ "text": "4 LIT TOWER CRANES AT THE FOLLOWING PSN 512916.0N 0000352.0E - \n512917.0N 0000349.0E - 512918.0N 0000350.0E - 512921.0N 0000401.0E - \n512916.0N 0000352.0E (WOOLWICH) MAX 489FT AMSL/406FT AGL",
+ "to": "2027-01-31T23:59Z",
+ "type": "N",
+ "upper": ""
+}
