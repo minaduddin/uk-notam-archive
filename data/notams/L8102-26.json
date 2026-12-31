@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.8167,
+  -1.2
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-31T09:14Z",
+ "from": "2026-12-31T16:00Z",
+ "id": "L8102/26",
+ "loc": [
+  "EGHF"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGHF is closed.",
+ "summary_of": "70453d6f2e82",
+ "text": "AD CLSD",
+ "to": "2026-12-31T18:00Z",
+ "type": "N",
+ "upper": ""
+}

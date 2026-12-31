@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4667,
+  -0.4
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-31T09:14Z",
+ "from": "2027-01-04T22:30Z",
+ "id": "A5070/26",
+ "loc": [
+  "EGLL"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 1,
+ "removed": null,
+ "sched": "2230-0430",
+ "summary": "Lit crane operating nightly 22:30 to 04:30 near Hounslow, up to 220 ft above ground level.",
+ "summary_of": "3c13342596a5",
+ "text": "LIT CRANE OPR WI AREA BOUNDED BY:\n512807N 0002357W - 512808N 0002355W - 512805N 0002351W - \n512804N 0002353W - 512807N 0002357W (HOUNSLOW). MAX HGT 220FT AGL/ \n294FT AMSL. NO CRANE OPR IN LVP. NO APCH OR DEP FM RWY 09R/27L WHEN \nCRANE OPR. CRANE REF 20261201128",
+ "to": "2027-01-07T04:30Z",
+ "type": "N",
+ "upper": ""
+}
