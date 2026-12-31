@@ -1,0 +1,26 @@
+{
+ "coord": [
+  55.6333,
+  -4.2
+ ],
+ "est": false,
+ "fir": "EGXX",
+ "first_seen": "2026-12-31T22:48Z",
+ "from": "2027-01-01T08:00Z",
+ "id": "B2150/26",
+ "loc": [
+  "EGPX",
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "CACF",
+ "radius": 122,
+ "removed": null,
+ "sched": "0800-1030 1800-2000",
+ "summary": "Scottish air traffic radio frequency 119.875 megahertz is unavailable and unmonitored around EGPX and EGTT, daily 0800-1030 and 1800-2000; alternatives are listed.",
+ "summary_of": "6e1106fd9f52",
+ "text": "SCOTTISH FIS FREQ 119.875MHZ (AREA A) NOT AVBL AND NOT MONITORED. \nTHE FLW ALTN FREQ LISTED IN ENR 6-33 ARE AVBL.\nAREA E 127.275MHZ\nAREA G 123.775MHZ\nAREA H 124.500MHZ\nALERTING AND DISTRESS SERVICE ALSO AVBL ON 121.5MHZ",
+ "to": "2027-01-01T20:00Z",
+ "type": "N",
+ "upper": ""
+}

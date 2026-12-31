@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.7333,
+  -3.4167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2026-12-31T22:48Z",
+ "from": "2027-01-07T18:00Z",
+ "id": "C8121/26",
+ "loc": [
+  "EGTE"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Exeter airport: no extensions or diversions, except scheduled services, due to runway repairs.",
+ "summary_of": "4ed3b880d4c5",
+ "text": "NO EXTENSIONS OR DIVERSIONS, EXCEPT FOR SKED SER, DUE TO RWY \nREPAIRS.",
+ "to": "2027-01-07T23:59Z",
+ "type": "N",
+ "upper": ""
+}

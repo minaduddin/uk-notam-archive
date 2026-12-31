@@ -14,7 +14,7 @@
  "lower": "",
  "q": "FALC",
  "radius": 5,
- "removed": null,
+ "removed": "2026-12-31T22:48Z",
  "sched": "30 1100-1800, 31 0600-1800",
  "summary": "Aerodrome closed at EGVA during specified periods.",
  "summary_of": "2f1663edd2bb",

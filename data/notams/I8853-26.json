@@ -1,0 +1,25 @@
+{
+ "coord": [
+  58.95,
+  -2.9
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2026-12-31T22:48Z",
+ "from": "2026-12-31T20:33Z",
+ "id": "I8853/26",
+ "loc": [
+  "EGPA"
+ ],
+ "lower": "",
+ "q": "AZCA",
+ "radius": 2,
+ "removed": null,
+ "sched": "",
+ "summary": "Kirkwall airspace restriction active within 2 nautical miles, with extra operating hours; the aerodrome remains strictly by prior permission.",
+ "summary_of": "48beec48325d",
+ "text": "KIRKWALL ATZ ACTIVE. AFIS/AD/ATIS/MET/FIRE AND RESCUE CAT3/\nADDITIONAL HR OF OPR. AD REMAINS STRICTLY PPR.",
+ "to": "2026-12-31T23:00Z",
+ "type": "N",
+ "upper": ""
+}
