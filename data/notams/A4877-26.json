@@ -14,7 +14,7 @@
  "lower": "",
  "q": "AZCD",
  "radius": 3,
- "removed": null,
+ "removed": "2027-01-01T20:24Z",
  "sched": "DEC 24 1300-1800, 25 0800-1800, 31 1300-1800, JAN 01 0800-1800",
  "summary": "Cambridge aerodrome traffic zone deactivated and aerodrome closed during set daily hours over Christmas and New Year.",
  "summary_of": "2e722a77b124",

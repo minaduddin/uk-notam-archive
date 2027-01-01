@@ -14,7 +14,7 @@
  "lower": "",
  "q": "FAXX",
  "radius": 5,
- "removed": null,
+ "removed": "2027-01-01T20:24Z",
  "sched": "24 0800-1600, 25 0900-1800, 26 0800-1800, 31 0800-1800, JAN 01 \n0900-1800",
  "summary": "Based operators with a valid permit may request prior permission for out-of-hours operations at EGNE.",
  "summary_of": "e80ac3f63f81",

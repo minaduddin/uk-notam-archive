@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.3833,
+  -2.7167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-01T20:24Z",
+ "from": "2027-01-01T14:12Z",
+ "id": "C8/27",
+ "loc": [
+  "EGGD"
+ ],
+ "lower": "",
+ "q": "NLAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Bristol locator beacon on 414 kHz out of service; aircraft cannot fly any arrival route or the EXMOR1X/EXMOR1Z departures.",
+ "summary_of": "83cf2f0f5407",
+ "text": "LOCATOR BRI/BRISTOL 414KHZ U/S. ACFT UNABLE TO FLY ANY STAR OR \nEXMOR1X/EXMOR1Z SID SHOULD ADVISE ATC ON INITIAL CTC",
+ "to": "2027-01-04T12:00Z",
+ "type": "R",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.4,
+  -3.35
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-01T20:24Z",
+ "from": "2027-01-02T00:01Z",
+ "id": "A3/27",
+ "loc": [
+  "EGFF"
+ ],
+ "lower": "",
+ "q": "FALC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGFF closed; automated weather observations are unverified.",
+ "summary_of": "8b9e772ed5b9",
+ "text": "AD CLSD, AUTO MET OBS UNVERIFIED. IN THE EVENT OF AN EMERG, CTC\nAD FIRE SERVICE ON 01446 712505",
+ "to": "2027-01-02T05:30Z",
+ "type": "N",
+ "upper": ""
+}

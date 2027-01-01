@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.5167,
+  -2.6
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-01T20:24Z",
+ "from": "2027-01-08T17:01Z",
+ "id": "H8051/26",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Drone operations beyond visual line of sight within 0.3 nautical miles of Cribbs Causeway, Bristol, up to 400 ft above ground.",
+ "summary_of": "1269bff1c89e",
+ "text": "UAS OPR BEYOND VISUAL LINE OF SIGHT (BVLOS) UTILISING VISUAL \nOBSERVERS (EXTENDED LINE OF SIGHT) WI 0.3NM RADIUS OF \n513112N 0023620W (CRIBBS CAUSEWAY, BRISTOL). MAX HGT 400FT AGL. FOR \nINFO 07852 318946 / 07954 823066. AR-2026-11607/02.",
+ "to": "2027-04-07T22:59Z",
+ "type": "N",
+ "upper": "700FT AMSL"
+}

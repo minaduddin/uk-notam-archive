@@ -14,7 +14,7 @@
  "lower": "",
  "q": "FALT",
  "radius": 5,
- "removed": null,
+ "removed": "2027-01-01T20:24Z",
  "sched": "DEC 23 24 25 26 31 0900-2000, JAN 01 0900-2000",
  "summary": "Aerodrome at EGTR not available to aircraft requiring a licensed aerodrome, because there is no fire cover, on specified daily hours.",
  "summary_of": "2a4c80000fd4",
