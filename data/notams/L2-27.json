@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6,
+  -4.0667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-01T12:34Z",
+ "from": "2027-01-01T09:27Z",
+ "id": "L2/27",
+ "loc": [
+  "EGFH"
+ ],
+ "lower": "",
+ "q": "FWAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Windsock for runways 04/22 at EGFH out of service.",
+ "summary_of": "a1daaedcfe55",
+ "text": "RWY 04/22 WINDSOCK U/S",
+ "to": "2027-01-01T16:00Z",
+ "type": "N",
+ "upper": ""
+}

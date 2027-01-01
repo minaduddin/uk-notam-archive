@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.6667,
+  -4.1
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2027-01-01T12:34Z",
+ "from": "2027-01-02T08:50Z",
+ "id": "H2/27",
+ "loc": [
+  "EGPX"
+ ],
+ "lower": "FL100",
+ "q": "WGLW",
+ "radius": 107,
+ "removed": null,
+ "sched": "",
+ "summary": "Gliding without secondary surveillance radar transponders permitted in an area of Scottish airspace between flight levels 100 and 195.",
+ "summary_of": "606849d7fd45",
+ "text": "GLD FLY WO SSR TRANSPONDER (SCOTTISH FIR):\n550000N 0050000W - 560000N 0070000W - 580000N 0040000W - \n580000N 0020000W - 560700N 0020000W - 560703N 0040000W - \n561400N 0040926W - 555330N 0050000W - 550000N 0050000W",
+ "to": "2027-01-02T15:41Z",
+ "type": "N",
+ "upper": "FL195"
+}

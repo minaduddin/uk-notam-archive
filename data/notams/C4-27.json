@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.3833,
+  -2.7167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-01T12:34Z",
+ "from": "2027-01-01T10:34Z",
+ "id": "C4/27",
+ "loc": [
+  "EGGD"
+ ],
+ "lower": "",
+ "q": "NLAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Bristol locator 414 kHz out of service at EGGD, so aircraft cannot fly any arrival route and should tell air traffic control early.",
+ "summary_of": "83cf2f0f5407",
+ "text": "LOCATOR BRI/BRISTOL 414KHZ U/S. ACFT UNABLE TO FLY ANY STAR OR \nEXMOR1X/EXMOR1Z SID SHOULD ADVISE ATC ON INITIAL CTC",
+ "to": "2027-01-02T10:30Z",
+ "type": "N",
+ "upper": ""
+}

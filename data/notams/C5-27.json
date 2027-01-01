@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.8667,
+  -1.6667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-01T12:34Z",
+ "from": "2027-01-01T10:37Z",
+ "id": "C5/27",
+ "loc": [
+  "EGNM"
+ ],
+ "lower": "",
+ "q": "ICAS",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Instrument landing system for runway 14 out of service at EGNM.",
+ "summary_of": "240ac0800270",
+ "text": "ILS RWY 14 U/S",
+ "to": "2027-01-01T18:00Z",
+ "type": "N",
+ "upper": ""
+}

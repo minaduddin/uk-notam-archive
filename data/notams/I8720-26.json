@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.45,
+  -3.3667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2027-01-01T12:34Z",
+ "from": "2027-01-08T09:00Z",
+ "id": "I8720/26",
+ "loc": [
+  "EGPF"
+ ],
+ "lower": "",
+ "q": "NVAS",
+ "radius": 25,
+ "removed": null,
+ "sched": "",
+ "summary": "Perth navigation beacon on 110.40 megahertz out of service at EGPF.",
+ "summary_of": "360dca21c8d3",
+ "text": "VOR PTH/PERTH 110.40MHZ VOR U/S",
+ "to": "2027-01-08T16:00Z",
+ "type": "N",
+ "upper": ""
+}

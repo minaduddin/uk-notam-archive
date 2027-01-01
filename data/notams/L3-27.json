@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.8667,
+  -0.7667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-01T12:34Z",
+ "from": "2027-01-01T10:09Z",
+ "id": "L3/27",
+ "loc": [
+  "EGHR"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome at EGHR closed to fixed-wing aircraft due to surface conditions.",
+ "summary_of": "a200b38ed099",
+ "text": "AD NOT AVBL TO FIXED WING ACFT DUE SFC COND",
+ "to": "2027-01-01T16:00Z",
+ "type": "N",
+ "upper": ""
+}

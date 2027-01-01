@@ -1,0 +1,26 @@
+{
+ "coord": [
+  49.5167,
+  -2.5
+ ],
+ "est": false,
+ "fir": "EGXX",
+ "first_seen": "2027-01-01T12:34Z",
+ "from": "2027-01-01T11:00Z",
+ "id": "B5/27",
+ "loc": [
+  "EGTT",
+  "LFRR"
+ ],
+ "lower": "",
+ "q": "SPLT",
+ "radius": 45,
+ "removed": null,
+ "sched": "",
+ "summary": "Channel Islands airspace operating with secondary surveillance radar only.",
+ "summary_of": "d3935fc70238",
+ "text": "CHANNEL ISLANDS AIRSPACE OPR SSR ONLY",
+ "to": "2027-01-01T17:00Z",
+ "type": "N",
+ "upper": ""
+}

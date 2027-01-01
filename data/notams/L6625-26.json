@@ -14,7 +14,7 @@
  "lower": "",
  "q": "FALT",
  "radius": 5,
- "removed": null,
+ "removed": "2027-01-01T12:34Z",
  "sched": "",
  "summary": "No movements outside published hours permitted at aerodrome EGHR.",
  "summary_of": "53662f67d049",

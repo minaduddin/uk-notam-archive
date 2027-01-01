@@ -14,7 +14,7 @@
  "lower": "",
  "q": "FALT",
  "radius": 5,
- "removed": null,
+ "removed": "2027-01-01T12:34Z",
  "sched": "",
  "summary": "Newcastle aerodrome is not available to non-scheduled traffic; Newcastle controlled airspace remains active.",
  "summary_of": "66c09d47afe9",

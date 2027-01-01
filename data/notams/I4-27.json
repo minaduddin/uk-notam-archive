@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.6167,
+  -5.8667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2027-01-01T12:34Z",
+ "from": "2027-01-01T09:50Z",
+ "id": "I4/27",
+ "loc": [
+  "EGAC"
+ ],
+ "lower": "",
+ "q": "MRXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "0630-2130",
+ "summary": "Runway 22 end lights at EGAC 40 percent out of service, daily from 0630 to 2130.",
+ "summary_of": "fd762073f578",
+ "text": "RWY 22 END LIGHTS 40 PERCENT U/S.",
+ "to": "2027-01-04T21:30Z",
+ "type": "N",
+ "upper": ""
+}

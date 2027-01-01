@@ -14,7 +14,7 @@
  "lower": "SFC",
  "q": "RDCD",
  "radius": 6,
- "removed": null,
+ "removed": "2027-01-01T12:34Z",
  "sched": "",
  "summary": "Holbeach danger area EGD207 deactivated, from surface to 23,000 feet.",
  "summary_of": "535aac03ae9f",

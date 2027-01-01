@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.35,
+  -2.2667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-01T12:34Z",
+ "from": "2027-01-02T00:00Z",
+ "id": "B3/27",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "PTXX",
+ "radius": 100,
+ "removed": null,
+ "sched": "",
+ "summary": "Low atmospheric pressure forecast over the Manchester and Midlands area, with altimeter setting differences affecting pilots near several airports.",
+ "summary_of": "e266dcba53a8",
+ "text": "LOW ATMOSPHERIC PRESSURE IS FCST IN THE MANCHESTER AND MIDLANDS \nAREA OF THE UK. ALL PILOTS, ESPECIALLY THOSE INBD TO OR OUBD FM \nMANCHESTER, LIVERPOOL, HAWARDEN, LEEDS, BIRMINGHAM, OXFORD, EAST \nMIDLANDS, COVENTRY, ISLE OF MAN, HUMBERSIDE, BLACKPOOL, AND WARTON \nARE TO EXER CTN WHEN DES OR CMB THROUGH THE TRL/ALT DUE TO THE SIG \nDIFFERENCE BTN THE AD QNH AND THE STD PRESSURE SETTING.",
+ "to": "2027-01-02T23:59Z",
+ "type": "N",
+ "upper": ""
+}
