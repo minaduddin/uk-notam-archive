@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-01T03:43Z",
+ "from": "2027-01-01T00:43Z",
+ "id": "Y2/27",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "MNLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Apron 40 bubble area at EGUL is closed.",
+ "summary_of": "c657a28588d3",
+ "text": "APRON 40'S BUBBLE CLSD",
+ "to": "2027-02-24T22:00Z",
+ "type": "N",
+ "upper": ""
+}

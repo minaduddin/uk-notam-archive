@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.1333,
+  0.95
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-01T03:43Z",
+ "from": "2027-01-01T00:24Z",
+ "id": "U11/27",
+ "loc": [
+  "EGUW"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome at EGUW not available to visiting fixed-wing aircraft due to work in progress.",
+ "summary_of": "8455eac52bbe",
+ "text": "AD NOT AVBL TO VISITING FIXED-WING ACFT DUE WIP",
+ "to": "2027-02-26T18:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-01T03:43Z",
+ "from": "2027-01-05T00:00Z",
+ "id": "Y28/26",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Revised opening hours at EGUL: Monday to Thursday 0800 to 2200, and Friday 0700 to 1800.",
+ "summary_of": "6c18e95f4c4b",
+ "text": "REVISED AD OPR HR:\nMON-THU 0800-2200\nFRI 0700-1800\nCTC AD MANAGEMENT OR 48 FIGHTER WING COMMAND POST FOR ASSISTANCE.",
+ "to": "2027-03-24T22:00Z",
+ "type": "N",
+ "upper": ""
+}

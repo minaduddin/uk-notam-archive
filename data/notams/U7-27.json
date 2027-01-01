@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.3667,
+  -2.8667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2027-01-01T03:43Z",
+ "from": "2027-01-01T00:15Z",
+ "id": "U7/27",
+ "loc": [
+  "EGQL"
+ ],
+ "lower": "",
+ "q": "MRLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Runway 26 at EGQL is not available for arrivals or departures after sunset because runway lights are below required standard.",
+ "summary_of": "0635bb7f257d",
+ "text": "RWY 26 NOT AVBL FOR ARR AND DEP POST SUNSET DUE TO ALL RWY\nLIGHTS BELOW STD REQUIRED FOR REGULATORY COMPLIANCE FOR NIGHT TIME\nUSAGE",
+ "to": "2027-02-07T19:00Z",
+ "type": "N",
+ "upper": ""
+}

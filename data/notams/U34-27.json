@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.8,
+  -2.6667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-01T03:43Z",
+ "from": "2027-01-01T00:53Z",
+ "id": "U34/27",
+ "loc": [
+  "EGOS"
+ ],
+ "lower": "",
+ "q": "SPLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Shawbury radar service reduced beyond 20 nautical miles of RAF Shawbury due to poor radar performance.",
+ "summary_of": "eb955543879b",
+ "text": "SHAWBURY RADAR SER REDUCED OUTSIDE OF 20NM FROM RAF SHAWBURY\nDUE POOR RADAR PERFORMANCE",
+ "to": "2027-02-20T16:00Z",
+ "type": "N",
+ "upper": ""
+}

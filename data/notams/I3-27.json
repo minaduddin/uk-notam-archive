@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.0333,
+  -1.6833
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2027-01-01T03:43Z",
+ "from": "2027-01-01T00:55Z",
+ "id": "I3/27",
+ "loc": [
+  "EGNT"
+ ],
+ "lower": "",
+ "q": "MPXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aircraft allocated to stand 12 at EGNT must follow marshaller instructions, with follow-me vehicles available on request due to apron line marking changes.",
+ "summary_of": "e676f7b75672",
+ "text": "ACFT ALLOCATED TO STAND 12 SHALL FOLLOW MARSHALLER INSTRUCTIONS AT\nALL TIMES. FOLLOW ME AVBL ON REQ DUE APRON LINE MARKING CHANGES \nNOT YET APPLIED TO ACFT GROUND MOVEMENT/PARKING/DOCKING CHART.",
+ "to": "2027-03-27T23:59Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-01T03:43Z",
+ "from": "2027-01-01T00:00Z",
+ "id": "Y29/26",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "MXLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxitrak Tango at EGUL is limited to daytime operations in visibility over one mile, as all taxiway lights are unserviceable.",
+ "summary_of": "2e6dd4d5bb42",
+ "text": "TAXITRAK TANGO LTD TO DAYTIME OPERATIONS/VISIBLITY GREATER THAN\n1 MILE DUE ALL TWY LIGHTS U/S.",
+ "to": "2027-03-24T22:00Z",
+ "type": "N",
+ "upper": ""
+}

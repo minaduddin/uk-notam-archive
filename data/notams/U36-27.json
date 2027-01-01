@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.25,
+  -4.5333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-01T03:43Z",
+ "from": "2027-01-01T00:58Z",
+ "id": "U36/27",
+ "loc": [
+  "EGOV"
+ ],
+ "lower": "",
+ "q": "MXXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Sinkhole on the southern edge of aircraft servicing platform 3 at EGOV, near taxiway Alpha; aircraft must not taxi or park over the marked 10 metre square area.",
+ "summary_of": "38ec4ed91746",
+ "text": "SINK HOLE ON SOURTHERN EDGE OF AIRCRAFT SERVICING PLATFORM 3\nIN VCY OF TWY ALPHA PSN 531459N 0043200W WI 10M SQUARED \nAREA AS MARKED OUT BY BAD GROUND MARKERS. NO ACFT TO TAXI OR PARK \nOVER THIS AREA.",
+ "to": "2027-02-06T23:59Z",
+ "type": "N",
+ "upper": ""
+}

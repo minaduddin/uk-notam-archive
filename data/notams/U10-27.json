@@ -1,0 +1,25 @@
+{
+ "coord": [
+  56.3667,
+  -2.8667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2027-01-01T03:43Z",
+ "from": "2027-01-01T00:23Z",
+ "id": "U10/27",
+ "loc": [
+  "EGQL"
+ ],
+ "lower": "",
+ "q": "FAXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Undercarriage check lights unserviceable at EGQL.",
+ "summary_of": "4153304297cf",
+ "text": "UNDERCARRIAGE CHECK LIGHTS U/S",
+ "to": "2027-02-07T19:00Z",
+ "type": "N",
+ "upper": ""
+}

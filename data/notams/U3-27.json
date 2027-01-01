@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.1333,
+  -1.4167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-01T03:43Z",
+ "from": "2027-01-02T10:00Z",
+ "id": "U3/27",
+ "loc": [
+  "EGXZ"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "WED SAT SUN 1000-1700",
+ "summary": "Notified large model aircraft flying within 0.55 nautical miles of Boroughbridge, up to 1,700 feet, Wednesdays, Saturdays and Sundays 10:00–17:00.",
+ "summary_of": "ff94220a964f",
+ "text": "FLYING OF LARGE MODEL ACFT WI 0.55NM RADIUS OF 540817N 0012500W\n(BOROUGHBRIDGE).  FOR INFO 07749 736802. AR-2026-10141/05.",
+ "to": "2027-01-17T17:00Z",
+ "type": "N",
+ "upper": "1700FT AMSL"
+}

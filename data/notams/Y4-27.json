@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.3667,
+  0.4667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-01T03:43Z",
+ "from": "2027-01-01T00:58Z",
+ "id": "Y4/27",
+ "loc": [
+  "EGUN"
+ ],
+ "lower": "",
+ "q": "OLAS",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Obstacle light at Mildenhall, building 539, is unserviceable; the obstacle is 54 feet above ground and 80 feet above sea level.",
+ "summary_of": "cba82ca2e762",
+ "text": "OBST LGT U/S PSN 522201.6N 0002817.7E (MILDENHALL AD, BULIDING \n539) 54FT AGL, 80FT AMSL.",
+ "to": "2027-01-02T23:59Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.1667,
+  -0.5167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-01T03:43Z",
+ "from": "2027-01-01T00:47Z",
+ "id": "U26/27",
+ "loc": [
+  "EGXW"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Delta taxiway at EGXW closed from hold bar 02 to Foxtrot due to construction work.",
+ "summary_of": "90afaee82838",
+ "text": "DELTA TWY CLOSED FROM 02 HOLD BAR TO FOXTROT DUE TO CONSTRUCTION \nWORK.",
+ "to": "2027-02-22T23:59Z",
+ "type": "N",
+ "upper": ""
+}

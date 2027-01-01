@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-01T03:43Z",
+ "from": "2027-01-01T00:46Z",
+ "id": "Y3/27",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "MXLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Taxiway Foxtrot at EGUL is closed.",
+ "summary_of": "533ad035bf51",
+ "text": "TWY FOXTROT CLSD",
+ "to": "2027-02-24T22:00Z",
+ "type": "N",
+ "upper": ""
+}

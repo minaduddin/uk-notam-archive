@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-01T03:43Z",
+ "from": "2027-01-01T00:00Z",
+ "id": "Y27/26",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "MKLC",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Protective aircraft shelters 37, 40, 41 and 42 at EGUL are closed.",
+ "summary_of": "5a1eac02c7a9",
+ "text": "PROTECTIVE AIRCRAFT SHELTER (PAS) 37, 40, 41, AND 42 CLOSED.",
+ "to": "2027-03-24T22:00Z",
+ "type": "N",
+ "upper": ""
+}

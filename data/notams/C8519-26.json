@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.8,
+  -1.7333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-01T03:43Z",
+ "from": "2026-12-31T22:40Z",
+ "id": "C8519/26",
+ "loc": [
+  "EGNM"
+ ],
+ "lower": "",
+ "q": "AECD",
+ "radius": 18,
+ "removed": null,
+ "sched": "SAT-SUN 2359-0600, MON-FRI 2300-0600 EXC DEC 31, DEC 31 2240-0600",
+ "summary": "Leeds Bradford airspace reverts to uncontrolled airspace overnight as the aerodrome is closed and air traffic services are unavailable.",
+ "summary_of": "9b2323bb5b17",
+ "text": "LEEDS BRADFORD CTA, CTR, ATZ DEACTIVATED, AD CLSD, ATS NOT AVBL. \nAIRSPACE REVERTS TO CLASS G. SUITABLY EQUIPPED ACFT WI LEEDS \nBRADFORD AIRSPACE SHOULD MONITOR LEEDS RADAR ON CH 134.580 AND \nSQUAWK EITHER 2677, ANY DISCRETE TASK SPECIFIC CODE, OR ANY DISCRETE \nCODE ALLOCATED BY ANOTHER UNIT. MET OBS UNVERIFIED",
+ "to": "2027-02-14T06:00Z",
+ "type": "N",
+ "upper": ""
+}

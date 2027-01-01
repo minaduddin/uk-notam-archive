@@ -14,7 +14,7 @@
  "lower": "",
  "q": "AZCD",
  "radius": 5,
- "removed": null,
+ "removed": "2027-01-01T03:43Z",
  "sched": "MON-THU 0900-0300, FRI 0900-1715",
  "summary": "Benson military traffic zone deactivated at EGUB, Monday to Thursday 0900-0300 and Friday 0900-1715; aerodrome traffic zone remains active around the clock.",
  "summary_of": "16a8cf2e9b56",

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.4167,
+  0.5667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-01T03:43Z",
+ "from": "2027-01-01T00:00Z",
+ "id": "Y33/26",
+ "loc": [
+  "EGUL"
+ ],
+ "lower": "",
+ "q": "MXXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "West runway 05/23 mandatory hold signs at point 4 south on taxiway Sierra at EGUL are unlit.",
+ "summary_of": "a948cba32c24",
+ "text": "WEST RWY 05/23 MANDATORY HOLD SIGNS LOCATED AT POINT 4 SOUTH ON\nTWY SIERRA ARE UNLIT.",
+ "to": "2027-03-24T22:00Z",
+ "type": "N",
+ "upper": ""
+}
