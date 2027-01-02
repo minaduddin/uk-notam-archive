@@ -14,7 +14,7 @@
  "lower": "",
  "q": "PTXX",
  "radius": 120,
- "removed": null,
+ "removed": "2027-01-02T01:31Z",
  "sched": "",
  "summary": "Low air pressure forecast in the Scottish terminal area, causing differences between aerodrome and standard pressure settings when changing height.",
  "summary_of": "3d1fc52614ac",
