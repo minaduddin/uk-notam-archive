@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.9,
+  -3.3667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2027-01-02T15:43Z",
+ "from": "2027-01-06T08:00Z",
+ "id": "I15/27",
+ "loc": [
+  "EGPF"
+ ],
+ "lower": "",
+ "q": "SPLT",
+ "radius": 21,
+ "removed": null,
+ "sched": "",
+ "summary": "Glasgow primary radar out of service for maintenance; radar service limited to transponding aircraft, with increased separation in use.",
+ "summary_of": "a1f889cbae09",
+ "text": "GLASGOW PRIMARY RADAR U/S DUE MAINT. RADAR CONTROL SER INSIDE\nCONTROLLED AIRSPACE WILL BE PROVIDED BTN TRANSPONDING ACFT ONLY.\nINCREASED SEPARATION MINIMA IN USE. SRA NOT AVBL",
+ "to": "2027-01-06T16:00Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.6167,
+  -1.6667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-02T15:43Z",
+ "from": "2027-01-02T12:00Z",
+ "id": "N2/27",
+ "loc": [
+  "EGTT"
+ ],
+ "lower": "",
+ "q": "OLAS",
+ "radius": 1,
+ "removed": null,
+ "sched": "",
+ "summary": "Single aviation warning light on a building near Emley Moor Tower is unserviceable; structure is 1,084 feet high, 1,927 feet above sea level.",
+ "summary_of": "6c0e86e7bbce",
+ "text": "AIR NAV OBST LGT UK0171A239F BLDG RTM EMLEY MOOR TOWER SINGLE \nU/S PSN 533643.37N 0013952.06W. ELEV /HGT 1927FT/1084FT.",
+ "to": "2027-03-02T12:00Z",
+ "type": "N",
+ "upper": ""
+}

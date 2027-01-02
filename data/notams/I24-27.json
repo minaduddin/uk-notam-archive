@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.65,
+  -6.2167
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2027-01-02T15:43Z",
+ "from": "2027-01-02T14:26Z",
+ "id": "I24/27",
+ "loc": [
+  "EGAA"
+ ],
+ "lower": "",
+ "q": "MXXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Holding point Alpha 3 at EGAA is unavailable during low visibility procedures.",
+ "summary_of": "d7bfc97659c3",
+ "text": "HOLDING POINT ALPHA 3 NOT AVBL DURING LVP CONDITIONS",
+ "to": "2027-01-31T17:00Z",
+ "type": "N",
+ "upper": ""
+}

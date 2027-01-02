@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.8833,
+  0.2333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-02T15:43Z",
+ "from": "2027-01-02T09:46Z",
+ "id": "A5/27",
+ "loc": [
+  "EGSS"
+ ],
+ "lower": "",
+ "q": "CACF",
+ "radius": 14,
+ "removed": null,
+ "sched": "",
+ "summary": "London Stansted approach radio frequency 120.625 MHz is out of service; alternate frequency 132.050 MHz should be used.",
+ "summary_of": "cc5bfb6e33e9",
+ "text": "LONDON STANSTEAD APCH FREQ 120.625MHZ U/S. ALTN FREQ 132.050MHZ \nSHOULD BE USED",
+ "to": "2027-01-05T13:59Z",
+ "type": "N",
+ "upper": ""
+}

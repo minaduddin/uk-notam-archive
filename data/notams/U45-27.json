@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.65,
+  0.55
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-02T15:43Z",
+ "from": "2027-01-02T13:52Z",
+ "id": "U45/27",
+ "loc": [
+  "EGYM"
+ ],
+ "lower": "",
+ "q": "FAAH",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Marham aerodrome opening hours vary by day, with some days fully closed.",
+ "summary_of": "a478d1fd9b2e",
+ "text": "MARHAM AD OPR HR\n02     1000-1500\n03     1045-1330\n04     CLSD\n05-07  0800-1700\n08     0845-1300\n09-10  CLSD",
+ "to": "2027-01-10T23:59Z",
+ "type": "R",
+ "upper": ""
+}

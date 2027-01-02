@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.6,
+  -4.0667
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-02T15:43Z",
+ "from": "2027-01-02T09:15Z",
+ "id": "L18/27",
+ "loc": [
+  "EGFH"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome at EGFH not available to aircraft needing a licensed aerodrome, as rescue and firefighting cover is unavailable.",
+ "summary_of": "2ee451a5526b",
+ "text": "AD NOT AVBL TO ACFT REQUIRING THE USE OF A LICENSED AD DUE TO NO\nRFFS COVER",
+ "to": "2027-01-02T16:00Z",
+ "type": "N",
+ "upper": ""
+}

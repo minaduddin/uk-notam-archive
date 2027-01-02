@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.4667,
+  -2.3833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-02T15:43Z",
+ "from": "2027-01-02T08:57Z",
+ "id": "L13/27",
+ "loc": [
+  "EGCB"
+ ],
+ "lower": "",
+ "q": "FUAU",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Mobile jet fuel bowser not available at EGCB.",
+ "summary_of": "cd9f58d86828",
+ "text": "JET-A1 MOBILE BOWSER NOT AVBL",
+ "to": "2027-01-05T16:30Z",
+ "type": "N",
+ "upper": ""
+}

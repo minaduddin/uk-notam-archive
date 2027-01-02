@@ -1,0 +1,25 @@
+{
+ "coord": [
+  50.95,
+  -1.35
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-02T15:43Z",
+ "from": "2027-01-02T11:47Z",
+ "id": "C19/27",
+ "loc": [
+  "EGHI"
+ ],
+ "lower": "",
+ "q": "MOXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "One light in the stop bar at hold point Bravo 1 at EGHI is out of service; a discernible pattern remains.",
+ "summary_of": "4125e7b3f667",
+ "text": "HOLD POINT BRAVO 1 STOP BAR, 1 LIGHT U/S. DISCERNIBLE PATTERN \nREMAINS.",
+ "to": "2027-01-02T16:00Z",
+ "type": "N",
+ "upper": ""
+}

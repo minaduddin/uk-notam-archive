@@ -1,0 +1,25 @@
+{
+ "coord": [
+  52.3667,
+  0.4833
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-02T15:43Z",
+ "from": "2027-01-02T13:52Z",
+ "id": "Y17/27",
+ "loc": [
+  "EGUN"
+ ],
+ "lower": "",
+ "q": "FFCG",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Fire cover at EGUN reduced to red capability, with three vehicles carrying 9,000 gallons of extinguishing agent.",
+ "summary_of": "8f38e8bfa19f",
+ "text": "RFFS DOWNGRADED CAPABILITY RED, 03 VEHICLES/9000 GALLONS OF AGENT.\nRFFS AT REDUCED LVL OF SER FOR NATIONAL FIRE PROTECTION\nASSOCIATION (NFPA) CAT 8 (KC-135,  C-17, KC-46, B-1, B-2, B-52,\n767). NFPA CAT 9 (KC-10, E-4,  MD-11, 747, 777, VC-25)  AND\nNFPA CAT 10 (C5, 787-8I). NFPA CAT 7 (RC-135,  CV-22, C-130)\nREMAIN OPTIMUM LVL OF SER.",
+ "to": "2027-04-02T23:59Z",
+ "type": "R",
+ "upper": ""
+}

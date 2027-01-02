@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.3,
+  -1.5333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-02T15:43Z",
+ "from": "2027-01-09T09:00Z",
+ "id": "U9094/26",
+ "loc": [
+  "EGXE"
+ ],
+ "lower": "SFC",
+ "q": "WULW",
+ "radius": 1,
+ "removed": null,
+ "sched": "SAT SUN 0900-1600",
+ "summary": "Drone operations within 0.5 nautical miles of Leeming aerodrome, up to 300 feet above ground, Saturdays and Sundays 0900 to 1600.",
+ "summary_of": "57a9a8baa646",
+ "text": "UAS OPR WI 0.5NM RADIUS PSN 541755N 0013212W (LEEMING AD) MAX HGT \n300FT AGL/400FT AMSL",
+ "to": "2027-01-31T16:00Z",
+ "type": "N",
+ "upper": "400FT AMSL"
+}

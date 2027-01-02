@@ -1,0 +1,25 @@
+{
+ "coord": [
+  54.65,
+  -6.2167
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2027-01-02T15:43Z",
+ "from": "2027-01-02T13:13Z",
+ "id": "I21/27",
+ "loc": [
+  "EGAA"
+ ],
+ "lower": "",
+ "q": "MXXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "EGAA taxiway Alpha lead-on lights show wrong colours from hold point A2 to runway 25; hold points A1 and A2 unavailable in low visibility.",
+ "summary_of": "5e5109032e8a",
+ "text": "TWY ALPHA LEAD ON LIGHTS INCORRECT COLOUR CODING FROM HOLDING\nPOINT A2 ONTO RWY 25. HOLING POINTS ALPHA 1 AND ALPHA 2 NOT AVBL \nDURING LVP CONDITIONS",
+ "to": "2027-01-31T17:00Z",
+ "type": "N",
+ "upper": ""
+}

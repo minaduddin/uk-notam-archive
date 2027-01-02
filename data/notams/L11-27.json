@@ -1,0 +1,25 @@
+{
+ "coord": [
+  53.1167,
+  -3.0167
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-02T15:43Z",
+ "from": "2027-01-02T08:30Z",
+ "id": "L11/27",
+ "loc": [
+  "EGNR"
+ ],
+ "lower": "",
+ "q": "SPLT",
+ "radius": 9,
+ "removed": null,
+ "sched": "02 03 09 0830-1800, 04-08 1600-2100",
+ "summary": "Hawarden radar service available only to pre-booked instrument flights due to staff shortage, at set times; otherwise radio mandatory zone applies.",
+ "summary_of": "bbd455be266c",
+ "text": "HAWARDEN RADAR SER WILL BE AVBL FOR PRE BOOKED IFR TFC ONLY DUE \nSTAFF SHORTAGE. FOR ALL OTHER TFC HAWARDEN RADIO MANDATORY ZONE \nCRITERIA APPLY. HAWARDEN RADAR CH120.055 WILL BE BAND-BOXED WITH \nHAWARDEN TWR PROVIDING A BASIC SER ONLY.",
+ "to": "2027-01-09T18:00Z",
+ "type": "N",
+ "upper": ""
+}

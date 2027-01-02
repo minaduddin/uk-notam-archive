@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.95,
+  -3.3667
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2027-01-02T15:43Z",
+ "from": "2027-01-02T09:27Z",
+ "id": "I14/27",
+ "loc": [
+  "EGPH"
+ ],
+ "lower": "",
+ "q": "FAXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "All airlines told to maximise inbound fuel loading at EGPH due to fuel supply issues.",
+ "summary_of": "dcc762101133",
+ "text": "ALL AIRLINES TO MAXIMISE INBOUND TANKERING, DUE FUEL SUPPLY\nISSUES.",
+ "to": "2027-01-03T11:55Z",
+ "type": "N",
+ "upper": ""
+}

@@ -1,0 +1,25 @@
+{
+ "coord": [
+  55.0333,
+  -1.6833
+ ],
+ "est": false,
+ "fir": "EGPX",
+ "first_seen": "2027-01-02T15:43Z",
+ "from": "2027-01-09T08:00Z",
+ "id": "I8356/26",
+ "loc": [
+  "EGNT"
+ ],
+ "lower": "",
+ "q": "OBCE",
+ "radius": 5,
+ "removed": null,
+ "sched": "0800-1600",
+ "summary": "Lit crane at Royal Victoria Infirmary Hospital, Newcastle upon Tyne, up to 256 ft above ground level, operating between 0800 and 1600.",
+ "summary_of": "f4bfaeb00ea5",
+ "text": "LIT CRANE OPR PSN 545852N 0013718W (NEWCASTLE UPON TYNE, ROYAL\nVICTORIA INFIRMARY HOSPITAL) UP TO MAX HGT 256FT AGL, 459FT AMSL.",
+ "to": "2027-01-09T16:00Z",
+ "type": "N",
+ "upper": ""
+}

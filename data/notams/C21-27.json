@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.3333,
+  0.0333
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-02T15:43Z",
+ "from": "2027-01-02T14:44Z",
+ "id": "C21/27",
+ "loc": [
+  "EGKB"
+ ],
+ "lower": "",
+ "q": "MXXX",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Hold points A1 and A2 at EGKB are closed.",
+ "summary_of": "8bc6d379eb10",
+ "text": "HOLD POINTS A1 AND A2 CLSD",
+ "to": "2027-01-03T22:00Z",
+ "type": "N",
+ "upper": ""
+}
