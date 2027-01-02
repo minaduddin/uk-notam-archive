@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.3167,
+  -0.85
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-02T08:22Z",
+ "from": "2027-01-02T07:15Z",
+ "id": "L10/27",
+ "loc": [
+  "EGLK"
+ ],
+ "lower": "",
+ "q": "FALT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Aerodrome EGLK is not available to fixed-wing aircraft because of ice on runway 07/25.",
+ "summary_of": "312669e41ad5",
+ "text": "AD NOT AVBL TO ALL FIXED WING TFC DUE ICE ON RWY 07/25",
+ "to": "2027-01-02T10:00Z",
+ "type": "N",
+ "upper": ""
+}

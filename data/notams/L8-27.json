@@ -1,0 +1,25 @@
+{
+ "coord": [
+  51.35,
+  0.5
+ ],
+ "est": false,
+ "fir": "EGTT",
+ "first_seen": "2027-01-02T08:22Z",
+ "from": "2027-01-02T08:30Z",
+ "id": "L8/27",
+ "loc": [
+  "EGTO"
+ ],
+ "lower": "",
+ "q": "SFLT",
+ "radius": 5,
+ "removed": null,
+ "sched": "",
+ "summary": "Rochester's flight information service has been downgraded to an air-to-ground radio service on frequency 122.255.",
+ "summary_of": "45c61e328de1",
+ "text": "AFIS DOWNGRADED TO A/G COM SER ROCHESTER RADIO CH122.255",
+ "to": "2027-01-02T16:30Z",
+ "type": "N",
+ "upper": ""
+}
